@@ -70,6 +70,7 @@
 ####Appendix
 
 * [Custom Slide Delimiters](https://github.com/gitpitch/gitpitch/wiki/Custom-Slide-Delimiters)
+* [Image Animations / Workflows](https://github.com/gitpitch/gitpitch/wiki/Image-Animations-Workflows)
 * [Asset Management](https://github.com/gitpitch/gitpitch/wiki/Asset-Management)
 * [GitPitch Caching](https://github.com/gitpitch/gitpitch/wiki/GitPitch-Caching)
 * [Privacy Policy](https://github.com/gitpitch/gitpitch/wiki/Privacy-Policy)
