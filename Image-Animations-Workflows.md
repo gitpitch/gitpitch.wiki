@@ -1,8 +1,8 @@
-The [Image Slides](https://github.com/gitpitch/gitpitch/wiki/Image-Slides) section of this Wiki introduced techniques for working with both [inline](https://github.com/gitpitch/gitpitch/wiki/Image-Slides#inline) and [background](https://github.com/gitpitch/gitpitch/wiki/Image-Slides#background) images in GitPitch slideshow presentations.
+The [Image Slides](Image-Slides) section of this Wiki introduced techniques for working with both [inline](Image-Slides#inline) and [background](Image-Slides#background) images in GitPitch slideshow presentations.
 
 Background images are also a very effective tool for presenting sequences of images to demonstrate workflows or simple animations. For example, assume you have a series of 5 images: `img00.png`, `img01.png`...`img04.png`. These images combined in order, describe a workflow or animation for your presentation.  
 
-The most succinct and effective way to present this image-based workflow in a GitPitch presentation is to use a series of [background](https://github.com/gitpitch/gitpitch/wiki/Image-Slides#background) images as follows:
+The most succinct and effective way to present this image-based workflow in a GitPitch presentation is to use a series of [background](Image-Slides#background) images as follows:
 
 ```
 #HSLIDE
@@ -23,7 +23,7 @@ The most succinct and effective way to present this image-based workflow in a Gi
 
 > The use of the `data-background-transition=none` comment fragment ensures that the transition between each image in your workflow occurs seamlessly, without screen flicker or other distractions.
 
-Note, you can also achieve a similar result using a sequence of [inline](https://github.com/gitpitch/gitpitch/wiki/Image-Slides#inline) images:
+Note, you can also achieve a similar result using a sequence of [inline](Image-Slides#inline) images:
 
 ```
 #HSLIDE
@@ -47,14 +47,14 @@ Note, you can also achieve a similar result using a sequence of [inline](https:/
 ![4](image=assets/img4.png)
 ```
 
-There are a number of advantages to using [background](https://github.com/gitpitch/gitpitch/wiki/Image-Slides#background) over [inline](https://github.com/gitpitch/gitpitch/wiki/Image-Slides#inline) images:
+There are a number of advantages to using [background](Image-Slides#background) over [inline](Image-Slides#inline) images:
 
 1. The background image approach uses more concise Markdown syntax.
 1. The background image approach renders images larger, fullscreen.
 
 That said, always use the approach that best meets the needs of your specific presentation.
 
-> It is recommended to set the `background-size` [configuration property](https://github.com/gitpitch/gitpitch/wiki/Background-Setting#background-image-scaling) in your **PITCHME.yaml** to a value of `cover` when rendering image based workflows.
+> It is recommended to set the `background-size` [configuration property](Background-Setting#background-image-scaling) in your **PITCHME.yaml** to a value of `cover` when rendering image based workflows.
 
 
  
