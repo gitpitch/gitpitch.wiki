@@ -5,6 +5,7 @@ There are three ways to embed images within a GitPitch presentation:
 1. [Slide Inline Images](#inline)
 1. [Slide Background Images](#background)
 1. [Slideshow Background Images](Background-Setting)
+1. [Image Animations / Workflows](Image-Animations-Workflows)
 
 <a name="inline" />
 #### Slide Inline Images
