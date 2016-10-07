@@ -50,7 +50,7 @@ Note, you can also achieve a similar result using a sequence of [inline](Image-S
 There are a number of advantages to using [background](Image-Slides#background) over [inline](Image-Slides#inline) images:
 
 1. The background image approach uses more concise Markdown syntax.
-1. The background image approach renders images larger, fullscreen.
+1. The background image approach make better use of the available screen space.
 
 That said, always use the approach that best meets the needs of your specific presentation.
 
