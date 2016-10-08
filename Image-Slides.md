@@ -16,7 +16,7 @@ Using standard Markdown image syntax an image can be embedded within any slide. 
 ![Logo](assets/logo.jpg)
 ```
 
-> Note: **SVG** images are not supported at relative URLS. For **SVG** you must use absolute URLs.
+> Note: **SVG** images are not supported at relative URLS. For **SVG** you must use absolute URLs external to your Git repo.
 
 Alternatively, to embed an inline image found at an absolute URL external to the Git repo:
 
@@ -36,6 +36,8 @@ To embed a background image within a GitPitch slide simply specify an `image` va
 ```
 #HSLIDE?image=assets/bg.jpg
 ```
+
+> Note: **SVG** images are not supported at relative URLS. For **SVG** you must use absolute URLs external to your Git repo.
 
 Here is a declaration of a slide background image that can be found at an absolute URL external to the Git repo: 
 
