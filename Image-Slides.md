@@ -16,6 +16,8 @@ Using standard Markdown image syntax an image can be embedded within any slide. 
 ![Logo](assets/logo.jpg)
 ```
 
+> Note: **SVG** images are not supported at relative URLS. For **SVG** you must use absolute URLs.
+
 Alternatively, to embed an inline image found at an absolute URL external to the Git repo:
 
 ```
