@@ -44,17 +44,4 @@ Where `user`, `repo`, and `branch` correspond to a valid Git repository. If `bra
 
 ### Build Production Bundle
 
-To build a distribution bundle for the GitPitch server in a `production environment` do the following:
-
-```
-sbt dist
-```
-
-A self-contained release bundle for the GitPitch server can then be found here:
-
-```
-target/universal/server-{release}.zip
-```
-
-Additional details regarding Play application deployment for production environments can be found [here](Server-Deploy-Instructions).
-
+To build a distribution bundle for the GitPitch server for deployment in a `production environments` see the Wiki section [Server Deploy Instructions](Server-Deploy-Instructions).
