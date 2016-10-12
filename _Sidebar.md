@@ -75,4 +75,5 @@
 * [GitPitch Caching](https://github.com/gitpitch/gitpitch/wiki/GitPitch-Caching)
 * [Privacy Policy](https://github.com/gitpitch/gitpitch/wiki/Privacy-Policy)
 * [Server Build Instructions](https://github.com/gitpitch/gitpitch/wiki/Server-Build-Instructions)
+* [Server Deploy Instructions](https://github.com/gitpitch/gitpitch/wiki/Server-Deploy-Instructions)
 * [GitHub - GitLab - Bitbucket](https://github.com/gitpitch/gitpitch/wiki/Git-Repo-Services)
