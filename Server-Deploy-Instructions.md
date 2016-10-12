@@ -56,7 +56,53 @@ Once you have created your custom `production.conf` you will need to make the fo
    }
    ```
 
-3. Update **Play Secret Key Configuration**
+3. Update **GitPitch Git Repo Services Configuration**
+
+   Enabled or disable (delete) the GRS configuration to match the Git services you plan to use with your GitPitch server installation.
+
+   ```
+     git {
+    repo {
+        services = [
+
+            {
+                name        = "GitHub"
+                type        = "github"
+                site        = "https://github.com/"
+                apibase     = "https://api.github.com/"
+                apitoken    = "token YOUR-GITHUB-ACCESS-TOKEN-HERE"
+                apitokenheader    = "Authorization"
+                rawbase     = "https://raw.githubusercontent.com/"
+                default     = "true"
+            }
+            {
+                name        = "GitLab"
+                type        = "gitlab"
+                site        = "https://gitlab.com/"
+                apibase     = "https://gitlab.com/api/v3/"
+                apitoken    = "YOUR-GITLAB-ACCESS-TOKEN-HERE"
+                apitokenheader    = "PRIVATE-TOKEN"
+                rawbase     = "https://gitlab.com/"
+                default     = "false"
+            }
+            {
+                name        = "Bitbucket"
+                type        = "bitbucket"
+                site        = "https://bitbucket.org/"
+                apibase     = "https://api.bitbucket.org/2.0/"
+                apitoken    = "YOUR-BITBUCKET-ACCESS-TOKEN-HERE"
+                apitokenheader    = "Authorization"
+                rawbase     = "https://bitbucket.org/"
+                default     = "false"
+            }
+        ]
+    }
+  }
+   ```
+   
+   Important: Remember to update the `apitoken` keys for each **GRS** you are using.   
+
+4. Update **Play Secret Key Configuration**
 
    You must first [generate a secret key](https://playframework.com/documentation/2.5.x/Deploying) and then use that key in your custom configuration:
 
