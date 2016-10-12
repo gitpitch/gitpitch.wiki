@@ -1,0 +1,83 @@
+[[images/gp-banner.jpg]]
+
+The GitPitch server is a [Play Framework 2.5.x](https://playframework.com/) Web application. For a detailed description of the steps required to deploy the GitPitch server into production see the [Using Play in Production](https://playframework.com/documentation/2.5.x/Production) documentation.
+
+For a brief overview see the following:
+
+### Step 1. Build Production Bundle
+
+The first step involves the creation of the `production` bundle. To build the GitPitch server you will need the [sbt build tool](http://www.scala-sbt.org/), the default Scala and Java build tool for Play Framework applications. If you do not have `sbt` installed on your local system, please go ahead and [install it now](http://www.scala-sbt.org/).
+
+To build a distribution bundle for the GitPitch server in a `production environment` do the following:
+
+```
+sbt dist
+```
+
+A self-contained release bundle for the GitPitch server can then be found here:
+
+```
+target/universal/server-{release}.zip
+```
+
+### Step 2. Create Production Config
+
+In order to deploy the GitPitch server in a `production` environment you will need to provide a custom configuration for your production server. We recommend starting with a `production.conf` configuration file by creating a copy of the `default` configuration file which is found here:
+
+```
+cp conf/application.conf /path/to/custom/production.conf
+```
+
+The remainder of this chapter assumes you are now working with the following custom configuration file:
+
+```
+/path/to/custom/production.conf
+```
+
+Once you have created your custom `production.conf` you will need to make the following changes to that configuration:
+
+1. Update the **Allowed Hosts Filter Configuration**
+
+  Add the `hostname` or `IP` for your host to the `hosts.allowed` configuration property:
+
+  ```
+  hosts {
+      allowed = [".example.com", "localhost:9000", "YOUR-HOST-OR-IP:9000"] 
+  }
+  ```
+
+2. Update **GitPitch Custom Configuration**
+
+   Add the `hostname` or `IP` for your host to the `gitpitch.hostname` property:
+
+   ```
+   gitpitch {
+     hostname = "YOUR-HOST-OR-IP:9000"
+   }
+   ```
+
+3. Update **Play Secret Key Configuration**
+
+   You must first [generate a secret key](https://playframework.com/documentation/2.5.x/Deploying) and then use that key in your custom configuration:
+
+   ```
+   play.crypto.secret = "YOUR-GENERATED-SECRET-KEY"
+   ```
+
+
+### Step 3. Launch Production Server
+
+Once you have completed updated your custom `production.conf` configuration you are ready to launch your GitPitch server using the `server-{release}.zip` created in Step 1. 
+
+```
+unzip server-{release}.zip
+cd server-{release}
+bin/server-{release} -Dconfig.file=/path/to/custom/production.conf
+```
+
+For further details on production deployment, including deploying behind front end HTTP servers and using HTTPS, see the [Using Play in Production](https://playframework.com/documentation/2.5.x/Production) documentation.
+ 
+
+
+
+
