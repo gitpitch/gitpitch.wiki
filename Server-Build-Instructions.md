@@ -56,5 +56,5 @@ A self-contained release bundle for the GitPitch server can then be found here:
 target/universal/server-{release}.zip
 ```
 
-Additional details regarding Play application deployment for production environments can be found [here](https://playframework.com/documentation/2.5.x/Production).
+Additional details regarding Play application deployment for production environments can be found [here](Server-Deploy-Instructions).
 
