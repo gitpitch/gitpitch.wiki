@@ -18,7 +18,13 @@ This feature provides an opportunity to create highly-customized, visually uniqu
 
 ### Background Image Scaling
 
-By default, background images are stretched to fill 100% width and 100% height of the slideshow window. Using a `Background Size Setting` you can change how background images are scaled or stretched to fill slide backgrounds. The following values are supported on the `background-size` configuration property:
+By default, background images are stretched to fill 100% width and 100% height of the slideshow window. Using a `Background Size Setting` you can change how background images are scaled or stretched to fill slide backgrounds. For example:
+
+```
+background-size : cover
+```
+
+The following values are supported on the `background-size` configuration property:
 
 - auto
 - contain
