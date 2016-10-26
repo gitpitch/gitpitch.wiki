@@ -33,6 +33,7 @@
 * [Background Setting](https://github.com/gitpitch/gitpitch/wiki/Background-Setting)
 * [Logo Setting](https://github.com/gitpitch/gitpitch/wiki/Logo-Setting)
 * [Highlight Setting](https://github.com/gitpitch/gitpitch/wiki/Highlight-Setting)
+* [Footnote Setting](https://github.com/gitpitch/gitpitch/wiki/Footnote-Setting)
 * [Math Notation Setting](https://github.com/gitpitch/gitpitch/wiki/Math-Notation-Setting)
 * [Vertical Center Setting](https://github.com/gitpitch/gitpitch/wiki/Vertical-Center-Setting)
 * [Slideshow Custom CSS](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Custom-CSS)
