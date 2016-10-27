@@ -58,7 +58,7 @@ https://gitpitch.com/pitchme/slideshow/github/gitpitch/kitchen-sink/master#/6/4
 
 You can now share this complete `direct` URL with anyone. When the URL is opened they will see the specific slide you pointed them at. Please keep in mind that if you later change the number or order of slides in your slideshow, these `direct` links may no longer be valid.
 
-Final tip, given these `direct` URLs bypass the GitPitch landing page for your slideshow it is still recommended that also share the standard GitPitch URL for your presentation:
+Final Tip! Given these `direct` URLs bypass the GitPitch landing page for your slideshow it is still recommended that you also share the standard GitPitch URL for your presentation:
 
 ```
 https://gitpitch.com/gitpitch/kitchen-sink
