@@ -22,7 +22,9 @@ https://gitpitch.com/pitchme/slideshow/github/gitpitch/kitchen-sink/master
 
 #### Step 2. Append Slide Specific Coordinates
 
-Each slide in your presentation has a relative position within the overall slideshow. Because GitPitch slideshows support both [horizontal and vertical slides](Slide-Delimiters) you can think of your presentation as a `grid` of slides. To quickly understand this concept you can view any presentation in [overview mode](Slideshow-Overview-Mode) and you will see the `grid-like` layout of your slides. For example, here is a screenshot that shows the [Kitchen Sink](https://gitpitch.com/gitpitch/kitchen-sink) presentation in `overview mode`:
+Each slide in your presentation has a relative position within the overall slideshow. Because GitPitch slideshows support both [horizontal and vertical slides](Slide-Delimiters) you can think of your presentation as a `grid` of slides. 
+
+To quickly understand this concept you can view any presentation in [overview mode](Slideshow-Overview-Mode) and you will see the `grid-like` layout of your slides. For example, here is a screenshot that shows the [Kitchen Sink](https://gitpitch.com/gitpitch/kitchen-sink) presentation in `overview mode`:
 
 ![Overview](assets/kitchen-sink-oview.png)
 
