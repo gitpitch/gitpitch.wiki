@@ -62,6 +62,7 @@
 
 * [Custom Slide Delimiters](https://github.com/gitpitch/gitpitch/wiki/Custom-Slide-Delimiters)
 * [Image Animations / Workflows](https://github.com/gitpitch/gitpitch/wiki/Image-Animations-Workflows)
+* [Slide Specific Links / Workflows](https://github.com/gitpitch/gitpitch/wiki/Slide-Specific-Links)
 
 ---
 
