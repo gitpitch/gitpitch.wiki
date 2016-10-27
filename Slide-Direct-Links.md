@@ -26,7 +26,7 @@ Each slide in your presentation has a relative position within the overall slide
 
 To quickly understand this concept you can view any presentation in [overview mode](Slideshow-Overview-Mode) and you will see the `grid-like` layout of your slides. For example, here is a screenshot that shows the [Kitchen Sink](https://gitpitch.com/gitpitch/kitchen-sink) presentation in `overview mode`:
 
-![Overview](assets/kitchen-sink-oview.png)
+![Overview](images/kitchen-sink-oview.png)
 
 For a given slide, you need to identify its unique coordinates. These `slide coordinates` take the following format:
 
