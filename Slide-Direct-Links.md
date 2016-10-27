@@ -26,13 +26,13 @@ Each slide in your presentation has a relative position within the overall slide
 
 ![Overview](assets/kitchen-sink-oview.png)
 
-For a given slide, we need to identify it's unique coordinates. These `slide coordinates` take the following format:
+For a given slide, you need to identify its unique coordinates. These `slide coordinates` take the following format:
 
 ```
 #/slide-column-number/slide-row-number
 ```
 
-Note, the `slide-row-number` is optional. The `slide-column-number` points at a `top-level` slide in your presentation, so any slide in the top row of the `grid`. For example, to create a `slide coordinate` that will allow you to point at the `Image Slides` slide in the `Kitchen Sink` presentation, we would use the following:
+Note, the `slide-row-number` is optional. The `slide-column-number` points at a `top-level` slide in your presentation, so any slide in the top row of the `grid`. For example, to create a `slide coordinate` that will allow you to point at the `Image Slides` slide in the `Kitchen Sink` presentation, you would use the following:
 
 ```
 #/6
