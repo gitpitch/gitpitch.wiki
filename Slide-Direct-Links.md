@@ -48,7 +48,7 @@ The `slide-row-number` points at any slide that appears below the first row of t
 #/6/4
 ```
 
-#### Step 3. Append Slide Specific Fragment to `direct` URL
+#### Step 3. Append Slide Specific Coordinates to `direct` URL
 
 Finally, you need to append the slide specific coordinate for the slide you want to link to onto the `direct` URL for your slideshow, For example:
 
