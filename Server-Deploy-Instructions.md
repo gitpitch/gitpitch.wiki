@@ -111,6 +111,30 @@ Once you have created your custom `production.conf` you will need to make the fo
    ```
 
 
+5. Install & Update **Decktape Dependency Configuration**
+
+   The GitPitch server depends on the [decktape library](https://github.com/astefanutti/decktape) for printing presentations to PDF. In order to enable printing in your server installation you must do the following:
+
+   1. Install decktape on your server per [these installation instructions](https://github.com/astefanutti/decktape)
+   2. Update the `decktape` configuration in `/path/to/custom/production.conf`
+
+   Note, by default the `decktape` configuration property looks as follows:
+
+   ```
+   gitpitch {
+       decktape {
+           home = "../decktape"
+       }
+   ```
+
+   Update the value of this property to match the location where you have installed `decktape` on your server. 
+
+   As a final step to ensure your `decktape` installation is compatible with the GitPitch server, you must move the `phantomjs` binary (that you downloaded during decktape install) into a `bin` directory inside your `decktape` installation directory. The final file layout for this binary executable file should look as follows:
+
+   ```
+   /path/to/decktape/bin/phantomjs
+   ```
+
 ### Step 3. Launch Production Server
 
 Once you have completed updated your custom `production.conf` configuration you are ready to launch your GitPitch server using the `server-{release}.zip` created in Step 1. 
