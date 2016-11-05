@@ -42,6 +42,8 @@ http://localhost:9000/user/repo/branch
 
 Where `user`, `repo`, and `branch` correspond to a valid Git repository. If `branch` is not specified, the server defaults to looking in the `master` branch for the `repo` indicated to find the `PITCHME.md` and `PITCHME.yaml` files.
 
+> Note: Your locally installed server is almost fully functional at this point. The one missing feature is [Slideshow Printing](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Printing) which is not yet enabled. To enable printing see the [production configuration](https://github.com/gitpitch/gitpitch/wiki/Server-Deploy-Instructions#step-2-create-production-config) section in the [server deployment](https://github.com/gitpitch/gitpitch/wiki/Server-Deploy-Instructions) page. 
+
 ### Build Production Bundle
 
 To build a distribution bundle for the GitPitch server for deployment in a `production` environment see the Wiki section [Server Deploy Instructions](Server-Deploy-Instructions).
