@@ -19,13 +19,13 @@ For example, the following file hierarchy demonstrates an example layout within 
 Using the `p` query parameter on a slideshow URL you can specify which presentation to render. For example, the render the `talk-1` presentation use the following URL:
 
 ```
-https://gitpitch.com/user/repo/branch?b=talk-1
+https://gitpitch.com/user/repo/branch?p=talk-1
 ```
 
 To render the `talk-3` presentation simply update the value of the `p` query parameter on the URL:
 
 ```
-https://gitpitch.com/user/repo/branch?b=talk-3
+https://gitpitch.com/user/repo/branch?p=talk-3
 ```
 
 
