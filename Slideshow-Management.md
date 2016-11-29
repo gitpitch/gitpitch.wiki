@@ -5,4 +5,15 @@ The basic recommendation for developers creating GitPitch slideshow presentation
 1. Feature branches are generally recommended for developing any content under Git source control, code or presentation.
 2. Feature branches benefit from special developer friendly [GitPitch Caching](GitPitch-Caching) behavior.
 
-By default, each branch
+
+### Single Presentation per Branch
+
+By default, the GitPitch server will look for your `PITCHME.md` and optionally a `PITCHME.yaml` file in the root directory of your repository. Using the standard GitPitch URL these `PITCHME` files can be accessed on any `branch` within your repo and turned into a slideshow presentation as follows:
+
+```
+https://gitpitch.com/user/repo/branch
+```
+
+### Multiple Presentations per Branch
+
+
