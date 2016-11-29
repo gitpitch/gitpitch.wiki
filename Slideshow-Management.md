@@ -12,9 +12,11 @@ Sometimes you may find yourself wanting to build a series of related presentatio
 
 GitPitch provides a simple mechanism that allows you to tell the server to look for the `PITCHME.md` and optionally a `PITCHME.yaml` file in a custom sub-directory within your repository. This gives you the ability to create multiple presentations within a single branch using a unique sub-directory for the individual content of each presentation.
 
-For example, the following file hierarchy demonstrates an example layout within a single Git repo where 3 different slideshow presentations are being managed using a common set of assets:
+For example, the following file hierarchy demonstrates an example layout within a single Git repo where 3 different slideshow presentations are being managed:
 
 ![HIERARCHY](images/multi-hierarchy.png)
+
+The presentations `talk-1`, `talk-2`, and `talk-3` are sharing a common set of assets found in the `assets` directory.
 
 Using the `p` query parameter on a slideshow URL you can specify which presentation to render. For example, the render the `talk-1` presentation use the following URL:
 
