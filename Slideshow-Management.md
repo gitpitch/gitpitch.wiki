@@ -6,7 +6,7 @@ By default, the GitPitch server will look for your `PITCHME.md` and optionally a
 https://gitpitch.com/user/repo/branch
 ```
 
-### Working with Multiple Presentations
+### Sharing Assets Across Multiple Presentations
 
 Sometimes you may find yourself wanting to build a series of related presentations within a single branch within your Git repo. Collectively these presentations may share common assets such as images, backgrounds, and even custom CSS styling. The management of these assets can be a lot easier when there is only a single copy of each asset and that asset is maintained within a dedicated branch for your presentations.
 
