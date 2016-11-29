@@ -16,7 +16,7 @@ For example, the following file hierarchy demonstrates an example layout within 
 
 ![HIERARCHY](images/multi-hierarchy.png)
 
-The presentations `talk-1`, `talk-2`, and `talk-3` are sharing a common set of assets found in the `assets` directory.
+In this example, the presentations `talk-1`, `talk-2`, and `talk-3` are sharing a common set of assets found in the `assets` directory.
 
 Using the `p` query parameter on a slideshow URL you can specify which presentation to render. For example, the render the `talk-1` presentation use the following URL:
 
