@@ -1,6 +1,6 @@
 [[images/gp-banner.jpg]]
 
-By default, the GitPitch server will look for your `PITCHME.md` and optionally a `PITCHME.yaml` file in the root directory of your repository. Using the standard GitPitch URL these `PITCHME` files can be accessed on any `branch` within your repo and turned into a slideshow presentation as follows:
+By default, the GitPitch server will look for your `PITCHME.md` and optionally a `PITCHME.yaml` file in the root directory of your repository. Using the standard GitPitch URL these `PITCHME` files can be accessed by the server on any `branch` within your repo and turned into a slideshow presentation as follows:
 
 ```
 https://gitpitch.com/user/repo/branch
@@ -8,4 +8,7 @@ https://gitpitch.com/user/repo/branch
 
 ### Working with Multiple Presentations
 
-Sometimes you may find yourself wanting to build a series of presentations within a single Git repo branch. 
+Sometimes you may find yourself wanting to build a series of presentations within a single Git repo branch. Collectively these presentations may share common assets such as images, backgrounds, and even custom CSS styling.
+
+GitPitch provides a simple mechanism for you to tell the server to look for your `PITCHME.md` and optionally a `PITCHME.yaml` file in a custom sub-directory within your repository.
+
