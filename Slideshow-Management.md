@@ -14,7 +14,7 @@ GitPitch provides a simple mechanism that allows you to tell the server to look 
 
 For example, the following file hierarchy demonstrates an example layout within a single Git repo where 3 different slideshow presentations are being managed using a common set of assets:
 
-![HIERARCHY](assets/hierarchy.png)
+![HIERARCHY](images/multi-hierarchy.png)
 
 Using the `p` query parameter on a slideshow URL you can specify which presentation to render. For example, the render the `talk-1` presentation use the following URL:
 
