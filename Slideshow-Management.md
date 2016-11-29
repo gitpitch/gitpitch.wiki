@@ -8,7 +8,7 @@ https://gitpitch.com/user/repo/branch
 
 ### Sharing Assets Across Multiple Presentations
 
-Sometimes you may find yourself wanting to build a series of related presentations within a single branch within your Git repo. Collectively these presentations may share common assets such as images, backgrounds, and even custom CSS styling. The management of these assets can be a lot easier when there is only a single copy of each asset and that asset is maintained within the dedicated branch for your presentations.
+Sometimes you may find yourself wanting to build a series of related presentations within a single branch. Collectively these presentations may share common assets such as [images](Image-Slides), [backgrounds](Background-Setting), and even [custom CSS](Slideshow-Custom-CSS) styling. The management of these assets can be a lot easier when there is only a single copy of each asset and that asset is maintained within the dedicated branch for your presentations.
 
 GitPitch provides a simple mechanism that allows you to tell the server to look for the `PITCHME.md` and optionally a `PITCHME.yaml` file in a custom sub-directory within your repository. This gives you the ability to create multiple presentations within a single branch using a sub-directory for the unique content of each presentation.
 
