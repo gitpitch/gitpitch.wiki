@@ -5,7 +5,9 @@ The principal recommendation for developers creating GitPitch slideshow presenta
 1. Feature branches are generally recommended for developing any content under Git source control, code or presentation.
 2. Feature branches benefit from special developer friendly [GitPitch Caching](GitPitch-Caching) behavior.
 
+When you are done developing content for your presentation you may want to merge your `feature branch` back into your `master` branch before sharing the URL to your slideshow. Alternatively, you may decide to publish your slideshow presentation directly from your `feature branch`.
 
+Whether you chose to share your slideshow presentation from `master` or from within a `feature branch` is entirely up to you. 
 
 ### Single Presentation per Repo Branch
 
