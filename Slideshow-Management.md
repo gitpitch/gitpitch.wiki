@@ -30,5 +30,5 @@ To render the `talk-3` presentation simply update the value of the `p` query par
 https://gitpitch.com/user/repo/branch?p=talk-3
 ```
 
-If the `p` query parameter is not specified or left blank then the GitPitch server will revert to its default rendering rules looking for `PITCHME` files in the root directory of the repo.
+If the `p` query parameter is not specified or left blank then the GitPitch server will revert to its default rendering rules looking for the `PITCHME` files in the root directory of the repo.
 
