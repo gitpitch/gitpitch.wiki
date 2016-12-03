@@ -8,7 +8,7 @@ To customize the theme for your slideshow presentation do the following:
 
 1. Create a custom CSS stylesheet that overrides any properties in the theme stylesheet
 1. Add that custom CSS stylesheet to your Git repo
-3. Register your custom CSS stylesheet in your **PITCHME.yaml**
+3. [Register your custom CSS](Slideshow-Custom-CSS) stylesheet in your **PITCHME.yaml**
 
 For example, assume `assets/css/PITCHME.css` is added to your Git repo. Register it in your **PITCHME.yaml** as follows:
 
