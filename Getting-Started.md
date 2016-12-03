@@ -4,8 +4,8 @@ GitPitch is designed to help GitHub, GitLab, and BitBucket developers get the wo
 
 Here are some sample GitPitch about the GitPitch service itself to help get you started:
 
-- [GitPitch Hello World Slideshow](https://gitpitch.com/gitpitch/hello-world)
-- [GitPitch Hello World Markdown ](https://github.com/gitpitch/hello-world/blob/master/PITCHME.md)
+- [GitPitch Hello World Slideshow](https://gitpitch.com/gitpitch/gitpitch)
+- [GitPitch Hello World Markdown ](https://github.com/gitpitch/gitpitch/blob/master/PITCHME.md)
 - [GitPitch Kitchen Sink Slideshow](https://gitpitch.com/gitpitch/kitchen-sink)
 - [GitPitch Kitchen Sink Markdown ](https://github.com/gitpitch/kitchen-sink/blob/master/PITCHME.md)
 
