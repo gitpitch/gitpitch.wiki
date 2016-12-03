@@ -28,7 +28,7 @@
 
 ####Slideshow Look and Feel
 
-* [Slideshow Settings YAML](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Settings)
+* [PITCHME.yaml Settings](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Settings)
 * [Theme Setting](https://github.com/gitpitch/gitpitch/wiki/Theme-Setting)
 * [Background Setting](https://github.com/gitpitch/gitpitch/wiki/Background-Setting)
 * [Logo Setting](https://github.com/gitpitch/gitpitch/wiki/Logo-Setting)
