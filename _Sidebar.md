@@ -78,8 +78,8 @@
 
 ####GitPitch Tips
 
-* [Slideshow Management](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Management)
 * [Asset Management](https://github.com/gitpitch/gitpitch/wiki/Asset-Management)
+* [Asset Sharing](https://github.com/gitpitch/gitpitch/wiki/Asset-Sharing)
 * [GitPitch Caching](https://github.com/gitpitch/gitpitch/wiki/GitPitch-Caching)
 
 ---
