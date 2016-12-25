@@ -46,7 +46,7 @@
 * [Loop Setting](https://github.com/gitpitch/gitpitch/wiki/Loop-Setting)
 * [RTL Setting](https://github.com/gitpitch/gitpitch/wiki/RTL-Setting)
 * [Transition Setting](https://github.com/gitpitch/gitpitch/wiki/Transition-Setting)
-* [Mouse Wheel Nav Setting](https://github.com/gitpitch/gitpitch/wiki/Mouse-Wheel-Setting)
+* [Mouse Wheel Setting](https://github.com/gitpitch/gitpitch/wiki/Mouse-Wheel-Setting)
 
 ---
 
