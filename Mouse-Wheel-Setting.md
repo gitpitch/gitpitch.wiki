@@ -8,4 +8,4 @@ By default, this type of mouse wheel navigation is disabled. To enable the `Mous
 mousewheel : true
 ```
 
-As soon as the **PITCHME.yaml** is pushed to your Git repo your slideshow will permit slide navigation visa a mouse wheel for your slideshow.
+As soon as the **PITCHME.yaml** is pushed to your Git repo your slideshow will permit slide navigation via a mouse wheel.
