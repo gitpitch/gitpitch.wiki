@@ -18,3 +18,5 @@ These settings can also be used to control the overall behavior of the presentat
 - [Slideshow Loop Setting](Loop-Setting)
 - [Slideshow RTL Setting](RTL-Setting)
 - [Slideshow Transition Setting](Transition-Setting)
+- [Mouse Wheel Setting](Mouse-Wheel-Setting)
+
