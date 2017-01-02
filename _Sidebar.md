@@ -82,6 +82,7 @@
 * [Asset Management](https://github.com/gitpitch/gitpitch/wiki/Asset-Management)
 * [Asset Sharing](https://github.com/gitpitch/gitpitch/wiki/Asset-Sharing)
 * [GitPitch Caching](https://github.com/gitpitch/gitpitch/wiki/GitPitch-Caching)
+* [Google Analytics](https://github.com/gitpitch/gitpitch/wiki/Google-Analytics)
 
 ---
 
