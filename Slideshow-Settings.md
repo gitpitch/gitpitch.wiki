@@ -20,3 +20,7 @@ These settings can also be used to control the overall behavior of the presentat
 - [Slideshow Transition Setting](Transition-Setting)
 - [Mouse Wheel Setting](Mouse-Wheel-Setting)
 
+Additional settings:
+
+- [Google Analytics](Google-Analytics)
+
