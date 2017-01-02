@@ -1,3 +1,5 @@
+[[images/gp-banner.jpg]]
+
 GitPitch supports Google Analytics tracking for your GitPitch presentations. To enabled this feature, simply add the `gatoken` property to the `PITCHME.yaml` for your presentation. For example:
 
 ```
