@@ -12,7 +12,7 @@ To launch the slideshow presentation you will need to open the `index.html` file
 python -m SimpleHTTPServer
 ```
 
-If you have `Python 3` installed on your local system you can move into the top-level directory within the expanded zip archive and launch a simple HTTP server as follows:
+Alternatively, if you have `Python 3` installed on your local system, you can launch a simple HTTP server as follows:
 
 ```
 python3 -m http.server
