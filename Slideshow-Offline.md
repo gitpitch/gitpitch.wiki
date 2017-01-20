@@ -12,13 +12,19 @@ To launch the slideshow presentation you will need to open the `index.html` file
 python -m SimpleHTTPServer
 ```
 
-You can then open your GitPitch slideshow presentation in your browser as follows:
+If you have `Python 3` installed on your local system you can move into the top-level directory within the expanded zip archive and launch a simple HTTP server as follows:
+
+```
+python3 -m http.server
+```
+
+You are not limited to Python based HTTP severs. You can use any local HTTP server you like to serve your slideshow presentation. If you are unsure what HTTP server to use then this really useful [Web Servers GitHub GIST](https://gist.github.com/willurd/5720255) provides an extensive selection of simple-to-use HTTP servers.
+
+After starting your HTTP server you can then open your GitPitch slideshow presentation in your browser as follows:
 
 ```
 http://localhost:8000
 ```
-
-You can use any local HTTP server you like to serve your slideshow presentation. If you are unsure what HTTP server to use then this really useful [Web Servers GitHub GIST](https://gist.github.com/willurd/5720255) provides an extensive selection of simple-to-use HTTP servers.
 
 Note: As [GIST Slides](GIST-Slides) and [Video Slides](Video-Slides) are dependent on Internet access, both are automatically disabled in `offline` slideshow presentations.
 
