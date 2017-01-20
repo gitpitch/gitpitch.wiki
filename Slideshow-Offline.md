@@ -18,7 +18,7 @@ If you have `Python 3` installed on your local system you can move into the top-
 python3 -m http.server
 ```
 
-You are not limited to Python based HTTP severs. You can use any local HTTP server you like to serve your slideshow presentation. If you are unsure what HTTP server to use then this really useful [Web Servers GitHub GIST](https://gist.github.com/willurd/5720255) provides an extensive selection of simple-to-use HTTP servers.
+You are not limited to Python based HTTP servers. You can use any local HTTP server you like to serve your slideshow presentation. If you are unsure what HTTP server to use then this really useful [Web Servers GitHub GIST](https://gist.github.com/willurd/5720255) provides an extensive selection of simple-to-use HTTP servers.
 
 After starting your HTTP server you can then open your GitPitch slideshow presentation in your browser as follows:
 
