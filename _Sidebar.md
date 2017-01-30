@@ -4,7 +4,7 @@
 * [Getting Started](https://github.com/gitpitch/gitpitch/wiki/Getting-Started)
 * [How It Works](https://github.com/gitpitch/gitpitch/wiki/How-It-Works)
 * [How It Works With Branches](https://github.com/gitpitch/gitpitch/wiki/How-It-Works-With-Branches)
-* [GitHub | GitLab | Bitbucket](https://github.com/gitpitch/gitpitch/wiki/Switching-Git-Service)
+* [Supported Git Services](https://github.com/gitpitch/gitpitch/wiki/Supported-Git-Services)
 
 ---
 
