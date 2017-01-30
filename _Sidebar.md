@@ -5,6 +5,7 @@
 * [How It Works](https://github.com/gitpitch/gitpitch/wiki/How-It-Works)
 * [How It Works With Branches](https://github.com/gitpitch/gitpitch/wiki/How-It-Works-With-Branches)
 * [GitHub | GitLab | Bitbucket](https://github.com/gitpitch/gitpitch/wiki/Switching-Git-Service)
+
 ---
 
 ####Slideshow Basics
