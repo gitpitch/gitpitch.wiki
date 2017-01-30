@@ -6,7 +6,7 @@ By default, the GitPitch server hosted on [GitPitch.com](https://gitpitch.com) i
 - [GitLab.com](https://gitlab.com)
 - [Bitbucket.org](https://bitbucket.org)
 
-By default,[GitPitch.com](https://gitpitch.com) communicates with [GitHub.com](https://github.com).
+By default, [GitPitch.com](https://gitpitch.com) communicates with [GitHub.com](https://github.com).
 
 To switch to a specific **GRS** service on GitPitch you have two choices:
 
