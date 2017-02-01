@@ -8,7 +8,7 @@ The GitPitch server hosted on [GitPitch.com](https://gitpitch.com) is capable of
 
 By default, the [GitPitch.com](https://gitpitch.com) server is configured to communicate with [GitHub.com](https://github.com).
 
-In order to tell the GitPitch server to communicate with a specific **GRS** service you have two choices:
+In order to tell the GitPitch server to communicate with a specific **GRS** service, where your presentation may reside, you have two choices:
 
   2. Manually specify a `grs` query parameter on your presentation URL:
 
