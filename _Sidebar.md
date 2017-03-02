@@ -24,6 +24,7 @@
 * [Math Notation Slides](https://github.com/gitpitch/gitpitch/wiki/Math-Notation-Slides)
 * [HTML Slides](https://github.com/gitpitch/gitpitch/wiki/HTML-Slides)
 * [Fragment Slides](https://github.com/gitpitch/gitpitch/wiki/Fragment-Slides)
+* [Chart Slides](https://github.com/gitpitch/gitpitch/wiki/Chart-Slides
 
 ---
 
