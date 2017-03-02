@@ -1,6 +1,6 @@
 [[images/gp-banner.jpg]]
 
-You can easily add beautifully rendered line, bar, pie, radial, etc. charts to your presentation using the [reveal.js plugin for Chart.js](https://github.com/rajgoel/reveal.js-plugins/tree/master/chart).
+Add beautifully rendered line, bar, pie, radial, etc. charts to your presentation using the [reveal.js plugin for Chart.js](https://github.com/rajgoel/reveal.js-plugins/tree/master/chart).
 
 [[[images/gp-charts.png]]](https://gitpitch.com/gitpitch/feature-demo/charts)
 
