@@ -13,7 +13,7 @@ As soon as the **PITCHME.yaml** is pushed to your Git repo your slideshow will b
 If you need to change the auto-slide delay for individual slides within your presentation, for example if a specific slide would benefit from a longer viewing time, you can add the following syntax to the start of the slide in your **PITCHME.md**:
 
 ```
-#HSLIDE
+---
 <!-- .slide: data-autoslide="10000" -->
 ```
 

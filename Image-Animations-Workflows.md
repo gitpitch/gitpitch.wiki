@@ -5,19 +5,19 @@ Background images are also a very effective tool for presenting sequences of ima
 The most succinct and effective way to present this image-based workflow in a GitPitch presentation is to use a series of [background](Image-Slides#background) images as follows:
 
 ```
-#HSLIDE
+---
 
 ## Introducing Workflow
 
-#VSLIDE?image=assets/img0.png
++++?image=assets/img0.png
 <!-- .slide: data-background-transition="none" -->
-#VSLIDE?image=assets/img1.png
++++?image=assets/img1.png
 <!-- .slide: data-background-transition="none" -->
-#VSLIDE?image=assets/img2.png
++++?image=assets/img2.png
 <!-- .slide: data-background-transition="none" -->
-#VSLIDE?image=assets/img3.png
++++?image=assets/img3.png
 <!-- .slide: data-background-transition="none" -->
-#VSLIDE?image=assets/img4.png
++++?image=assets/img4.png
 <!-- .slide: data-background-transition="none" -->
 ```
 
@@ -26,23 +26,23 @@ The most succinct and effective way to present this image-based workflow in a Gi
 Note, you can also achieve a similar result using a sequence of [inline](Image-Slides#inline) images:
 
 ```
-#HSLIDE
+---
 
 ## Introducing Workflow
 
-#VSLIDE
++++
 <!-- .slide: data-background-transition="none" -->
 ![0](image=assets/img0.png)
-#VSLIDE
++++
 <!-- .slide: data-background-transition="none" -->
 ![1](image=assets/img1.png)
-#VSLIDE
++++
 <!-- .slide: data-background-transition="none" -->
 ![2](image=assets/img2.png)
-#VSLIDE
++++
 <!-- .slide: data-background-transition="none" -->
 ![3](image=assets/img3.png)
-#VSLIDE
++++
 <!-- .slide: data-background-transition="none" -->
 ![4](image=assets/img4.png)
 ```

@@ -41,7 +41,7 @@ To embed a background video within a GitPitch slide simply specify a `video` val
 Here is an example that demonstrates how to embed an MP$ video as a slide background:
 
 ```
-#HSLIDE?video=http://clips.vorwaerts-gmbh.de/big_buck_bunny.mp4
+---?video=http://clips.vorwaerts-gmbh.de/big_buck_bunny.mp4
 ```
 A video embedded in this way will appear to fill the entire slide. Typically such usage does not encourage additional markdown content on the slide.
 

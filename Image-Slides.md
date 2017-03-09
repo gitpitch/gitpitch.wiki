@@ -34,7 +34,7 @@ Slide background images are another feature powered by standard Markdown but uni
 To embed a background image within a GitPitch slide simply specify an `image` value when declaring a [slide delimiter](Slide-Delimiters) in your PITCHME.md markdown file. For example, here is a declaration of a background image that can be found at a relative URL within a Git repo: 
 
 ```
-#HSLIDE?image=assets/bg.jpg
+---?image=assets/bg.jpg
 ```
 
 > Note: **SVG** images are not supported at relative URLS. For **SVG** you must use absolute URLs external to your Git repo.
@@ -42,7 +42,7 @@ To embed a background image within a GitPitch slide simply specify an `image` va
 Here is a declaration of a slide background image that can be found at an absolute URL external to the Git repo: 
 
 ```
-#HSLIDE?image=http://spark.apache.org/docs/latest/img/cluster-overview.png
+---?image=http://spark.apache.org/docs/latest/img/cluster-overview.png
 ```
 
 Slide background images can be used in two distinct ways:
