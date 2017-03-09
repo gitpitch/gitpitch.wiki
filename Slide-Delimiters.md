@@ -61,4 +61,4 @@ Adiós!
 
 ```
 
-> See [Custom Slide Delimiters](Custom-Slide-Delimiters) to learn how to configure custom delimiters for your presentations.
+> See [Custom Slide Delimiters](Custom-Slide-Delimiters) to learn how to configure custom delimiters for your presentations. Can be very useful to ensure compatibility with 3rd party Markdown editing tools.
