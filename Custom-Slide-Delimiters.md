@@ -17,12 +17,12 @@ If these properties are set in your **PITCHME.yaml** file then these custom deli
 
 In addition to these two properties there are two additional properties called `horz-delim-regexp` and `vert-delim-regexp` respectively. These properties are optional. They should be used wherever your chosen custom delimiters use `special characters` in the context of regular expressions.
 
-For example, to set your `horizontal` and `vertical` delimiters to `---` and `+++` respectively add the following properties to your **PITCHME.yaml** file:
+For example, to shorten the `horizontal` and `vertical` [default slide delimiters](Slide-Delimiters) to `--` and `++` respectively add the following properties to your **PITCHME.yaml** file:
 
 ```
-horz-delim : ---
-vert-delim : +++
-vert-delim-regexp : \+\+\+
+horz-delim : --
+vert-delim : ++
+vert-delim-regexp : \+\+
 ```
 
 In this example, the custom horizontal delimiter is using the `-` character which is not considered a special character so there is no need to use the `horz-delim-regexp` property. However, the custom vertical delimiter is using the `+` character which is a special character, so we must also use the `vert-delim-regexp` property. 
