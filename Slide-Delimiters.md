@@ -58,3 +58,5 @@ Goodbye!
 Adiós!
 
 ```
+
+> See [Custom Slide Delimiters](Custom-Slide-Delimiters) to learn how to configure custom delimiters for your presentations.
