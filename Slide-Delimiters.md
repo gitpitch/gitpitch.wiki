@@ -16,6 +16,8 @@ To denote the start of a vertical slide simply add the following delimiter in yo
 +++
 ```
 
+> Note: The old `#HSLIDE` and `#VSLIDE` delimiters have been retired. We recommend using these new, simplified slide delimiters in all future presentations.
+
 By using a combination of `horizontal` and `vertical` slides you can customize the navigation within your slideshow presentation. Typically `vertical` slides are used to present information below a top-level `horizontal` slide.
 
 For example, a very simple two slide **PITCHME.md** presentation can be created as follows:
