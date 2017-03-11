@@ -61,3 +61,8 @@ GitPitch slideshow presentations are designed for sharing. You can:
 ## GitPitch slideshow presentations just work
 
 GitPitch requires no sign-up. And no configuration. Just add **PITCHME.md** ;)
+
+
+## GitPitch bonus feature!
+
+Need to create multiple slideshow presentations that all share common assets (css, images, etc.) in a single git repo? You can do that too. Check out the [Asset Sharing](Asset-Sharing) page on the Wiki.
