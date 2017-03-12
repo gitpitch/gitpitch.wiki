@@ -47,6 +47,10 @@ Or further [customize the look and feel](https://github.com/gitpitch/gitpitch/wi
 
 ![SLIDESHOW](http://res.cloudinary.com/gitpitch/image/upload/github-integration/gp-slideshow-bg-style.png)
 
+## GitPitch slideshow presentations are composable
+
+Create and deliver content and course materials as a series of slideshow presentations that all share common assets (css, images, etc.) in a single git repo. Check out the [GitPitch Asset Sharing](Asset-Sharing) page on the Wiki.
+
 ## GitPitch slideshow presentations are social
 
 GitPitch slideshow presentations are designed for sharing. You can:
@@ -57,10 +61,6 @@ GitPitch slideshow presentations are designed for sharing. You can:
 - [Share](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Sharing) any GitPitch presentation on Twitter, LinkedIn, etc
 - [Print](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Printing) any GitPitch presentation as PDF document
 - [Download and present](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Offline) any GitPitch presentation offline
-
-## GitPitch slideshow presentations are composable
-
-Create and deliver content and course materials as a series of slideshow presentations that all share common assets (css, images, etc.) in a single git repo. Check out the [GitPitch Asset Sharing](Asset-Sharing) page on the Wiki.
 
 ## GitPitch slideshow presentations just work
 
