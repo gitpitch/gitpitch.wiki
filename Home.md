@@ -58,11 +58,11 @@ GitPitch slideshow presentations are designed for sharing. You can:
 - [Print](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Printing) any GitPitch presentation as PDF document
 - [Download and present](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Offline) any GitPitch presentation offline
 
+## GitPitch slideshow presentations are composable
+
+Create and deliver content and course materials as a series of slideshow presentations that all share common assets (css, images, etc.) in a single git repo. Check out the [GitPitch Asset Sharing](Asset-Sharing) page on the Wiki.
+
 ## GitPitch slideshow presentations just work
 
 GitPitch requires no sign-up. And no configuration. Just add **PITCHME.md** ;)
 
-
-## GitPitch bonus feature!
-
-Need to create multiple slideshow presentations that all share common assets (css, images, etc.) in a single git repo? You can do that too. Check out the [Asset Sharing](Asset-Sharing) page on the Wiki.
