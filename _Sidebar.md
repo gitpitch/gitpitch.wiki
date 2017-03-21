@@ -82,8 +82,9 @@
 
 ####GitPitch Tips
 
-* [Asset Management](https://github.com/gitpitch/gitpitch/wiki/Asset-Management)
+* [Modular Markdown](https://github.com/gitpitch/gitpitch/wiki/Modular-Markdown)
 * [Asset Sharing](https://github.com/gitpitch/gitpitch/wiki/Asset-Sharing)
+* [Asset Management](https://github.com/gitpitch/gitpitch/wiki/Asset-Management)
 * [GitPitch Caching](https://github.com/gitpitch/gitpitch/wiki/GitPitch-Caching)
 * [Google Analytics](https://github.com/gitpitch/gitpitch/wiki/Google-Analytics)
 
