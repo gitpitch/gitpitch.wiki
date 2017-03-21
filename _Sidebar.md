@@ -1,4 +1,4 @@
-####GitPitch Wiki TOC
+#### GitPitch Wiki TOC
 
 * [Home](https://github.com/gitpitch/gitpitch/wiki)
 * [Getting Started](https://github.com/gitpitch/gitpitch/wiki/Getting-Started)
@@ -8,14 +8,14 @@
 
 ---
 
-####Slideshow Basics
+#### Slideshow Basics
 
 * [Slide Markdown](https://github.com/gitpitch/gitpitch/wiki/Slide-Markdown)
 * [Slide Delimiters](https://github.com/gitpitch/gitpitch/wiki/Slide-Delimiters)
 
 ---
 
-####Slideshow Slide Types
+#### Slideshow Slide Types
 
 * [Code Slides](https://github.com/gitpitch/gitpitch/wiki/Code-Slides)
 * [GIST Slides](https://github.com/gitpitch/gitpitch/wiki/GIST-Slides)
@@ -28,7 +28,7 @@
 
 ---
 
-####Slideshow Look and Feel
+#### Slideshow Look and Feel
 
 * [PITCHME.yaml Settings](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Settings)
 * [Theme Setting](https://github.com/gitpitch/gitpitch/wiki/Theme-Setting)
@@ -43,7 +43,7 @@
 
 ---
 
-####Slideshow Behavior
+#### Slideshow Behavior
 
 * [Auto Slide Setting](https://github.com/gitpitch/gitpitch/wiki/Auto-Slide-Setting)
 * [Loop Setting](https://github.com/gitpitch/gitpitch/wiki/Loop-Setting)
@@ -53,7 +53,7 @@
 
 ---
 
-####Slideshow Controls
+#### Slideshow Controls
 
 * [Slideshow Fullscreen Mode](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Fullscreen-Mode)
 * [Slideshow Overview Mode](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Overview-Mode)
@@ -62,7 +62,7 @@
 
 ---
 
-####Slideshow Tricks & Tweaks
+#### Slideshow Tricks & Tweaks
 
 * [Custom Slide Delimiters](https://github.com/gitpitch/gitpitch/wiki/Custom-Slide-Delimiters)
 * [Image Animations / Workflows](https://github.com/gitpitch/gitpitch/wiki/Image-Animations-Workflows)
@@ -70,7 +70,7 @@
 
 ---
 
-####GitPitch Social
+#### GitPitch Social
 
 * [Slideshow GitHub Badge](https://github.com/gitpitch/gitpitch/wiki/Slideshow-GitHub-Badge)
 * [Slideshow Embedding](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Embedding)
@@ -80,7 +80,7 @@
 
 ---
 
-####GitPitch Tips
+#### GitPitch Tips
 
 * [Modular Markdown](https://github.com/gitpitch/gitpitch/wiki/Modular-Markdown)
 * [Asset Sharing](https://github.com/gitpitch/gitpitch/wiki/Asset-Sharing)
@@ -90,7 +90,7 @@
 
 ---
 
-####Appendix
+#### Appendix
 
 * [Server Build Instructions](https://github.com/gitpitch/gitpitch/wiki/Server-Build-Instructions)
 * [Server Deploy Instructions](https://github.com/gitpitch/gitpitch/wiki/Server-Deploy-Instructions)
