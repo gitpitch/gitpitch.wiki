@@ -10,4 +10,4 @@ You might also want to consider using dedicated CDN services for your images and
 
 Regardless of where you host your assets we recommend using `size optimized` assets for use on the Web, such as compressed, lossless image formats etc. To help you do just that we have released a simple command line tool on GitHub called the `asset-optimizer` which you can use to quickly optimize all of your slideshow presentation assets.
 
-The `asset-optimizer` tool is documented and available [here](https://github.com/gitpitch/asset-optimizer).
+The `asset-optimizer` tool is documented and available [here](https://github.com/gitpitch/asset-optimizer). Alternatively, check out the excellent `png` and `jpeg` image compression service at [tinypng.com](https://tinypng.com).
