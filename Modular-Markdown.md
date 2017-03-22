@@ -8,7 +8,9 @@ By specifying an `?include=path/to/external.md` value when declaring a slide del
 ## Modular Markdown Demo
 
 ---?include=md/intro.md
+
 ---?include=md/demo.md
+
 ---?include=md/summary.md
 ```
 
