@@ -8,6 +8,7 @@ There are three ways to embed images within a GitPitch presentation:
 1. [Image Animations / Workflows](Image-Animations-Workflows)
 
 <a name="inline" />
+
 #### Slide Inline Images
 
 Using standard Markdown image syntax an image can be embedded within any slide. For a quick reference on image syntax see the [Mastering Markdown Guide](https://guides.github.com/features/mastering-markdown/). Here is an example that demonstrates how to embed an inline image found at a relative URL within a Git repo: 
@@ -27,6 +28,7 @@ Alternatively, to embed an inline image found at an absolute URL external to the
 An image embedded in this way will appear inline, optionally surrounded by additional markdown content on the slide. For best results, use high-resolution images, ideally size optimized for use on the Web.
 
 <a name="background" />
+
 #### Slide Background Images
 
 Slide background images are another feature powered by standard Markdown but unique to GitPitch. Background images scale to fill the entire background of any slide on which they are defined. This can provide an optimal viewing experience.
