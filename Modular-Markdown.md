@@ -12,7 +12,7 @@ By specifying an `?include=path/to/external.md` value when declaring a slide del
 ---?include=md/summary.md
 ```
 
-This simple example demonstrates the inclusion of three markdown files found in the `md` directory. The included markdown files can contain any number of slides using the standard [slide delimiters](Slide-Delimiters). See the following [sample presentation](https://gitpitch.com/gitpitch/feature-demo/composable-markdown) for a detailed demonstration of modular presentation design.
+This simple example demonstrates the inclusion of three markdown files found in the `md` directory. The included markdown files can contain any number of slides using the standard [slide delimiters](Slide-Delimiters). See the following [sample presentation](https://gitpitch.com/gitpitch/feature-demo/modular-markdown) for a detailed demonstration of modular presentation design.
 
 #### Composable Presentations
 
