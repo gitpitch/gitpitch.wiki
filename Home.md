@@ -49,7 +49,7 @@ Or further [customize the look and feel](https://github.com/gitpitch/gitpitch/wi
 
 ## GitPitch slideshow presentations are composable
 
-Create and deliver content and course materials as a series of slideshow presentations using modular markdown and shared assets (css, images, etc.) in a single git repo. Check out the [GitPitch Modular Markdown](Modular-Markdown) and [GitPitch Asset Sharing](Asset-Sharing) pages on the Wiki.
+Create and deliver content and course materials as a series of slideshow presentations using [modular markdown](Modular-Markdown) and [shared assets](Asset-Sharing) (css, images, etc.) in a single git repo.
 
 ## GitPitch slideshow presentations are social
 
