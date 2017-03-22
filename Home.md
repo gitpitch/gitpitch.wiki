@@ -47,7 +47,7 @@ Or further [customize the look and feel](https://github.com/gitpitch/gitpitch/wi
 
 ![SLIDESHOW](http://res.cloudinary.com/gitpitch/image/upload/github-integration/gp-slideshow-bg-style.png)
 
-## GitPitch slideshow presentations are composable
+## GitPitch slideshow presentations are modular
 
 Create and deliver content and course materials as a series of slideshow presentations using [modular markdown](Modular-Markdown) and [shared assets](Asset-Sharing) (css, images, etc.) in a single git repo.
 
