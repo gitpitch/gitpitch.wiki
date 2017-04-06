@@ -64,7 +64,7 @@ Once you have created your custom `production.conf` you will need to make the fo
 
 3. Update **GitPitch Git Repo Services Configuration**
 
-   Enabled or disable (delete) the GRS configuration to match the Git services you plan to use with your GitPitch server installation.
+   Enabled or disable (delete) the GRS configuration to match the Git services you plan to use with your GitPitch server installation. See the description in [Git Repo Services](https://github.com/gitpitch/gitpitch/wiki/Git-Repo-Services) for further details regarding default and custom configuration.
 
    ```
     git {
