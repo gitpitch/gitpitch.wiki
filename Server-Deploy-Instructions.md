@@ -2,11 +2,17 @@
 
 The GitPitch server is a [Play Framework 2.5.x](https://playframework.com/) Web application. For a detailed description of the steps required to deploy the GitPitch server into production see the [Using Play in Production](https://playframework.com/documentation/2.5.x/Production) documentation.
 
-For a brief overview of what's involved when deploying your own GitPitch server see the following:
+For a brief overview of what's involved when deploying your own GitPitch server see the following within your cloned repo:
 
 ### Step 1. Build Production Bundle
 
-The first step involves the creation of the `production` bundle. To build the GitPitch server you will need the [sbt build tool](http://www.scala-sbt.org/), the default Scala and Java build tool for Play Framework applications. If you do not have `sbt` installed on your local system, please go ahead and [install it now](http://www.scala-sbt.org/).
+The first step involves the creation of the `production` bundle. 
+
+```
+git clone https://github.com/gitpitch/gitpitch.git
+```
+
+To build the GitPitch server you will need the [sbt build tool](http://www.scala-sbt.org/), the default Scala and Java build tool for Play Framework applications. If you do not have `sbt` installed on your local system, please go ahead and [install it now](http://www.scala-sbt.org/).
 
 To build a distribution bundle for the GitPitch server in a `production environment` do the following:
 
