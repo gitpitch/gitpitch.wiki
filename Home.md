@@ -1,6 +1,6 @@
 ## What is GitPitch?
 
-### Slideshow Presentations For Developers on GitHub, GitLab and Bitbucket
+### Slideshow Presentations For Everyone on GitHub, GitLab and Bitbucket
 
 GitPitch is a service that turns **[PITCHME.md](https://gitpitch.com/#gitpitch-pitchme-markdown)** markdown into online and offline, interactive slideshows. You can use it to promote, pitch or present anything from designs and best practices, to code snippets and complete frameworks.
 
@@ -10,9 +10,10 @@ Each slideshow presentation is made instantly available online just as soon as y
 
 ## Is GitPitch for you?
 
-If you ever find yourself needing to present a concept, design, library, integration, framework, or solution:
+If you ever find yourself needing to present a concept, design, library, integration, framework, or even course work:
 
 - To colleagues, clients or customers
+- To students
 - Or at meetups or conferences
 
 Then GitPitch is for you. Simply capture your ideas in Markdown and let GitPitch automatically turn those ideas into compelling, responsive, online slideshow presentations.
