@@ -1,3 +1,5 @@
+[[images/gp-banner.jpg]]
+
 The basic workflow when working with GitPitch is as follows:
 
 1. Write some Markdown using your favorite text editor
