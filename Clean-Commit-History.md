@@ -4,12 +4,19 @@ Simply create a feature-branch and do all of your `busy` work in that branch. Th
 
 ```
 git checkout -b presentation-dev-branch
+
 #
-# Now develop your presentation content in this branch, committing as often as you want
+# Now develop your presentation content in this branch,
+# committing as often as you want
 # Then when you are finished, do the following:
 #
+
 git checkout master
 git merge --squash presentation-dev-branch
+
+#
+# Prepare final push to repo
+#
 git add -A
 git commit -m "Completed GitPitch presentation."
 git push
