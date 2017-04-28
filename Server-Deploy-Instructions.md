@@ -48,7 +48,7 @@ Once you have created your custom `production.conf` you will need to make the fo
 
   ```
   hosts {
-      allowed = [".example.com", "localhost:9000", "YOUR-HOST-OR-IP:9000"] 
+      allowed = ["localhost", "127.0.0.1", ".local", "YOUR-HOST-OR-IP:9000"] 
   }
   ```
 
