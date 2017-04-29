@@ -23,7 +23,7 @@ A shortcut syntax is also provided to simplify the use of fragments for these ty
 
 ```
 
-The shortcut syntax uses the `|` operator to indicate a fragment. See the following demo presentation for example usage of this shortcut syntax for markdown fragments:
+The shortcut syntax uses the `|` operator to indicate a fragment. To be treated as fragment-syntax the `|` operator must be the final character on a line that was opened with the `- ` unordered list item syntax. See the following demo presentation for example usage of this shortcut syntax for markdown fragments:
 
 ```
 https://gitpitch.com/gitpitch/feature-demo/frag-shortcut-syntax
