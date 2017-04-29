@@ -24,7 +24,7 @@ assets/md/PITCHME.md
 
 When you update the content in this PITCHME.md file you can then reload your offline presentation in your browser and observe/preview your changes. Note, you may need to clear your browser cache before each reload depending on how your local HTTP Server works.
 
-Then when you are satisfied with your local content and want to start sharing your presentation with a wider audience you can take your final `PITCHME.md` and push it go your git repo.
+Then when you are satisfied with your local content and want to start sharing your presentation with a wider audience you can take your final `PITCHME.md` and push it to your git repo.
 
 ### How About Image Assets?
 
