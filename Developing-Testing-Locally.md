@@ -47,5 +47,5 @@ You can then use a relative URL to access that image in your `PITCHME.md` markdo
 ![PIC](assets/pic.png)
 ```
 
-The final step you need to do is to make sure than you push the contents of this `assets` directory when you are also pushing your `PITCHME.md` to your git repo.
+The final step you need to do is to make sure than you push this `assets` directory and it's contents when you are also pushing your `PITCHME.md` to your git repo.
 
