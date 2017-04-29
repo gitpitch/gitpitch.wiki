@@ -28,7 +28,7 @@ Your notes are only displayed in the speaker notes window. Notes are not display
 6. Dazzle your audience ;)
 
 
-## Speaker Notes PRO Tip!
+## Speaker Notes PRO Tip #1!
 
 If you are developing a presentation and are adding speaker notes to your slides you can quickly review the content of your notes by appending a `?n=true` to the GitPitch URL for your presentation. For example:
 
@@ -37,3 +37,11 @@ https://gitpitch.com/onetapbeyond/gen_metrics?n=true
 ```
 
 When enabled as shown, your notes will appear at the bottom of your slides for quick review.
+
+## Speaker Notes PRO Tip #2!
+
+By default, `gitpitch.com` renders slideshow presentations using `reveal.js v3.3.x`. However, if you want to take advantage of some great new layout features introduced in `v3.4.x` for the speaker notes window you will have to ask GitPitch to render using a more recent `reveal.js` release version. You can do that by simply adding the following configuration property to your `PITCHME.yaml` file:
+
+```
+revealjs: 3.4.1
+```
