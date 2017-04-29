@@ -55,3 +55,5 @@ You can do that by simply adding the following configuration property to your `P
 ```
 revealjs: 3.4.1
 ```
+
+You can learn more about `PITCHME.yaml` and slideshow setting [here](Slideshow-Settings).
