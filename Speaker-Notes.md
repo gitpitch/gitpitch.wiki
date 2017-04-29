@@ -12,7 +12,8 @@ The speakers notes window is powered by the `reveal.js` speaker notes plugin. To
 ## GitPitch Markdown Presentations for Everyone
 
 Note:
-Remember to explain why it's for everyone: no sign-up, nothing to install. Just MD. Then git-commit.
+Remember to explain why it's for everyone: no sign-up, nothing to install.
+Just MD. Then git-commit.
 ```
 
 Your notes are only displayed in the speaker notes window. Notes are not displayed when your presentation is viewed publicly at `gitpitch.com`.
