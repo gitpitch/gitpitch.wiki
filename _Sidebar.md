@@ -67,8 +67,6 @@
 * [Custom Slide Delimiters](https://github.com/gitpitch/gitpitch/wiki/Custom-Slide-Delimiters)
 * [Image Animations / Workflows](https://github.com/gitpitch/gitpitch/wiki/Image-Animations-Workflows)
 * [Slide Direct Links](https://github.com/gitpitch/gitpitch/wiki/Slide-Direct-Links)
-* [Clean Commit History](https://github.com/gitpitch/gitpitch/wiki/Clean-Commit-History)
-* [Developing / Testing Locally](https://github.com/gitpitch/gitpitch/wiki/Developing-Testing-Locally)
 
 ---
 
@@ -87,6 +85,8 @@
 * [Modular Markdown](https://github.com/gitpitch/gitpitch/wiki/Modular-Markdown)
 * [Asset Sharing](https://github.com/gitpitch/gitpitch/wiki/Asset-Sharing)
 * [Asset Management](https://github.com/gitpitch/gitpitch/wiki/Asset-Management)
+* [Clean Commit History](https://github.com/gitpitch/gitpitch/wiki/Clean-Commit-History)
+* [Developing / Testing Locally](https://github.com/gitpitch/gitpitch/wiki/Developing-Testing-Locally)
 * [GitPitch Caching](https://github.com/gitpitch/gitpitch/wiki/GitPitch-Caching)
 * [Google Analytics](https://github.com/gitpitch/gitpitch/wiki/Google-Analytics)
 
