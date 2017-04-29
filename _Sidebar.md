@@ -12,7 +12,6 @@
 
 * [Slide Markdown](https://github.com/gitpitch/gitpitch/wiki/Slide-Markdown)
 * [Slide Delimiters](https://github.com/gitpitch/gitpitch/wiki/Slide-Delimiters)
-* [Speaker Notes Window](https://github.com/gitpitch/gitpitch/wiki/Speaker-Notes-Window)
 
 ---
 
@@ -68,6 +67,12 @@
 * [Custom Slide Delimiters](https://github.com/gitpitch/gitpitch/wiki/Custom-Slide-Delimiters)
 * [Image Animations / Workflows](https://github.com/gitpitch/gitpitch/wiki/Image-Animations-Workflows)
 * [Slide Direct Links](https://github.com/gitpitch/gitpitch/wiki/Slide-Direct-Links)
+
+---
+
+#### Speaker Notes
+
+* [Speaker Notes Window](https://github.com/gitpitch/gitpitch/wiki/Speaker-Notes-Window)
 
 ---
 
