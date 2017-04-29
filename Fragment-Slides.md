@@ -12,6 +12,23 @@ In the following example, when the slide first appears it will display only the 
 - Scala      <!-- .element: class="fragment" -->
 ```
 
+A shortcut syntax is also provided to simply the use of fragments for these types of unordered lists:
+
+```
+- Java
+- JavaScript |
+- Kotlin     |
+- Go         |
+- Scala      |
+
+```
+
+See the following demo presentation for example usage of this shortcut syntax for markdown fragments:
+
+```
+https://gitpitch.com/gitpitch/feature-demo/frag-shortcut-syntax
+```
+
 Fragments can also be used in conjunction with the [HTML Slides](HTML-Slides) feature. For example, the following snippet demonstrates how to reveal table data one row at a time:
 
 ```
