@@ -68,7 +68,7 @@
 * [Image Animations / Workflows](https://github.com/gitpitch/gitpitch/wiki/Image-Animations-Workflows)
 * [Slide Direct Links](https://github.com/gitpitch/gitpitch/wiki/Slide-Direct-Links)
 * [Clean Commit History](https://github.com/gitpitch/gitpitch/wiki/Clean-Commit-History)
-* [Creating / Testing Locally](https://github.com/gitpitch/gitpitch/wiki/Creating-Testing-Locally)
+* [Developing / Testing Locally](https://github.com/gitpitch/gitpitch/wiki/Creating-Testing-Locally)
 
 ---
 
