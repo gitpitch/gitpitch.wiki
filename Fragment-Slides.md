@@ -12,7 +12,7 @@ In the following example, when the slide first appears it will display only the 
 - Scala      <!-- .element: class="fragment" -->
 ```
 
-A shortcut syntax is also provided to simply the use of fragments for these types of unordered lists:
+A shortcut syntax is also provided to simplify the use of fragments for these types of unordered lists:
 
 ```
 - Java
