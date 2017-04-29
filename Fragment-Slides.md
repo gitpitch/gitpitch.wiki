@@ -23,7 +23,7 @@ A shortcut syntax is also provided to simply the use of fragments for these type
 
 ```
 
-See the following demo presentation for example usage of this shortcut syntax for markdown fragments:
+The shortcut syntax uses the `|` operator to indicate a fragment. See the following demo presentation for example usage of this shortcut syntax for markdown fragments:
 
 ```
 https://gitpitch.com/gitpitch/feature-demo/frag-shortcut-syntax
