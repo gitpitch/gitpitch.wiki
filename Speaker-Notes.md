@@ -4,7 +4,7 @@ GitPitch supports a dedicated speaker notes window that can be opened for any Gi
 
 The speaker notes windows also includes a timer that helps keep track of time once you launch the presentation. You can reset the timer at any point by simply clicking/tapping on it.
 
-[Speaker Notes Window Screenshot](xxx)
+[Speaker Notes Window Screenshot](images/speaker-notes-screenshot.png)
 
 The speakers notes window is powered by the `reveal.js` speaker notes plugin. To add a note to any slide simply add a `Note:` followed by the actual text of your note at the end of the slide. For example here is a simple slide with a note appended at the end:
 
