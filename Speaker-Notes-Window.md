@@ -18,6 +18,14 @@ Just MD. Then git-commit.
 
 Your notes are only displayed in the speaker notes window. Notes are not displayed when your presentation is viewed publicly at `gitpitch.com`.
 
+Copy the following link to open a real-world GitPitch presentation that uses the speaker notes feature:
+
+```
+https://gitpitch.com/onetapbeyond/gen_metrics
+```
+
+You can view the presentation online, use the offline feature to download it, and then follow the steps that follow to open the speaker notes window.
+
 ## Speaker Notes Window Step-by-Step
 
 1. Create your traditional presentation content in `PITCHME.md`
