@@ -65,6 +65,12 @@ GitPitch slideshow presentations are designed for sharing. You can:
 - [Print](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Printing) any GitPitch presentation as PDF document
 - [Download and present](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Offline) any GitPitch presentation offline
 
+## GitPitch slideshow presentations are speaker-ready
+
+GitPitch supports a speaker notes window that can be opened for any GitPitch [offline presentation](Slideshow-Offline). The speaker notes window shows the current slide, provides a preview of the upcoming slide, and also includes a timer that helps keep track of time once you launch the presentation.
+
+![Speaker Notes Window Screenshot](images/speaker-notes-screenshot.png)
+
 ## GitPitch slideshow presentations just work
 
 GitPitch requires no sign-up. And no configuration. Just add **PITCHME.md** ;)
