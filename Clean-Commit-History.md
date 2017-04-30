@@ -1,6 +1,6 @@
 [[images/gp-banner.jpg]]
 
-When developing GitPitch presentation content you will often need to commit and push changes so you can preview your presentation during development. The following approach is recommended if you are interested in keeping a clean git commit history in `master`.
+When developing GitPitch presentation content you may need to commit and push changes often so you can preview your presentation during development. The following approach is recommended if you are interested in keeping a clean git commit history in `master`.
 
 Simply create a feature-branch and do all of your `busy` work in that branch. Then when you are happy with your final presentation `PITCHME.md` and associated assets, merge your feature-branch back into your master making sure to use a `squash` on the merge as follows:
 
