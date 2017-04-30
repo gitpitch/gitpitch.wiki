@@ -17,7 +17,8 @@ git checkout master
 git merge --squash presentation-dev-branch
 
 #
-# Prepare final push to repo
+# Bundle all of your commit changes from your branch
+# into a single commit on master ready for one final push
 #
 git add -A
 git commit -m "Completed GitPitch presentation."
