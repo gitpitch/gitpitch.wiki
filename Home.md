@@ -69,7 +69,7 @@ GitPitch slideshow presentations are designed for sharing. You can:
 
 GitPitch supports a speaker notes window that can be opened for any GitPitch [offline presentation](Slideshow-Offline). The speaker notes window shows the current slide, provides a preview of the upcoming slide, and also includes a timer that helps keep track of time once you launch the presentation.
 
-![Speaker Notes Window Screenshot](images/speaker-notes-screenshot.png)
+[[images/speaker-notes-screenshot.png]]
 
 ## GitPitch slideshow presentations just work
 
