@@ -28,4 +28,6 @@ git push
 
 This approach will keep your `master` commit history clean, you will end up with only a single commit comment in your master commit history for you presentation. And if you really want to you can always delete the feature branch you used for dev when you are satisfied you no longer need it.
 
+Note, there are more advantages to simply keeping a clean `master` commit history when using feature branches. See the GiPitch [Caching Policy](GitPitch-Caching) for details.
+
 An alternate approach that bypasses multiple-commits, based on using a `GitPitch Offline Bundle` is [described in detail here](Creating-Testing-Locally).
