@@ -24,6 +24,6 @@ git commit -m "Completed GitPitch presentation."
 git push
 ```
 
-This approach will keep your `master` log history clean, you will end up with only a single commit comment in your master log history for you presentation. And if you really want to you can always delete the feature branch you used for dev when you are satisfied you no longer need it.
+This approach will keep your `master` commit history clean, you will end up with only a single commit comment in your master commit history for you presentation. And if you really want to you can always delete the feature branch you used for dev when you are satisfied you no longer need it.
 
-An alternate approach, based on using a `GitPitch Offline Bundle` is [described in detail here](Creating-Testing-Locally).
+An alternate approach that bypasses multiple-commits, based on using a `GitPitch Offline Bundle` is [described in detail here](Creating-Testing-Locally).
