@@ -1,7 +1,7 @@
 [[images/gp-banner.jpg]]
 
 <a name="slideshow" />
-### Slideshow Caching
+## Slideshow Caching
 
 In order to provide responsive service GitPitch utilizes two distinct levels of caching when generating and serving up slideshow presentations:
 
@@ -13,7 +13,7 @@ If your slideshow presentation does not appear to be reflecting your latest chan
 This caching policy encourages and supports prototyping and development in `feature` branches within your Git repo. It also acknowledges the `master` branch within any Git repo is typically the `stable` branch, where changes are made much less frequently.
 
 <a name="pdf" />
-### PDF Caching
+## PDF Caching
 
 GitPitch supports the printing of GitPitch slideshow presentations as PDF documents. See the [Slideshow Printing](Slideshow-Printing) page for further details. As generating PDF is an expensive operation on the GitPitch server, each PDF for a presentation on the `master` branch is cached on the server for up to 20 minutes.
 
@@ -21,7 +21,7 @@ A PDF for a presentation on a `feature branch` is cached for just 20 seconds. So
 
 
 <a name="offline" />
-### Offline Caching
+## Offline Caching
 
 GitPitch supports the downloading of GitPitch slideshow presentations as zip archive files. See the [Slideshow Offline](Slideshow-Offline) page for further details. As generating offline zip archive files is an expensive operation on the GitPitch server, each zip file for a presentation on the `master` branch is cached on the server for up to 20 minutes.
 
