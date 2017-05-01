@@ -1,6 +1,6 @@
 [[images/gp-banner.jpg]]
 
-The `Theme Setting` gives you the ability to associate a fixed visual theme with your slideshow presentation. If you do not explicitly select one of the available fixed visual themes for your slideshow, then your slideshow will automatically be rendered using the default theme.
+The `Theme Setting` gives you the ability to associate a fixed visual theme with your slideshow presentation. If you do not explicitly select one of the available visual themes for your slideshow, then your slideshow will automatically be rendered using the default theme.
 
 GitPitch supports six distinct visual themes that change the font, colors, spacing etc. of the slide content rendered within a slideshow presentation. The supported themes are named `black`, `moon`, `night`, `beige`, `sky`, and `white` respectively.
 
