@@ -32,21 +32,21 @@ No more Keynote. No more PowerPoint. Just Markdown. Then git-commit on any branc
 
 Each slideshow presentation is beautifully rendered, fully responsive, and highly interactive with a rich set of features including:
 
-- [Markdown](https://github.com/gitpitch/gitpitch/wiki/Slide-Markdown) slides
-- [Code](https://github.com/gitpitch/gitpitch/wiki/Code-Slides) and [GIST](https://github.com/gitpitch/gitpitch/wiki/GIST-Slides) slides
-- [Image](https://github.com/gitpitch/gitpitch/wiki/Image-Slides) and [Video](https://github.com/gitpitch/gitpitch/wiki/Video-Slides) slides
-- [Math Notation](https://github.com/gitpitch/gitpitch/wiki/Math-Notation-Slides) slides
-- [Fragment](https://github.com/gitpitch/gitpitch/wiki/Fragment-Slides) slides
+- [Markdown](Slide-Markdown) slides
+- [Code](Code-Slides) and [GIST](GIST-Slides) slides
+- [Image](Image-Slides) and [Video](Video-Slides) slides
+- [Math Notation](Math-Notation-Slides) and [Chart](Chart-Slides) slides
+- [Fragment](Fragment-Slides) slides
 
 See the [Kitchen Sink Slideshow Presentation](https://gitpitch.com/gitpitch/kitchen-sink) for a live demonstration of GitPitch slideshow features.
 
 ## GitPitch slideshow presentations are customizable
 
-Choose between six distinct [visual themes](https://github.com/gitpitch/gitpitch/wiki/Theme-Setting):
+Choose between six distinct [visual themes](Theme-Setting):
 
 ![SLIDESHOW](http://res.cloudinary.com/gitpitch/image/upload/github-integration/gp-slideshow-night-style.png)
 
-Or further [customize the look and feel](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Settings) of your slideshow presentations using background images, your own logo and even [custom css](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Custom-CSS).
+Or further [customize the look and feel](Slideshow-Settings) of your slideshow presentations using background images, your own logo and even [custom css](Slideshow-Custom-CSS).
 
 ![SLIDESHOW](http://res.cloudinary.com/gitpitch/image/upload/github-integration/gp-slideshow-bg-style.png)
 
@@ -59,15 +59,15 @@ Create and deliver content and course materials as a series of slideshow present
 GitPitch slideshow presentations are designed for sharing. You can:
 
 - View any GitPitch presentation at its public URL
-- [Promote](https://github.com/gitpitch/gitpitch/wiki/Slideshow-GitHub-Badge) any GitPitch presentation using a GitHub badge
-- [Embed](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Embedding) any GitPitch presentation within a blog or website
-- [Share](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Sharing) any GitPitch presentation on Twitter, LinkedIn, etc
-- [Print](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Printing) any GitPitch presentation as PDF document
-- [Download and present](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Offline) any GitPitch presentation offline
+- [Promote](Slideshow-GitHub-Badge) any GitPitch presentation using a GitHub badge
+- [Embed](Slideshow-Embedding) any GitPitch presentation within a blog or website
+- [Share](Slideshow-Sharing) any GitPitch presentation on Twitter, LinkedIn, etc
+- [Print](Slideshow-Printing) any GitPitch presentation as PDF document
+- [Download and present](Slideshow-Offline) any GitPitch presentation offline
 
 ## GitPitch slideshow presentations are speaker-ready
 
-GitPitch supports a [speaker notes window](https://github.com/gitpitch/gitpitch/wiki/Speaker-Notes-Window) that can be opened for any GitPitch [offline presentation](Slideshow-Offline). The speaker notes window shows the current slide, provides a preview of the upcoming slide, and also includes a timer that helps keep track of time once you launch the presentation.
+GitPitch supports a [speaker notes window](Speaker-Notes-Window) that can be opened for any GitPitch [offline presentation](Slideshow-Offline). The speaker notes window shows the current slide, provides a preview of the upcoming slide, and also includes a timer that helps keep track of time once you launch the presentation.
 
 [[images/speaker-notes-screenshot.png]]
 
