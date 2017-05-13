@@ -26,6 +26,8 @@ GitPitch presentations are powered by the amazing [reveal.js](https://github.com
 
 No more Keynote. No more PowerPoint. Just Markdown. Then git-commit on any branch within a public GitHub, GitLab or Bitbucket repo.
 
+See the [Sharing Assets](Asset Sharing) Wiki page if you are interested in learning how you can create and share multiple presentations from within a single repo branch.
+
 ## GitPitch slideshow presentations are compelling
 
 ![SLIDESHOW](http://res.cloudinary.com/gitpitch/image/upload/github-integration/gp-slideshow-theme-style.png)
