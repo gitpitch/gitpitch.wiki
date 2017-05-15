@@ -24,7 +24,7 @@ GitPitch presentations are powered by the amazing [reveal.js](https://github.com
 
 [[images/gp-terminal.png]]
 
-No more Keynote. No more PowerPoint. Just Markdown. Then git-commit on any branch within a public GitHub, GitLab or Bitbucket repo.
+No more Keynote. No more PowerPoint. Just Markdown. Then git-commit on any branch within a public GitHub, GitLab Bitbucket, Gitea, or Gogs repo.
 
 See the [Sharing Assets](Asset-Sharing) Wiki page if you are interested in learning how you can create and share multiple presentations from within a single repo branch.
 
