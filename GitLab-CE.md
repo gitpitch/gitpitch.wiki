@@ -4,4 +4,4 @@ GitPitch is both an open-source project and a hosted service on [gitpitch.com](h
 
 However, if you or your organization uses an internal, hosted [GitLab CE](https://about.gitlab.com/downloads/) you can still use GitPitch by installing your own GitPitch server and configuring it to have access to your **GitLab CE** instance.
 
-Simply follow the [GitPitch Server Deploy Instructions](Server-Deploy-Instructions) to get your local GitPitch server up and running.
+Simply follow the step-by-step [GitPitch Server Deploy Instructions](Server-Deploy-Instructions) to get your local GitPitch server up and running.
