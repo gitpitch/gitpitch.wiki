@@ -5,6 +5,8 @@ By default, the GitPitch server hosted on [GitPitch.com](https://gitpitch.com) i
 - [GitHub.com](https://github.com)
 - [GitLab.com](https://gitlab.com)
 - [Bitbucket.org](https://bitbucket.org)
+- [Gitea.io](https://try.gitea.io)
+- [Gogs.io](https://try.gogs.io)
 
 To switch between these **GRS** services on GitPitch simply use the built-in switching menu found in the bottom-left corner of every slideshow presentation page:
 
@@ -52,7 +54,28 @@ gitpitch {
                 rawbase     = "https://bitbucket.org/"
                 default     = "false"
             }
-
+            {
+                name        = "Gitea"
+                type        = "gitea"
+                site        = "https://gitea.io"
+                apibase     = "http://localhost:3000/api/v1/"
+                apibase     = "https://try.gitea.io/api/v1/"
+                // apitoken    = "token your-gitea-app-token-here"
+                apitokenheader    = "Authorization"
+                rawbase     = "http://localhost:3000/"
+                default     = "false"
+            }
+            {
+                name        = "Gogs"
+                type        = "gogs"
+                site        = "https://gogs.io"
+                apibase     = "http://localhost:3000/api/v1/"
+                apitoken    = "token your-gitea-app-token-here"
+                apitokenheader    = "Authorization"
+                rawbase     = "http://localhost:3000/"
+                rawbase     = "https://try.gogs.io/"
+                default     = "false"
+            }
         ]
     }
   }
