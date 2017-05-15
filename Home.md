@@ -20,7 +20,7 @@ Then GitPitch is for you. Simply capture your ideas in Markdown and let GitPitch
 
 ## How does GitPitch work?
 
-GitPitch presentations are powered by the amazing [reveal.js](https://github.com/hakimel/reveal.js) presentation framework. But with GitPitch there is nothing to download. All you need is your favorite text editor. And an account with GitHub, GitLab, or Bitbucket.
+GitPitch presentations are powered by the amazing [reveal.js](https://github.com/hakimel/reveal.js) presentation framework. But with GitPitch there is nothing to download. All you need is your favorite text editor. And an account with GitHub, GitLab, Bitbucket, Gitea, or Gogs.
 
 [[images/gp-terminal.png]]
 
