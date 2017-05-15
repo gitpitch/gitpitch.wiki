@@ -100,9 +100,9 @@
 
 #### GitPitch Local
 
-* [GitLab CE](https://github.com/gitpitch/gitpitch/wiki/GitLab-CE)
-* [Gitea.IO](https://github.com/gitpitch/gitpitch/wiki/Gitea-IO)
-* [Gogs.IO](https://github.com/gitpitch/gitpitch/wiki/Gogs-IO)
+* [GitPitch + GitLab CE](https://github.com/gitpitch/gitpitch/wiki/GitLab-CE)
+* [GitPitch + Gitea.io](https://github.com/gitpitch/gitpitch/wiki/Gitea-IO)
+* [GitPitch + Gogs.io](https://github.com/gitpitch/gitpitch/wiki/Gogs-IO)
 
 ---
 
