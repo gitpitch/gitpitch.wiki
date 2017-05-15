@@ -98,6 +98,14 @@
 
 ---
 
+#### GitPitch Local
+
+* [GitLab CE](https://github.com/gitpitch/gitpitch/wiki/GitLab-CE)
+* [Gitea Server](https://github.com/gitpitch/gitpitch/wiki/Gitea-IO)
+* [Gogs Server](https://github.com/gitpitch/gitpitch/wiki/Gogs-IO)
+
+---
+
 #### Appendix
 
 * [Server Build Instructions](https://github.com/gitpitch/gitpitch/wiki/Server-Build-Instructions)
