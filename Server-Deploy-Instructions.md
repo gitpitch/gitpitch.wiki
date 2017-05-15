@@ -98,6 +98,26 @@ Once you have created your custom `production.conf` you will need to make the fo
     				apitokenheader = "Authorization"
     				rawbase = "https://bitbucket.org/"
     				default = "false"
+    			} {
+    				name = "Gitea"
+    				type = "gitea"
+    				site = "https://gitea.io"
+    				apibase = "http://localhost:3000/api/v1/"
+    				apibase = "https://try.gitea.io/api/v1/"
+    				// apitoken    = "token YOUR-GITEA-APP-TOKEN-HERE"
+    				apitokenheader = "Authorization"
+    				rawbase = "http://localhost:3000/"
+    				default = "false"
+    			} {
+    				name = "Gogs"
+    				type = "gogs"
+    				site = "https://gogs.io"
+    				apibase = "http://localhost:3000/api/v1/"
+    				apitoken = "token YOUR-GOGS-APP-TOKEN-HERE"
+    				apitokenheader = "Authorization"
+    				rawbase = "http://localhost:3000/"
+    				rawbase = "https://try.gogs.io/"
+    				default = "false"
     			}
     		]
     	}
