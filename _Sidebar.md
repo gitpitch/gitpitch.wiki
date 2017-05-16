@@ -110,5 +110,5 @@
 
 * [Server Build Instructions](https://github.com/gitpitch/gitpitch/wiki/Server-Build-Instructions)
 * [Server Deploy Instructions](https://github.com/gitpitch/gitpitch/wiki/Server-Deploy-Instructions)
-* [Git Providers](https://github.com/gitpitch/gitpitch/wiki/Git-Repo-Services)
+* [Git Service Providers](https://github.com/gitpitch/gitpitch/wiki/Git-Repo-Services)
 * [Privacy Policy](https://github.com/gitpitch/gitpitch/wiki/Privacy-Policy)
