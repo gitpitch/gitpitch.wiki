@@ -6,7 +6,7 @@ For a brief overview of what's involved when deploying your own GitPitch server 
 
 ### Step 0. Build Prerequisites
 
-The Play Framework requires Java 1.8. To verify that you have the required JDK/JRE installed, please run:
+The Play Framework requires Java 1.8. To verify that you have the required JDK/JRE installed, please run the following commands:
 
 ```
 javac -version
