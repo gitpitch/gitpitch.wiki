@@ -12,7 +12,7 @@ The first step involves the creation of the `production` bundle.
 git clone https://github.com/gitpitch/gitpitch.git
 ```
 
-To build the GitPitch server you will need the [sbt build tool](http://www.scala-sbt.org/), the default Scala and Java build tool for Play Framework applications. If you do not have `sbt` installed on your local system, please go ahead and [install it now](http://www.scala-sbt.org/).
+To build the GitPitch server you will need the [sbt build tool](http://www.scala-sbt.org/), the default Scala and Java build tool for Play Framework applications. If you do not have `sbt` installed on your local system, please go ahead and [install it now](http://www.scala-sbt.org/). It's important to update to the latest version of this build tool. Older versions may not work. You will also need Java 8 installed on your path.
 
 To build a distribution bundle for the GitPitch server in a `production environment` do the following within your cloned repo:
 
