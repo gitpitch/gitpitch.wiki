@@ -12,7 +12,7 @@ javac -version
 java -version
 ```
 
-To build the GitPitch server you will need the [sbt build tool](http://www.scala-sbt.org/), the default Scala and Java build tool for Play Framework applications. If you do not have `sbt` installed on your local system, please go ahead and [install it now](http://www.scala-sbt.org/). It's important to update to the **latest version** of this sbt build tool. Older versions may not work.
+To build the GitPitch server you will need the [sbt build tool](http://www.scala-sbt.org/), the default Scala and Java build tool for Play Framework applications. If you do not have `sbt` installed on your local system, please go ahead and [install it now](http://www.scala-sbt.org/). It's **important to update to the latest version** of this sbt build tool. Older versions may not work.
 
 ### Build and Launch from Source
 
