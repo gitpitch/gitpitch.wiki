@@ -4,13 +4,15 @@ The GitPitch server is a [Play Framework 2.5.x](https://playframework.com/) Web 
 
 ### Build Prerequisites
 
-Play requires Java 1.8. To check that you have the latest JDK, please run:
+Play requires Java 1.8. To verify that you have the correct JDK/JRE installed, please run the following commands:
 
 ```
+javac -version
+
 java -version
 ```
 
-To build the GitPitch server you will need the [sbt build tool](http://www.scala-sbt.org/), the default Scala and Java build tool for Play Framework applications. If you do not have `sbt` installed on your local system, please go ahead and [install it now](http://www.scala-sbt.org/). It's important to update to the latest version of this sbt build tool. Older versions may not work.
+To build the GitPitch server you will need the [sbt build tool](http://www.scala-sbt.org/), the default Scala and Java build tool for Play Framework applications. If you do not have `sbt` installed on your local system, please go ahead and [install it now](http://www.scala-sbt.org/). It's important to update to the **latest version** of this sbt build tool. Older versions may not work.
 
 ### Build and Launch from Source
 
