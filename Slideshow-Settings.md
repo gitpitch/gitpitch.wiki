@@ -8,6 +8,8 @@ GitPitch also offers a number of configuration options that can be set using a *
 - [Slideshow Background Setting](Background-Setting)
 - [Slideshow Logo Setting](Logo-Setting)
 - [Slideshow Code Highlight Setting](Highlight-Setting)
+- [Slideshow Slide Number Setting](Slide-Number-Setting)
+- [Slideshow Footnote Setting](Footnote-Setting)
 - [Slideshow Math Notation Setting](Math-Notation-Setting)
 - [Slideshow Vertical Center Setting](Vertical-Center-Setting)
 - [Slideshow Custom CSS](Slideshow-Custom-CSS)
