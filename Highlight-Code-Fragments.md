@@ -18,9 +18,15 @@ Where `range` identifies a range of one or more line numbers within the block th
 @[1-3]
 ```
 
+The following example shows a sample code block followed by a number of code highlighting markers:
+ 
 [[images/gp-code-frags-no-notes.png]]
 
+The following animated gif shows how the code block for this example is then rendered within a GitPitch slideshow presentation:
+
 [[images/gp-code-frags-no-notes.gif]]
+
+Each highlighted code block behaves like a [slide fragment](Fragment-Slides). As you navigate through your presentation each highlighted code block is revealed in the order specified by the code highlightening markers in your Markdown.
 
 #### 2. Code Highlights With Notes
 
