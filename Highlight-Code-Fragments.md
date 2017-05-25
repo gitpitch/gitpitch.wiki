@@ -24,7 +24,7 @@ To identify a range covering the second, third, and fourth lines in a code block
 @[2-4]
 ```
 
-The following example shows a sample code block followed by a number of code highlighting markers:
+The following example shows a more complete sample code block followed by a number of code highlighting markers:
  
 [[images/gp-code-frags-no-notes.png]]
 
