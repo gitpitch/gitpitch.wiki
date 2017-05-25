@@ -15,7 +15,6 @@ GitPitch introduces a simple syntax that can used following any standard code bl
 Where `range` identifies a range of one or more line numbers within the block that will be highlighted on the slide. For example, to identify a ranger for the first three lines within a block use the following syntax:
 
 ```
-```
 @[1-3]
 ```
 
