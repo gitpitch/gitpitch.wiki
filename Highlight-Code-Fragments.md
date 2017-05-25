@@ -36,7 +36,7 @@ Each highlighted code block behaves like a [slide fragment](Fragment-Slides). As
 
 #### 2. Code Highlights With Notes
 
-A further extension to the code highlighting feature is the use of optional notes that can be associated with individual code highlighting markers. If a note is associated with a code highlighting marker then that note is renderer on the slide directly below the code block. This can be very useful as these notes can help explain the key points regarding the highlighted code. 
+A further extension to the code highlighting feature is the use of optional notes that can be associated with individual code highlighting markers. If a note is associated with a code highlighting marker then that note is renderer on the slide directly below the code block when the highlighted code is in focus. This can be very useful as these notes can help explain the key points regarding highlighted code sections. 
 
 The following example shows sample code block followed by a number of code highlighting markers with notes:
 
