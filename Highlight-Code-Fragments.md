@@ -4,15 +4,13 @@ The [Code Slides](Code-Slides) page on this Wiki introduced us to the use of sta
 
 But sometimes even within a code block, as presenters we need to emphasize a specific section of the block to our audience. And with the GitPitch code highlighting feature we can do exactly that.  
 
-#### 1. Highlight Code Fragments
-
-
+#### 1. Code Highlights
 
 [[images/gp-code-frags-no-notes.png]]
 
 [[images/gp-code-frags-no-notes.gif]]
 
-#### 2. Highlight Code Fragments With Notes
+#### 2. Code Highlights With Notes
 
 [[images/gp-code-frags-with-notes.png]]
 
