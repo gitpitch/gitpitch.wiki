@@ -36,6 +36,14 @@ Each highlighted code block behaves like a [slide fragment](Fragment-Slides). As
 
 #### 2. Code Highlights With Notes
 
+A further extension to the code highlighting feature is the use of optional notes that can be associated with individual code highlighting markers. If a note is associated with a code highlighting marker then that note is renderer on the slide directly below the code block. This can be very useful as these notes can help explain the key points regarding the highlighted code. 
+
+The following example shows sample code block followed by a number of code highlighting markers with notes:
+
 [[images/gp-code-frags-with-notes.png]]
 
+The following animated gif shows how the code block for this example is then rendered within a GitPitch slideshow presentation:
+
 [[images/gp-code-frags-with-notes.gif]]
+
+See how the optional notes provided on the code highlighting markets are rendered as text below the code block on our slide. 
