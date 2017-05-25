@@ -12,10 +12,16 @@ GitPitch introduces a simple syntax that can used following any standard code bl
 @[range]
 ```
 
-Where `range` identifies a range of one or more line numbers within the block that will be highlighted on the slide. For example, to identify a ranger for the first three lines within a block use the following syntax:
+Where `range` identifies a range of one or more line numbers within the block that will be highlighted on the slide. For example, to identify a range for just the first line in a code block use the following syntax:
 
 ```
-@[1-3]
+@[1]
+```
+
+To identify a range covering the second, third, and fourth lines in a code block use the following syntax:
+
+```
+@[2-4]
 ```
 
 The following example shows a sample code block followed by a number of code highlighting markers:
