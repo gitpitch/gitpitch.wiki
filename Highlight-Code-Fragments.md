@@ -9,10 +9,15 @@ But sometimes even within a code block, as presenters we need to emphasize a spe
 GitPitch introduces a simple syntax that can used following any standard code block in your `PITCHME.md` to highlight one or more sections of the block. Each highlighted section is identified using the following syntax:
 
 ```
-@[lines]
+@[range]
 ```
 
-xxx
+Where `range` identifies a range of one or more line numbers within the block that will be highlighted on the slide. For example, to identify a ranger for the first three lines within a block use the following syntax:
+
+```
+```
+@[1-3]
+```
 
 [[images/gp-code-frags-no-notes.png]]
 
