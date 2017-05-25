@@ -28,7 +28,7 @@ The following example shows a more complete sample code block followed by a numb
  
 [[images/gp-code-frags-no-notes.png]]
 
-The following animated gif shows how the code block for this example is then rendered within a GitPitch slideshow presentation:
+The seven code highlighting markets shown create a corresponding seven slide fragments to allow us to step-through the code block piece-by-piece. The following animated gif shows how the code block for this example is then rendered within a GitPitch slideshow presentation:
 
 [[images/gp-code-frags-no-notes.gif]]
 
