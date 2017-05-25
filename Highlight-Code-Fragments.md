@@ -28,7 +28,7 @@ The following example shows a more complete sample code block from a `PITCHME.md
  
 [[images/gp-code-frags-no-notes.png]]
 
-The seven code highlighting markers shown here create seven corresponding slide fragments that allow us to step-through the code block highlighting section-by-section. The following animated gif shows how the code block for this example is then rendered within a GitPitch slideshow presentation:
+Thanks to some GitPitch pre-processing the seven code highlighting markers shown here result in seven corresponding slide fragments that allow us to step-through the code block highlighting one section at a time. The following animated gif shows how the code block for this example is then rendered within a GitPitch slideshow presentation:
 
 [[images/gp-code-frags-no-notes.gif]]
 
