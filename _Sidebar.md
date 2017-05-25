@@ -73,7 +73,7 @@
 #### Speaker Notes
 
 * [Speaker Notes Window](https://github.com/gitpitch/gitpitch/wiki/Speaker-Notes-Window)
-
+* [Remote Control Navigation](https://github.com/gitpitch/gitpitch/wiki/Remote-Control-Navigation)
 ---
 
 #### GitPitch Social
