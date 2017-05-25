@@ -1,6 +1,6 @@
 [[images/gp-banner.jpg]]
 
-The [Code Slides](Code-Slides) page on this Wiki introduced us to the use of standard code blocks within our `PITCHME.md`. GitPitch renders these code blocks using code-aware syntax highlighting to ensure code snippets looks their best within our slideshows.
+The [Code Slides](Code-Slides) page on this Wiki introduced us to the use of standard code blocks within our `PITCHME.md`. GitPitch renders these code blocks using code-aware syntax highlighting to ensure code snippets looks their best within our presentations.
 
 But sometimes even within a code block, we need to emphasize and discuss a specific section of the block for our audience. With the introduction of the GitPitch code highlighting feature we can do exactly that.  
 
