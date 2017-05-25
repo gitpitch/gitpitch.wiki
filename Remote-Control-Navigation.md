@@ -1,6 +1,8 @@
 [[images/gp-banner.jpg]]
 
-The `Remote Control Setting` gives you the ability to activate support for navigation using a remote control device. This gives speakers the ability to present `hands-free` away from their keyboards. Clicking `Next Slide` or `Prev Slide` on your remote control device will follow the natural order of your slides, which includes navigation across [horizontal and vertical](Slide-Delimiters) slides.
+The `Remote Control Setting` gives you the ability to activate support for navigation using a remote control device. This gives speakers the ability to present `hands-free` away from their keyboards.
+
+Clicking `Next Slide` or `Prev Slide` on your remote control device will follow the natural order of your slides, which includes navigation between [horizontal and vertical](Slide-Delimiters) slides.
 
 To activate the `Remote Control Setting` for your slideshow presentation, just add the following entry to your **PITCHME.yaml** file:
 
