@@ -32,7 +32,7 @@ The seven code highlighting markers shown here create seven corresponding slide 
 
 [[images/gp-code-frags-no-notes.gif]]
 
-Each highlighted code block behaves like a [slide fragment](Fragment-Slides). As you navigate through your presentation each highlighted code block is revealed in the order specified by the code highlightening markers in your Markdown.
+Each highlighted code block behaves like a [slide fragment](Fragment-Slides). As you navigate through your presentation each highlighted code block is revealed in the order specified by the code highlighting markers in your Markdown.
 
 #### 2. Code Highlights With Notes
 
