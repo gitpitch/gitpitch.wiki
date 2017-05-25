@@ -6,17 +6,13 @@ There are three ways to embed code within a GitPitch slideshow presentation:
 1. Use GitPitch [GIST Slides](Gist-Slides)
 1. Use GitPitch [Image Slides](Image-Slides)
 
-This page introduces Markdown code blocks for GitPitch developers. The [GitHub Help](https://help.github.com/articles/creating-and-highlighting-code-blocks/) explains the basic creation of code blocks in markdown. The end result will look something like this:
+This page introduces Markdown code blocks for GitPitch developers. The [GitHub Help](https://help.github.com/articles/creating-and-highlighting-code-blocks/) explains the basic creation of code blocks in markdown. Here is an example Markdown code block opened and closed by triple backticks:
 
-```Javascript
-// jQuery
-$('button').click(function(){
-    $('h1, h2, p').addClass('blue')
-    $('div').removeClass('important')
-    $('h3').toggleClass('error')
-    $('#foo').attr('alt', 'Lorem Ipsum')
-});
-```
+[[images/gp-code-sample.png]]
+
+This Markdown code block is rendered within a GitPitch slideshow presentation as follows:
+
+[[images/gp-code-rendered-sample.png]]
 
 Code syntax highlighting is enabled by default for all Markdown code blocks within GitPitch presentations. GitPitch syntax highlighting is powered by [highlight.js](https://highlightjs.org/) which offers support for 162 languages and 74 distinct visual styles.
 
