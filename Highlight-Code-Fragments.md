@@ -46,4 +46,4 @@ The following animated gif shows how the code block for this example is then ren
 
 [[images/gp-code-frags-with-notes.gif]]
 
-See how the optional notes provided on the code highlighting markets are rendered as text below the code block on our slide. 
+See how the optional notes provided on the code highlighting markers are rendered as text below the code block on our slide. 
