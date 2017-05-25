@@ -2,7 +2,11 @@
 
 The [Code Slides](Code-Slides) page on this Wiki introduced us to the use of standard code blocks within Markdown. GitPitch renders these code blocks using code-aware syntax highlighting to ensure code snippets looks their best within your slideshows.
 
+But sometimes even within a code block, as presenters we want to emphasize a specific section of the block and with GitPitch code highlighting we can do exactly that.  
+
 #### 1. Highlight Code Fragments
+
+
 
 [[images/gp-code-frags-no-notes.png]]
 
