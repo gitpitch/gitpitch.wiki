@@ -6,7 +6,7 @@ But sometimes even within a code block, we need to emphasize a specific section 
 
 #### 1. Code Highlights
 
-GitPitch introduces a simple syntax that can used following any standard code block in your `PITCHME.md` to highlight one or more sections of the block. Each highlighted section is identified using the following syntax:
+GitPitch introduces a simple syntax that can be used following any standard code block in your `PITCHME.md` to highlight one or more sections of the block. Each highlighted section is identified using the following syntax:
 
 ```
 @[range]
