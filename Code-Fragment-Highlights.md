@@ -2,7 +2,7 @@
 
 The [Code Slides](Code-Slides) Wiki page introduces the use of standard code-blocks within our `PITCHME.md`. GitPitch renders these code-blocks using code-aware syntax highlighting to ensure each block looks its best within a presentation.
 
-But sometimes even within a code-block, we need to emphasize or discuss a specific section of the code-block. With the introduction of the GitPitch code-fragment highlighting feature we can do exactly that.  
+But sometimes even within a code-block, we need to emphasize or discuss a specific section of the code-block. With the introduction of the GitPitch code-fragment highlighting markers (_CF-markers_) we can do exactly that.  
 
 #### 1. Code Fragment Highlights
 
@@ -24,7 +24,7 @@ To identify a multi-line `fragment-range` covering the second, third, and fourth
 @[2-4]
 ```
 
-The following example shows a more complete sample code-block from a `PITCHME.md` file. Within the Markdown, the code-block is followed by a number of code-fragment highlighting markers (_CF-markers_):
+The following example shows a more complete sample code-block from a `PITCHME.md` file. Within the Markdown, the code-block is followed by a number of _CF-markers_:
  
 [[images/gp-code-frags-no-notes.png]]
 
