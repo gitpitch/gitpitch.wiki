@@ -28,7 +28,7 @@ The following example shows a more complete sample code-block from a `PITCHME.md
  
 [[images/gp-code-frags-no-notes.png]]
 
-Thanks to some GitPitch pre-processing the _CF-markers_ are automatically converted into [slide-fragments](Fragment-Slides) that allow us to step-through the code-block highlighting one fragment at a time. The following animated gif shows how the code-block for this example is then rendered within a GitPitch slideshow presentation:
+Thanks to some GitPitch pre-processing the _CF-markers_ are automatically converted into [slide-fragments](Fragment-Slides) that allow us to step-through the code-block highlighting one fragment at a time. The following animated-gif shows how the code-block for this example is then rendered within a GitPitch slideshow presentation:
 
 [[images/gp-code-frags-no-notes.gif]]
 
@@ -42,7 +42,7 @@ The following example shows sample code-block from a `PITCHME.md` file. Within t
 
 [[images/gp-code-frags-with-notes.png]]
 
-The following animated gif shows how the code-block for this example is then rendered within a GitPitch slideshow presentation:
+The following animated-gif shows how the code-block for this example is then rendered within a GitPitch slideshow presentation:
 
 [[images/gp-code-frags-with-notes.gif]]
 
