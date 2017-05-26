@@ -47,4 +47,4 @@ The following animated-gif shows how the code-block for this example is then ren
 [[images/gp-code-frags-with-notes.gif]]
 
 Again, each highlighted code-block behaves like a slide fragment. As you navigate through your presentation each highlighted code-block is revealed in the order specified by the _CF-markers_ in your Markdown.
-See how the optional notes provided on the _CF-markers_ in this example are automatically rendered as text below the code-block on our slide. 
+See how the optional notes provided on the _CF-markers_ in this example are automatically rendered as text below the code-block on the slide. 
