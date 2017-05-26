@@ -6,7 +6,7 @@ But sometimes even within a code-block, we need to differentiate, emphasize or d
 
 #### 1. Code Fragment Highlights
 
-GitPitch introduces a simple syntax that can be used following any standard code-block in a `PITCHME.md` to highlight one or more fragments of the block. Each highlighted fragment is identified using the following syntax:
+GitPitch introduces _CF-marker_ syntax that can be used following any standard code-block in a `PITCHME.md` to highlight one or more fragments of the block. Each highlighted fragment is identified using the following syntax:
 
 ```
 @[fragment-range]
