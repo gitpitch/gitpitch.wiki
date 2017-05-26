@@ -12,7 +12,7 @@ GitPitch introduces _CF-marker_ syntax that can be used following any standard c
 @[fragment-range]
 ```
 
-Where `fragment-range` identifies a range of one or more line numbers within the block that will be highlighted on the slide. For example, to identify a range for just the first line appearing in a code-block use the following syntax:
+Where `fragment-range` identifies a range of one or more line numbers within the code block that will be highlighted on the slide. For example, to identify a range for just the first line appearing in a code-block use the following syntax:
 
 ```
 @[1]
