@@ -36,7 +36,7 @@ Each highlighted code-block behaves like a [slide fragment](Fragment-Slides). As
 
 #### 2. Code Fragment Highlights With Notes
 
-A further extension to the code-fragment highlighting feature is the use of optional notes that can be associated with individual _CF-markers_. If a note is associated with a code-fragment highlighting marker then that note is renderer on the slide directly below the code-block when the highlighted code-fragment is in focus. This can be very useful as these notes can help draw attention to key points regarding highlighted code sections. 
+A further extension to the code-fragment highlighting feature is the use of optional notes that can be associated with individual _CF-markers_. If a note is associated with a code-fragment highlighting marker then that note is renderer on the slide directly below the code-block when the highlighted code-fragment is in focus. This can be very useful as these notes can help draw attention to key points regarding highlighted sections of code. 
 
 The following example shows sample code-block from a `PITCHME.md` file. Within the Markdown, the code-block is followed by a number of _CF-markers_ with notes:
 
