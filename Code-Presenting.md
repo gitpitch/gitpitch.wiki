@@ -54,7 +54,7 @@ xxx
 
 Each highlighted code-block behaves like a [slide fragment](Fragment-Slides). As you navigate through your presentation each highlighted code-block is revealed in the order specified by the _CF-markers_ in your Markdown.
 
-#### 2. Code Fragment Highlights With Annotations
+#### 2. Code Presenting With Annotations
 
 The _CF-marker_ syntax also supports code-presenting with annotations. You can think of this feature as speaker-notes-for-code. Annotations are optional. An annotation can be associated with any _CF-marker_. For example:
 
