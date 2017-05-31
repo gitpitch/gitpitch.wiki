@@ -42,13 +42,29 @@ Each highlighted code-block behaves like a [slide fragment](Fragment-Slides). As
 
 A further extension to the code-fragment highlighting feature is the use of optional notes that can be associated with individual _CF-markers_. If a note is associated with a code-fragment highlighting marker then that note is renderer on the slide directly below the code-block when the highlighted code-fragment is in focus. This can be very useful as these notes can help draw attention to key points regarding highlighted sections of code. 
 
-The following example shows sample code-block from a `PITCHME.md` file. Within the Markdown, the code-block is followed by a number of _CF-markers_ with notes:
+The following example shows sample code-block from a `PITCHME.md` file. 
 
-[[images/gp-code-frags-with-notes.png]]
+```
+package main
+
+import "fmt"
+
+func main() {
+    fmt.Println("Hello, world!")
+}
+```
+
+Within the Markdown, the code-block is followed by a number of _CF-markers_ with notes:
+
+```
+@[1]
+@[3]
+@[5-7]
+```
 
 The following animated-gif shows how the code-block for this example is then rendered within a GitPitch slideshow presentation:
 
-[[images/gp-code-frags-with-notes.gif]]
+xxx
 
 Again, each highlighted code-block behaves like a slide fragment. As you navigate through your presentation each highlighted code-block is revealed in the order specified by the _CF-markers_ in your Markdown.
 See how the optional notes provided on the _CF-markers_ in this example are automatically rendered as text below the code-block on the slide. 
