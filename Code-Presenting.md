@@ -4,9 +4,13 @@ The [Code Block Slides](Code-Slides) and [Code Delimiter Slides](Code-Delimiter-
 
 But sometimes we want to focus-on, emphasize and discuss specific sections of code within the block. Or even within a code file. And with the introduction of the GitPitch _code-presenting_ we can do exactly that.  
 
-#### 1. Code Fragment (CF) Marker Syntax
+#### 1. Code Presenting Markdown Syntax
 
-GitPitch introduces _CF-marker_ syntax that can be used following any standard code-block in a `PITCHME.md` to highlight one or more fragments of the block. Each highlighted fragment is identified using the following syntax:
+GitPitch makes use of a simple code-fragment (CF) marker syntax to activate code-presenting within presentations.
+
+The _CF-marker_ syntax always follows a standard code-block or code slide-delimiter in a `PITCHME.md`. Each _CF-marker_ cause one or more lines of code to be treated as a distinct code fragment, highlighted when in focus.
+
+Each highlighted fragment is identified using the following syntax:
 
 ```
 @[fragment-range]
