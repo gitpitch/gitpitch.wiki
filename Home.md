@@ -58,7 +58,7 @@ Create and deliver content and course materials as a series of slideshow present
 
 ## GitPitch slideshow presentations are code-aware
 
-Step-through static-code blocks or the complete source-code from any file in the repo, line-by-line or section-by-section, from directly within any presentation using [code-presenting](Code-Presenting).
+Step-through static-code blocks or the complete source-code from any file in the repo, line-by-line or section-by-section, from directly within any slideshow presentation using [code-presenting](Code-Presenting).
 
 ## GitPitch slideshow presentations are social
 
