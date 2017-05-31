@@ -10,6 +10,8 @@ To give a quick idea what GitPitch code-presenting is all about, take a look at 
 
 xxx
 
+Activated using standard slideshow navigations, code-presenting reveals a sequence of code-fragments. When revealed, a code-fragment is given sharp-focus while the surrounding code is automatically blurred. This means you and your audience can now enjoy distraction-free code-presenting within GitPitch.
+
 #### Code Presenting Markdown Syntax
 
 GitPitch makes use of a simple code-fragment (CF) marker syntax to activate code-presenting within presentations.
