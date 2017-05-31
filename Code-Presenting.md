@@ -1,6 +1,6 @@
 [[images/gp-banner.jpg]]
 
-The [Code Slides](Code-Slides) Wiki page introduces the use of standard code-blocks within our `PITCHME.md`. GitPitch renders these code-blocks using code-aware syntax highlighting to ensure each block looks its best within a presentation.
+The [Code Block Slides](Code-Slides) and [Code Delimiter Slides](Code-Delimiter-Slides) Wiki pages introduce the use of standard code-blocks and a special code slide-delimiter for use within our `PITCHME.md`. GitPitch renders these code-blocks and source files using code-aware syntax highlighting to ensure each block looks its best within a presentation.
 
 But sometimes we want to focus-on, emphasize and discuss specific sections of code within the block. Or even within a code file. And with the introduction of the GitPitch _code-presenting_ we can do exactly that.  
 
