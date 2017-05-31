@@ -8,7 +8,7 @@ But sometimes we want to focus-on, emphasize and discuss specific sections of co
 
 GitPitch makes use of a simple code-fragment (CF) marker syntax to activate code-presenting within presentations.
 
-The _CF-marker_ syntax always follows a standard code-block or code slide-delimiter in a `PITCHME.md`. Each _CF-marker_ cause one or more lines of code to be treated as a distinct code fragment, highlighted when in focus.
+The _CF-marker_ syntax always follows a standard code-block or code slide-delimiter in a `PITCHME.md`. Each _CF-marker_ causes one or more lines of code to be treated as a distinct code fragment, highlighted when in focus.
 
 Each highlighted fragment is identified using the following syntax:
 
