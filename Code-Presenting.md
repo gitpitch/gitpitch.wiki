@@ -2,9 +2,9 @@
 
 The [Code Block Slides](Code-Slides) and [Code Delimiter Slides](Code-Delimiter-Slides) Wiki pages introduce the use of standard code-blocks and a special code slide-delimiter for use within our `PITCHME.md`. GitPitch renders these code-blocks and source files using code-aware syntax highlighting to ensure each block looks its best within a presentation.
 
-But sometimes we want to focus-on, emphasize and discuss specific sections of code within the block or source file. And with the introduction of the GitPitch _code-presenting_ we can do exactly that.  
+But sometimes we want to focus-on, emphasize and discuss specific sections of code within the block or source file. And with the introduction of the **GitPitch code-presenting** we can do exactly that.  
 
-#### 1. Code Presenting Markdown Syntax
+#### Code Presenting Markdown Syntax
 
 GitPitch makes use of a simple code-fragment (CF) marker syntax to activate code-presenting within presentations.
 
@@ -54,7 +54,7 @@ xxx
 
 Each highlighted code-block behaves like a [slide fragment](Fragment-Slides). As you navigate through your presentation each highlighted code-block is revealed in the order specified by the _CF-markers_ in your Markdown.
 
-#### 2. Code Presenting With Annotations
+#### Code Presenting With Annotations
 
 The _CF-marker_ syntax also supports code-presenting with annotations. You can think of this feature as speaker-notes-for-code. Annotations are optional. An annotation can be associated with any _CF-marker_. For example:
 
