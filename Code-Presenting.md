@@ -50,7 +50,7 @@ Within the Markdown, the code-block is followed by a number of _CF-markers_ with
 
 Thanks to some GitPitch pre-processing the _CF-markers_ are automatically converted into [slide-fragments](Fragment-Slides) that allow us to step-through the code-block highlighting one fragment at a time. The following animated-gif shows how the code-block for this example is then rendered within a GitPitch slideshow presentation:
 
-xxx
+[[images/gp-code-presenting-go.gif]]
 
 Each highlighted code-block behaves like a [slide fragment](Fragment-Slides). As you navigate through your presentation each highlighted code-block is revealed in the order specified by the _CF-markers_ in your Markdown.
 
