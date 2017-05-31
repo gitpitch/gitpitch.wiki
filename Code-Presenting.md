@@ -4,6 +4,12 @@ The [Code Block Slides](Code-Slides) and [Code Delimiter Slides](Code-Delimiter-
 
 But sometimes we want to focus-on, emphasize and discuss specific sections of code within the block or source file. And with the introduction of the **GitPitch code-presenting** we can do exactly that.  
 
+#### Code Presenting Preview
+
+To give a quick idea what GitPitch code-presenting is all about, take a look at the following screen-capture of code-presenting in-action on a single slide within a GitPitch presentation:
+
+xxx
+
 #### Code Presenting Markdown Syntax
 
 GitPitch makes use of a simple code-fragment (CF) marker syntax to activate code-presenting within presentations.
