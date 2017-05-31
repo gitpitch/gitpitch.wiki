@@ -1,6 +1,6 @@
 [[images/gp-banner.jpg]]
 
-The code slide-delimiter allows you to automatically load code from any file within your git repo directly into a code-block on any slide within your presentation.
+The code slide-delimiter allows you to automatically load code from any file within your git repo directly into a [code-block](Code-Slides) on any slide within your presentation.
 
 The new code delimiter syntax is simple, it just takes a relative path to any source file within your repo:
 
