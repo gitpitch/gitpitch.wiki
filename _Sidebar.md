@@ -19,6 +19,7 @@
 
 * [Code Block Slides](https://github.com/gitpitch/gitpitch/wiki/Code-Slides)
 * [Code Delimiter Slides](https://github.com/gitpitch/gitpitch/wiki/Code-Delimiter-Slides)
+* [Code Presenting](https://github.com/gitpitch/gitpitch/wiki/Code-Presenting)
 * [GIST Slides](https://github.com/gitpitch/gitpitch/wiki/GIST-Slides)
 * [Image Slides](https://github.com/gitpitch/gitpitch/wiki/Image-Slides)
 * [Video Slides](https://github.com/gitpitch/gitpitch/wiki/Video-Slides)
@@ -65,6 +66,7 @@
 
 #### Slideshow Tricks & Tweaks
 
+* [Code Presenting](https://github.com/gitpitch/gitpitch/wiki/Code-Presenting)
 * [Custom Slide Delimiters](https://github.com/gitpitch/gitpitch/wiki/Custom-Slide-Delimiters)
 * [Image Animations / Workflows](https://github.com/gitpitch/gitpitch/wiki/Image-Animations-Workflows)
 * [Slide Direct Links](https://github.com/gitpitch/gitpitch/wiki/Slide-Direct-Links)
