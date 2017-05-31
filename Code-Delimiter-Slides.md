@@ -1,3 +1,5 @@
+[[images/gp-banner.jpg]]
+
 The code slide-delimiter allows you to automatically load code from any file within your git repo directly into a code-block on any slide within your presentation.
 
 The new code delimiter syntax is simple, it just takes a relative path to any source file within your repo:
@@ -28,7 +30,7 @@ Using the new code slide-delimiter, you can automatically convert the contents o
 
 This code-block is then rendered by GitPitch as follows:
 
-xxx
+[[images/gp-code-delimiter-slide-go.jpg]]
 
 The code slide-delimiter makes it simple to load any file, regardless of programming language, into any slide in your GitPitch presentations.
 
