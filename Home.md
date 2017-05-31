@@ -56,9 +56,9 @@ Or further [customize the look and feel](Slideshow-Settings) of your slideshow p
 
 Create and deliver content and course materials as a series of slideshow presentations using [modular markdown](Modular-Markdown) and [shared assets](Asset-Sharing) (css, images, etc.) in a single git repo.
 
-## GitPitch slideshow presentations are code aware
+## GitPitch slideshow presentations are code-aware
 
-Supercharge any presentation with [code-presenting](Code-Presenting) to step-through both static-code blocks or the complete source-code of any file within the repo, line-by-line or section-by-section.
+Step-through static-code blocks or the complete source-code from any file in the repo, line-by-line or section-by-section directly within any presentation using [code-presenting](Code-Presenting).
 
 ## GitPitch slideshow presentations are social
 
