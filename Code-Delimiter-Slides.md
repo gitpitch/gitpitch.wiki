@@ -35,3 +35,20 @@ This code-block is then rendered by GitPitch as follows:
 The code slide-delimiter makes it simple to load any file, regardless of programming language, into any slide in your GitPitch presentations.
 
 This also means that you no longer need to copy-and-paste code into your PITCHME.md if it already exists within your repo. As an added bonus, when you change source files in your repo, the source code shown in your presentation is automatically updated too.
+
+### Code Highlighting Language-Hint
+
+GitPitch depends on the [highlight.js](https://highlightjs.org/) library in order to apply _syntax-highlighting_ to code rendered within presentations. And this library does an excellent (but not always perfect) job taking any arbitrary block of code, identifying the language for that code block, and then rendering it appropriately.
+
+However, rather than leaving language detection to the underlying library GitPitch provides a way to tell the underlying library how to render your code by providing a _language hint_.
+
+The use of a _language hint_ ensures that the correct escaping is applied (if any) for your source code when being rendered into the presentation. This is especially important if you are attempting to present code that uses markup syntax, such as `HTML`, `XML`, `PHP`, etc.
+
+To specify a _language hint_ for your source file use the `lang` option on any code-delimiter as follows:
+
+```
+---?code=path/to/source.file&lang=language-alias
+```
+
+The `language-alias` is a [highlight.js library alias](http://highlightjs.readthedocs.io/en/latest/css-classes-reference.html?highlight=language%20class#language-names-and-aliases) that identifies a specific language.
+
