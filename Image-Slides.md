@@ -59,7 +59,7 @@ When used as a styling tool, GitPitch developers can add additional Markdown con
 
 #### Slide Background Image Sizing + Scaling
 
-GitPitch lets you take control of image sizing and scaling on a **per-slide** basis. This can be very useful when you are using image assets that do not share a common aspect-ratio with each other, or do not share a common aspect-ration with the overall presentation layout.
+GitPitch lets you take control of image sizing and scaling on a **per-slide** basis. This can be very useful when you are using image assets that do not share a common aspect-ratio with each other, or do not share a common aspect-ratio with the presentation itself.
 
 To support custom sizing and scaling a new size parameter can be specified on the background-image delimiter as follows:
 
