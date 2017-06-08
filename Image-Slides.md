@@ -61,15 +61,15 @@ When used as a styling tool, GitPitch developers can add additional Markdown con
 
 GitPitch lets you take control of image sizing and scaling on a **per-slide** basis. This can be very useful when you are using image assets that do not share a common aspect-ratio with each other, or do not share a common aspect-ratio with the presentation itself.
 
-To support custom sizing and scaling a new size parameter can be specified on the background-image delimiter as follows:
+To support custom sizing and scaling a new `size` option can be specified on the background-image delimiter as follows:
 
 ```
 ---?image=path/to/image.file&size=custom-size-config
 ```
 
-Where custom-size-config can take any value that is valid on the [background-size css property](https://developer.mozilla.org/en-US/docs/Web/CSS/background-size). These values include `auto`, `contain`, `cover`, `w% h%`, `auto h%`, etc. 
+Where `custom-size-config` can take any value that is valid on the [background-size css property](https://developer.mozilla.org/en-US/docs/Web/CSS/background-size). These values include `auto`, `contain`, `cover`, `w% h%`, `auto h%`, etc. 
 
-For example, here is how you can ensure a `tall` image fits within your slide while maintaining its aspect-ratio which ensures it is legible when rendered:
+For example, the following snippet shows how you can ensure a `tall` image fits comfortably within your slide (with a 5% margin top and bottom) while maintaining its aspect-ratio which ensures it is clearly legible when rendered:
 
 ```
 ---?image=path/to/image.file&size=auto 90%
