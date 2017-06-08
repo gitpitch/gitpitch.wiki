@@ -50,7 +50,7 @@ To specify a _language hint_ for your source file use the `lang` option on any c
 ---?code=path/to/source.file&lang=language-alias
 ```
 
-For example, use the `lang` option to ensure your `header.py` file is rendered with appropriate syntax-highlighting:
+For example, use the `lang` option to ensure a `header.py` file is rendered with appropriate syntax-highlighting:
 
 ```
 ---?code=src/header.py&lang=python
