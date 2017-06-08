@@ -58,4 +58,4 @@ For example, use the `lang` option to ensure a `header.py` file is rendered with
 
 The `language-alias` is a [highlight.js library alias](http://highlightjs.readthedocs.io/en/latest/css-classes-reference.html?highlight=language%20class#language-names-and-aliases) that identifies a specific language.
 
-**The following [sample presentation](https://gitpitch.com/gitpitch/code-presenting) is provided so you can see this feature in action.**
+**The following [sample presentation](https://gitpitch.com/gitpitch/code-presenting) is provided so you can see these features in action.**
