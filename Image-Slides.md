@@ -75,4 +75,6 @@ For example, here is how you can ensure a `tall` image fits within your slide wh
 ---?image=path/to/image.file&size=auto 90%
 ```
 
-The default value for all background images if left unspecified is `100% 100%`. The following [sample presentation](https://gitpitch.com/gitpitch/feature-demo/customize-image-size) is provided so you can see this feature in action.
+The default value for all background images if left unspecified is `100% 100%`. 
+
+**The following [sample presentation](https://gitpitch.com/gitpitch/feature-demo/customize-image-size) is provided so you can see this feature in action.**
