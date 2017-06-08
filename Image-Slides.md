@@ -4,7 +4,7 @@ There are three ways to embed images within a GitPitch presentation:
 
 1. [Slide Inline Images](#inline)
 1. [Slide Background Images](#background)
-1. [Slide Background Image Sizing + Scaling](#slide-background-image-sizing--scaling)
+1. [Slide Image Sizing + Scaling](#slide-image-sizing--scaling)
 1. [Slideshow Background Images](Background-Setting)
 1. [Image Animations / Workflows](Image-Animations-Workflows)
 
@@ -57,7 +57,7 @@ When used as a styling tool, GitPitch developers can add additional Markdown con
 
 <a name="background" />
 
-#### Slide Background Image Sizing + Scaling
+#### Slide Image Sizing + Scaling
 
 GitPitch lets you take control of image sizing and scaling on a **per-slide** basis. This can be very useful when you are using image assets that do not share a common aspect-ratio with each other, or do not share a common aspect-ratio with the presentation itself.
 
