@@ -4,6 +4,7 @@ There are three ways to embed images within a GitPitch presentation:
 
 1. [Slide Inline Images](#inline)
 1. [Slide Background Images](#background)
+1. [Slide Background Image Sizing + Scaling](#scaling)
 1. [Slideshow Background Images](Background-Setting)
 1. [Image Animations / Workflows](Image-Animations-Workflows)
 
@@ -54,4 +55,24 @@ Slide background images can be used in two distinct ways:
 
 When used as a styling tool, GitPitch developers can add additional Markdown content to the slide which will be overlayed on top of the background image. For best results, use high-resolution background images, ideally size optimized for use on the Web.
 
+<a name="background" />
 
+#### Slide Background Image Sizing + Scaling
+
+GitPitch lets you take control of image sizing and scaling on a **per-slide** basis. This can be very useful when you are using image assets that do not share a common aspect-ratio with each other, or do not share a common aspect-ration with the overall presentation layout.
+
+To support custom sizing and scaling a new size parameter can be specified on the background-image delimiter as follows:
+
+```
+---?image=path/to/image.file&size=custom-size-config
+```
+
+Where custom-size-config can take any value that is valid on the [background-size css property](https://developer.mozilla.org/en-US/docs/Web/CSS/background-size). These values include `auto`, `contain`, `cover`, `w% h%`, `auto h%`, etc. 
+
+For example, here is how you can ensure a `tall` image fits within your slide while maintaining its aspect-ratio which ensures it is legible when rendered:
+
+```
+---?image=path/to/image.file&size=auto 90%
+```
+
+The default value for all background images if left unspecified is `100% 100%`.
