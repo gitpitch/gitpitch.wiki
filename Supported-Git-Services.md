@@ -5,6 +5,8 @@ The GitPitch server hosted on [GitPitch.com](https://gitpitch.com) is capable of
 - [GitHub.com](https://github.com)
 - [GitLab.com](https://gitlab.com)
 - [Bitbucket.org](https://bitbucket.org)
+- [Gitea.io](https://try.gitea.io)
+- [Gogs.io](https://try.gogs.io)
 
 By default, the [GitPitch.com](https://gitpitch.com) server is configured to communicate with [GitHub.com](https://github.com).
 
