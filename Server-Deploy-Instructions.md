@@ -128,8 +128,7 @@ Once you have created your custom `production.conf` you will need to make the fo
     				rawbase = "http://localhost:3000/"
     				rawbase = "https://try.gogs.io/"
     				default = "false"
-    			}
-                        {
+    			} {
                                 name = "GitBucket"
                                 type = "gitbucket"
                                 site = "http://localhost:8080/"
