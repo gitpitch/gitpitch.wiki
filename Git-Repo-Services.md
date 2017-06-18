@@ -7,6 +7,7 @@ By default, the GitPitch server hosted on [GitPitch.com](https://gitpitch.com) i
 - [Bitbucket.org](https://bitbucket.org)
 - [Gitea.io](https://try.gitea.io)
 - [Gogs.io](https://try.gogs.io)
+- [GitBucket](https://github.com/gitbucket/gitbucket)
 
 To switch between these **GRS** services on GitPitch simply use the built-in switching menu found in the bottom-left corner of every slideshow presentation page:
 
@@ -75,6 +76,16 @@ gitpitch {
                 rawbase     = "http://localhost:3000/"
                 rawbase     = "https://try.gogs.io/"
                 default     = "false"
+            }
+            {
+                name = "GitBucket"
+                type = "gitbucket"
+                site = "http://localhost:8080/"
+                apibase = "http://localhost:8080/api/v3/"
+                // apitoken = "token your-gitbucket-access-token-here"
+                apitokenheader = "Authorization"
+                rawbase = "http://localhost:8080/"
+                default = "false"
             }
         ]
     }
