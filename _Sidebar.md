@@ -106,6 +106,7 @@
 * [GitPitch + GitLab CE](https://github.com/gitpitch/gitpitch/wiki/GitLab-CE)
 * [GitPitch + Gitea.io](https://github.com/gitpitch/gitpitch/wiki/Gitea-IO)
 * [GitPitch + Gogs.io](https://github.com/gitpitch/gitpitch/wiki/Gogs-IO)
+* [GitPitch + GitBucket](https://github.com/gitpitch/gitpitch/wiki/GitBucket)
 
 ---
 
