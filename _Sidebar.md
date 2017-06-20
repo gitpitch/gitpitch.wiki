@@ -92,7 +92,7 @@
 
 * [Code Presenting](https://github.com/gitpitch/gitpitch/wiki/Code-Presenting)
 * [Modular Markdown](https://github.com/gitpitch/gitpitch/wiki/Modular-Markdown)
-* [Single Repo - Multi Presentations](https://github.com/gitpitch/gitpitch/wiki/Asset-Sharing)
+* [Single Repo - Multiple Presentations](https://github.com/gitpitch/gitpitch/wiki/Asset-Sharing)
 * [Asset Management](https://github.com/gitpitch/gitpitch/wiki/Asset-Management)
 * [Clean Commit History](https://github.com/gitpitch/gitpitch/wiki/Clean-Commit-History)
 * [Developing / Testing Locally](https://github.com/gitpitch/gitpitch/wiki/Developing-Testing-Locally)
