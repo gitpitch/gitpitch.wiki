@@ -6,6 +6,7 @@ There are two ways to embed videos within a GitPitch presentation:
 1. [Slide Background Videos](#background)
 
 <a name="inline" />
+
 #### Slide Inline Videos
 
 GitPitch works a little magic so standard Markdown image syntax can also be used to embed YouTube, Vimeo, MP4 and WebM videos within any slide. For a quick reference on image syntax see the [Mastering Markdown Guide](https://guides.github.com/features/mastering-markdown/).
