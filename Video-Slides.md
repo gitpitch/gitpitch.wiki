@@ -32,6 +32,7 @@ A video embedded in this way will appear inline, optionally surrounded by additi
 > NOTE: GitHub, GitLab and Bitbucket are not intended to be used as CDNs so embedding videos found at a relative URL within a Git repo is strongly discouraged. See the [Asset Management](Asset-Management) page for some alternatives. 
 
 <a name="background" />
+
 #### Slide Background Videos
 
 Slide background videos are another feature powered by standard Markdown but unique to GitPitch. GitPitch supports MP4 and WebM background videos. Background videos scale to fill the entire background of any slide on which they are defined. This can provide an optimal viewing experience.
