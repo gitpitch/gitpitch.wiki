@@ -12,7 +12,7 @@ In the following example, when the slide first appears it will display only the 
 - Scala      <!-- .element: class="fragment" -->
 ```
 
-### Fragments for List Item Content using Markdown Single-Objects
+### Fragments for Lists where Item Content uses Markdown Single-Objects
 
 A shortcut syntax is also provided to simplify the use of fragments for these types of simple, unordered lists:
 
@@ -31,7 +31,7 @@ The shortcut syntax uses the `|` operator to indicate a fragment. To be treated 
 https://gitpitch.com/gitpitch/feature-demo/frag-shortcut-syntax
 ```
 
-### Fragments for List Item Content using Markdown Multiple-Objects
+### Fragments for Lists where Item Content uses Markdown Multiple-Objects
 
 If you need to specify multiple-objects within your list item content then in order to activate fragments you will need to use the following mixed HTML-Markdown syntax:
 
