@@ -2,17 +2,9 @@
 
 GitPitch supports the creation of `Fragments` within slides. Fragments are used to reveal individual elements on a slide in a sequential order rather than revealing all elements on the slide at once. The slideshow presentation will only move to the next slide when all fragments on the current slide have been revealed.
 
-In the following example, when the slide first appears it will display only the `Java` item in the list. Each time the user tries to move ahead in the slideshow another item in the list will be revealed. Finally when the `Scala` item is revealed, any further attempts by the user to move ahead in the slideshow will result in the slideshow moving on to the next slide:
-
-```
-- Java
-- JavaScript <!-- .element: class="fragment" -->
-- Kotlin     <!-- .element: class="fragment" -->
-- Go         <!-- .element: class="fragment" -->
-- Scala      <!-- .element: class="fragment" -->
-```
-
 ### Fragments for Lists where Item Content uses Markdown Single-Objects
+
+In the following example, when the slide first appears it will display only the `Java` item in the list. Each time the user tries to move ahead in the slideshow another item in the list will be revealed. Finally when the `Scala` item is revealed, any further attempts by the user to move ahead in the slideshow will result in the slideshow moving on to the next slide:
 
 A shortcut syntax is also provided to simplify the use of fragments for these types of simple, unordered lists:
 
