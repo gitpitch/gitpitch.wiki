@@ -2,7 +2,7 @@
 
 GitPitch supports the creation of `Fragments` within slides. Fragments are used to reveal individual elements on a slide in a sequential order rather than revealing all elements on the slide at once. The slideshow presentation will only move to the next slide when all fragments on the current slide have been revealed.
 
-### List Fragments where Item Content uses Markdown Single-Objects
+### List Fragments where Item Content uses Markdown Simple-Objects
 
 In the following example, when the slide first appears it will display only the `Java` item in the list. Each time the user tries to move ahead in the slideshow another item in the list will be revealed. Finally when the `Scala` item is revealed, any further attempts by the user to move ahead in the slideshow will result in the slideshow moving on to the next slide:
 
@@ -23,16 +23,16 @@ The shortcut syntax uses the `|` operator to indicate a fragment. To be treated 
 https://gitpitch.com/gitpitch/feature-demo/frag-shortcut-syntax
 ```
 
-### List Fragments where Item Content uses Markdown Multiple-Objects
+### List Fragments where Item Content uses Markdown Complex-Objects
 
-If you need to specify multiple-objects within your list item content then in order to activate fragments you will need to use the following mixed HTML-Markdown syntax:
+If you need to specify complex-objects within your list item content then in order to activate fragments you will need to use the following mixed HTML-Markdown syntax:
 
 ```
 <ul>
 <li class="fragment">**Get** the *word* out</li>
-<li class="fragment">This works fine though</li>
-<li class="fragment">This [link](https://www.google.com)</li>
-<li class="fragment"><span style="color:red">this</span>?</li>
+<li class="fragment">Here is link [link](https://gitpitch.com)</li>
+<li class="fragment">Presentations for everyone</li>
+<li class="fragment">For <span style="color:red">everyone</span>!</li>
 </ul>
 ```
 
