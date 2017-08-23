@@ -6,7 +6,7 @@ GitPitch supports the creation of `Fragments` within slides. Fragments are used 
 
 In the following example, when the slide first appears it will display only the `Java` item in the list. Each time the user tries to move ahead in the slideshow another item in the list will be revealed. Finally when the `Scala` item is revealed, any further attempts by the user to move ahead in the slideshow will result in the slideshow moving on to the next slide:
 
-A shortcut syntax is also provided to simplify the use of fragments for these types of simple, unordered lists:
+A shortcut syntax is provided to simplify the use of fragments for these types of simple, unordered lists:
 
 ```
 - Java
