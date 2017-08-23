@@ -12,7 +12,9 @@ In the following example, when the slide first appears it will display only the 
 - Scala      <!-- .element: class="fragment" -->
 ```
 
-A shortcut syntax is also provided to simplify the use of fragments for these types of unordered lists:
+### Fragments for List Item Content using Markdown Single-Objects
+
+A shortcut syntax is also provided to simplify the use of fragments for these types of simple, unordered lists:
 
 ```
 - Java
@@ -28,6 +30,21 @@ The shortcut syntax uses the `|` operator to indicate a fragment. To be treated 
 ```
 https://gitpitch.com/gitpitch/feature-demo/frag-shortcut-syntax
 ```
+
+### Fragments for List Item Content using Markdown Multiple-Objects
+
+If you need to specify multiple-objects within your list item content then in order to activate fragments you will need to use the following mixed HTML-Markdown syntax:
+
+```
+<ul>
+<li class="fragment">**Get** the *word* out</li>
+<li class="fragment">This works fine though</li>
+<li class="fragment">This [link](https://www.google.com)</li>
+<li class="fragment"><span style="color:red">this</span>?</li>
+</ul>
+```
+
+### Fragments for General HTML Content
 
 Fragments can also be used in conjunction with the [HTML Slides](HTML-Slides) feature. For example, the following snippet demonstrates how to reveal table data one row at a time:
 
