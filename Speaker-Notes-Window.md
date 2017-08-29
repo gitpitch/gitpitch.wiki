@@ -16,7 +16,7 @@ Remember to explain why it's for everyone: no sign-up, nothing to install.
 Just MD. Then git-commit.
 ```
 
-Your notes are only displayed in the speaker notes window. Notes are not displayed when your presentation is viewed publicly at `gitpitch.com`.
+Your notes are only displayed in the speaker notes window. By default, notes are not displayed when your presentation is viewed publicly at `gitpitch.com`.
 
 To view a real-world GitPitch presentation that uses the speaker notes feature copy and open the following link in your browser:
 
