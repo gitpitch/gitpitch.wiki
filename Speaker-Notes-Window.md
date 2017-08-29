@@ -1,6 +1,6 @@
 [[images/gp-banner.jpg]]
 
-GitPitch supports a speaker notes window that can be opened for any GitPitch [offline presentation](Slideshow-Offline). The speaker notes window shows the current slide, and provides a preview of the upcoming slide. This window is therefore useful to presenters even if you haven't written any notes for your presentation.
+GitPitch supports a speaker notes window that can be opened for all GitPitch online and [offline](Slideshow-Offline) presentations. The speaker notes window shows the current slide, and provides a preview of the upcoming slide. This window is therefore useful to presenters even if you haven't written any notes for your presentation.
 
 The speaker notes windows also includes a timer that helps keep track of time once you launch the presentation. You can reset the timer at any point by simply clicking/tapping on it.
 
