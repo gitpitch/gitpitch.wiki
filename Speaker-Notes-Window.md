@@ -24,17 +24,7 @@ To view a real-world GitPitch presentation that uses the speaker notes feature c
 https://gitpitch.com/onetapbeyond/gen_metrics
 ```
 
-You can view this sample presentation online, use the [offline feature](Slideshow-Offline) to download it, and then follow the steps shown next to open and use the speaker notes window.
-
-## Speaker Notes Window Step-by-Step
-
-1. Create your traditional presentation content in `PITCHME.md`
-2. Whenever you are ready starting adding notes to individual slides (as described above)
-3. When completed, use the [Slideshow Offline](Slideshow-Offline) feature to download your presentation
-4. Open and verify you can view your offline presentation
-5. Press the `s` key on your keyboard to launch the speaker notes window
-6. Dazzle your audience ;)
-
+Simply open this sample presentation and then press the `s` key to open the speaker notes window directly in your browser.
 
 ## Speaker Notes PRO Tip #1!
 
@@ -45,15 +35,3 @@ https://gitpitch.com/onetapbeyond/gen_metrics?n=true
 ```
 
 When enabled as shown, your notes will appear at the bottom of your slides for quick review.
-
-## Speaker Notes PRO Tip #2!
-
-By default, `gitpitch.com` renders slideshow presentations using `reveal.js v3.3.x`. However, if you want to take advantage of some great new layout features introduced in `v3.4.x` for the speaker notes window you will have to ask GitPitch to render using a more recent `reveal.js` release version.
-
-You can do that by simply adding the following configuration property to your `PITCHME.yaml` file:
-
-```
-revealjs: 3.4.1
-```
-
-You can learn more about `PITCHME.yaml` and slideshow setting [here](Slideshow-Settings).
