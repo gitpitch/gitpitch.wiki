@@ -1,13 +1,17 @@
 [[images/gp-banner.jpg]]
 
-The basic workflow when working with GitPitch is as follows:
+### Online Workflow
+
+The basic online workflow when working with GitPitch is as follows:
 
 1. Write some Markdown using your favorite text editor
 2. Git-commit and push your Markdown as `PITCHME.md` to your repo
 3. Open review your presentation on `gitpitch.com`
 4. Iterate over steps 1. through 4. until done
 
-However sometimes you may want to develop some or even most of the content for you presentation locally and then push the final `PITCHME.md` when you are done. While there is no dedicated tool for GitPitch that supports this kind of `develop-then-preview` workflow there is a simple approach that may be useful for some. This approach is outlined as follows:
+### Offline Workflow
+
+However, sometimes you may want to develop some or even most of the content for you presentation offline (locally) and then push the final `PITCHME.md` when you are done. While there is no dedicated tool for GitPitch that supports this kind of `develop-then-preview` workflow there is a simple approach that may be useful for some. This approach is outlined as follows:
 
 1. Create a simple, single-slide presentation `PITCHME.md` and push it to your git repo
 2. Open your single-slide presentation on `gitpitch.com`
