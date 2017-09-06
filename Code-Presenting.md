@@ -38,7 +38,7 @@ To identify a multi-line `fragment-range` covering the second, third, and fourth
 @[2-4]
 ```
 
-To identify two or more non-contiguous code fragments within a `fragment-range`, use the following syntax:
+To identify two or more non-contiguous snippets of code within a `fragment-range`, use the following syntax:
 
 ```
 @[3, 5-7, 9]
