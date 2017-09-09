@@ -1,6 +1,6 @@
 [[images/gp-banner.jpg]]
 
-The `Remote Control Setting` gives you the ability to activate support for slideshow navigation using a remote control device. This gives speakers the ability to present `hands-free` away from their keyboards.
+The `Remote Control Setting` gives you the ability to activate support for slideshow navigation using a remote control device: Logitech, Kensington, etc. This gives speakers the ability to present `hands-free` away from their keyboards.
 
 Clicking `Next Slide` or `Prev Slide` on your remote control device will follow the natural order of your slides, which includes navigation between [horizontal and vertical](Slide-Delimiters) slides.
 
