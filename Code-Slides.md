@@ -1,13 +1,6 @@
 [[images/gp-banner.jpg]]
 
-There are three ways to embed code within a GitPitch slideshow presentation:
-
-1. Use Markdown Code Blocks
-1. Use GitPitch [Code Delimiter Slides](Code-Delimiter-Slides)
-1. Use GitPitch [GIST Delimiter Slides](Gist-Slides)
-1. Use GitPitch [Image Slides](Image-Slides)
-
-This page introduces basic Markdown code blocks for GitPitch developers. For more advanced code presentation features see GitPitch [Code Delimiter Slides](Code-Delimiter-Slides) and the exciting [Code Presenting](Code-Presenting) feature.
+This page introduces the use of basic Markdown code blocks for GitPitch developers. For more advanced code presentation features see GitPitch [Code Delimiter Slides](Code-Delimiter-Slides), [GIST Delimiter Slides](GIST-Slides), and the exciting [Code Presenting](Code-Presenting) feature.
 
 The [GitHub Help](https://help.github.com/articles/creating-and-highlighting-code-blocks/) explains the basic creation of code blocks in markdown. Here is an example Markdown code block denoted by opening and closing triple backticks:
 
