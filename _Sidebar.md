@@ -19,8 +19,8 @@
 
 * [Code Block Slides](https://github.com/gitpitch/gitpitch/wiki/Code-Slides)
 * [Code Delimiter Slides](https://github.com/gitpitch/gitpitch/wiki/Code-Delimiter-Slides)
+* [GIST Delimiter Slides](https://github.com/gitpitch/gitpitch/wiki/GIST-Slides)
 * [Code Presenting](https://github.com/gitpitch/gitpitch/wiki/Code-Presenting)
-* [GIST Slides](https://github.com/gitpitch/gitpitch/wiki/GIST-Slides)
 * [Image Slides](https://github.com/gitpitch/gitpitch/wiki/Image-Slides)
 * [Video Slides](https://github.com/gitpitch/gitpitch/wiki/Video-Slides)
 * [Math Notation Slides](https://github.com/gitpitch/gitpitch/wiki/Math-Notation-Slides)
