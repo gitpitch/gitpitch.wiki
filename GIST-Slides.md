@@ -5,8 +5,8 @@ The GIST slide-delimiter allows you to automatically load code from any [GitHub 
 The GIST delimiter syntax is simple, it takes the following arguments:
 
 1. GIST identifier and
-1. A Language hint
-1. Optional file argument identifying specific file on the GIST
+1. A source code [lang](Code-Delimiter-Slides#code-highlighting-language-hint) hint
+1. An optional `file` argument identifying a specific file on the GIST
 
 ```
 ---?gist=onetapbeyond/494e0fecaf0d6a2aa2acadfb8eb9d6e8&lang=Scala
