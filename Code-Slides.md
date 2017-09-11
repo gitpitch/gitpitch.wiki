@@ -1,6 +1,6 @@
 [[images/gp-banner.jpg]]
 
-This page introduces the use of Markdown static code blocks for GitPitch developers. For more advanced code presentation features see GitPitch [Code Delimiter Slides](Code-Delimiter-Slides), [GIST Delimiter Slides](GIST-Slides), and the exciting [Code Presenting](Code-Presenting) feature.
+This page introduces the use of Markdown static code blocks within GitPitch presentations. For more advanced code presentation features see GitPitch [Code Delimiter Slides](Code-Delimiter-Slides), [GIST Delimiter Slides](GIST-Slides), and the exciting [Code Presenting](Code-Presenting) feature.
 
 The [GitHub Help](https://help.github.com/articles/creating-and-highlighting-code-blocks/) explains the basic creation of code blocks in markdown. Here is an example Markdown code block denoted by opening and closing triple backticks:
 
