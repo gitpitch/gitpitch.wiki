@@ -3,7 +3,7 @@
 The following Wiki pages introduce the main techniques for rendering source code within presentations:
 
 1. [Code Block Slides](Code-Slides)
-1. [Code Delimiter Slides(Code-Delimiter-Slides)
+1. [Code Delimiter Slides](Code-Delimiter-Slides)
 1. [GIST Delimiter Slides](GIST-Slides)
 
 GitPitch renders these code-blocks, source files, and GIST content using code-aware syntax highlighting to ensure each block looks its best within a presentation.
