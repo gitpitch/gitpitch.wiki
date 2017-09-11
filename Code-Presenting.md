@@ -6,7 +6,7 @@ The following Wiki pages introduce the main techniques for rendering source code
 1. [Code Delimiter Slides](Code-Delimiter-Slides)
 1. [GIST Delimiter Slides](GIST-Slides)
 
-GitPitch renders these code-blocks, source files, and GIST content using code-aware syntax highlighting to ensure each block looks its best within a presentation.
+GitPitch renders these static code-blocks, repo source files, and GIST file content using code-aware syntax highlighting to ensure each block looks its best within a presentation.
 
 But sometimes we want to focus-on, emphasize and discuss specific sections of code within the block or source file. And with the introduction of the **GitPitch code-presenting** we can do exactly that.  
 
