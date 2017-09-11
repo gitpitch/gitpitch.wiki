@@ -2,15 +2,19 @@
 
 The GIST slide-delimiter allows you to automatically load code from any [GitHub GIST](https://gist.github.com/) into a [code-block](Code-Slides) on any slide within your presentation.
 
-The GIST delimiter syntax is simple, it just takes a GIST identifier as follows:
+The GIST delimiter syntax is simple, it takes the following arguments:
+
+1. GIST identifier and
+1. A Language hint
+1. Optional file argument identifying specific file on the GIST
 
 ```
----?gist=onetapbeyond/494e0fecaf0d6a2aa2acadfb8eb9d6e8
+---?gist=onetapbeyond/494e0fecaf0d6a2aa2acadfb8eb9d6e8&lang=Scala
 ```
 
 Any slide on which this GIST slide-delimiter has been set will automatically render a Markdown code-block. The contents of this code-block will be the contents of the GIST specified on the delimiter.
 
-[GitHub GIST](https://gist.github.com/) are a fantastic way to share code, notes, and snippets. Now GIST can also be used as a great building block when building GitPitch presentations.
+GitHub GIST are a fantastic way to share code, notes, and snippets. Now GIST can also be used as a great building block when building GitPitch presentations. 
 
 GIST can be embedded within `horizontal` and `vertical` slides in a GitPitch presentation. The following example demonstrates a `vertical` GIST slide that displays a snippet of Scala code:
 
