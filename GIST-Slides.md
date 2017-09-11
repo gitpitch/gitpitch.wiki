@@ -22,4 +22,4 @@ GIST can be embedded within `horizontal` and `vertical` slides in a GitPitch pre
 +++?gist=onetapbeyond/494e0fecaf0d6a2aa2acadfb8eb9d6e8
 ```
 
-Using GIST Slides, GitPitch developers enjoy all of the benefits of GitHub GIST, including 100% reusable code snippets, excellent syntax highlighting, code indentation and styling.
+Using GIST slides, GitPitch developers enjoy all of the benefits of GitHub GIST, including 100% reusable code snippets combined with features unique to GitPitch including [code presenting](Code-Presenting) and beautiful code-syntax highlighting.
