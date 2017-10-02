@@ -62,6 +62,12 @@ Create and deliver content and course materials as a series of slideshow present
 
 Step-through static-code blocks or the complete source-code from any file in the repo, line-by-line or section-by-section, from directly within any slideshow presentation using [code-presenting](Code-Presenting).
 
+## GitPitch slideshow presentations are speaker-ready
+
+GitPitch supports a [speaker notes window](Speaker-Notes-Window) that can be opened for any GitPitch online or [offline presentation](Slideshow-Offline). The speaker notes window shows the current slide, provides a preview of the upcoming slide, and also includes a timer that helps keep track of time once you launch the presentation.
+
+[[images/speaker-notes-screenshot.png]]
+
 ## GitPitch slideshow presentations are social
 
 GitPitch slideshow presentations are designed for sharing. You can:
@@ -72,12 +78,6 @@ GitPitch slideshow presentations are designed for sharing. You can:
 - [Share](Slideshow-Sharing) any GitPitch presentation on Twitter, LinkedIn, etc
 - [Print](Slideshow-Printing) any GitPitch presentation as PDF document
 - [Download and present](Slideshow-Offline) any GitPitch presentation offline
-
-## GitPitch slideshow presentations are speaker-ready
-
-GitPitch supports a [speaker notes window](Speaker-Notes-Window) that can be opened for any GitPitch online or [offline presentation](Slideshow-Offline). The speaker notes window shows the current slide, provides a preview of the upcoming slide, and also includes a timer that helps keep track of time once you launch the presentation.
-
-[[images/speaker-notes-screenshot.png]]
 
 ## GitPitch slideshow presentations just work
 
