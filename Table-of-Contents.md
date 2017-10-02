@@ -6,7 +6,7 @@ The following screenshot demonstrates a table-of-contents for a sample presentat
 
 ![TOC](images/gp-table-of-contents.png)
 
-This new feature introduces a whole new way to browse, locate, and navigate presentation content. 
+This feature provides the ability to browse, locate, and navigate presentation content. 
 
 ### Customizing Table-of-Contents
 
