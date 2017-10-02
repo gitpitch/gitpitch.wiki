@@ -12,6 +12,7 @@
 
 * [Slide Markdown](https://github.com/gitpitch/gitpitch/wiki/Slide-Markdown)
 * [Slide Delimiters](https://github.com/gitpitch/gitpitch/wiki/Slide-Delimiters)
+* [Table-of-Contents](https://github.com/gitpitch/gitpitch/wiki/Table-of-Contents)
 
 ---
 
