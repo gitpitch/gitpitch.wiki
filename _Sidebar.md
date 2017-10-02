@@ -15,18 +15,33 @@
 
 ---
 
-#### Slideshow Slide Types
+#### Code Slide Types
 
 * [Code Block Slides](https://github.com/gitpitch/gitpitch/wiki/Code-Slides)
 * [Code Delimiter Slides](https://github.com/gitpitch/gitpitch/wiki/Code-Delimiter-Slides)
 * [GIST Delimiter Slides](https://github.com/gitpitch/gitpitch/wiki/GIST-Slides)
 * [Code Presenting](https://github.com/gitpitch/gitpitch/wiki/Code-Presenting)
+
+---
+
+#### Rich Media Slide Types
+
 * [Image Slides](https://github.com/gitpitch/gitpitch/wiki/Image-Slides)
 * [Video Slides](https://github.com/gitpitch/gitpitch/wiki/Video-Slides)
+
+---
+
+#### Math & Chart Slide Types
+
 * [Math Notation Slides](https://github.com/gitpitch/gitpitch/wiki/Math-Notation-Slides)
+* [Chart Slides](https://github.com/gitpitch/gitpitch/wiki/Chart-Slides)
+
+---
+
+#### HTML Slide Types
+
 * [HTML Slides](https://github.com/gitpitch/gitpitch/wiki/HTML-Slides)
 * [Fragment Slides](https://github.com/gitpitch/gitpitch/wiki/Fragment-Slides)
-* [Chart Slides](https://github.com/gitpitch/gitpitch/wiki/Chart-Slides)
 
 ---
 
