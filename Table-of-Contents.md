@@ -2,6 +2,8 @@
 
 GitPitch automatically generates a table-of-contents for every presentation. And as you update your presentation content, GitPitch will automatically update the TOC for you.
 
+The following screenshot demonstrates a table-of-contents for a sample presentation:
+
 ![TOC](images/gp-table-of-contents.png)
 
 This new feature introduces a whole new way to browse, locate, and navigate presentation content. 
