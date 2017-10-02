@@ -30,7 +30,7 @@ See the [Sharing Assets](Asset-Sharing) Wiki page if you are interested in learn
 
 ## GitPitch slideshow presentations are compelling
 
-![SLIDESHOW](http://res.cloudinary.com/gitpitch/image/upload/github-integration/gp-slideshow-theme-style.png)
+![SLIDESHOW](images/gp-slideshow-master.png)
 
 Each slideshow presentation is beautifully rendered, fully responsive, and highly interactive with a rich set of features including:
 
@@ -46,11 +46,11 @@ See the [Kitchen Sink Slideshow Presentation](https://gitpitch.com/gitpitch/kitc
 
 Choose between six distinct [visual themes](Theme-Setting):
 
-![SLIDESHOW](http://res.cloudinary.com/gitpitch/image/upload/github-integration/gp-slideshow-night-style.png)
+![SLIDESHOW](images/gp-slideshow-night.png)
 
 Or further [customize the look and feel](Slideshow-Settings) of your slideshow presentations using background images, your own logo and even [custom css](Slideshow-Custom-CSS).
 
-![SLIDESHOW](http://res.cloudinary.com/gitpitch/image/upload/github-integration/gp-slideshow-bg-style.png)
+![SLIDESHOW](images/gp-slideshow-room.png)
 
 ## GitPitch slideshow presentations are modular
 
