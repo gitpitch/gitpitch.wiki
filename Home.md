@@ -16,7 +16,7 @@ If you ever find yourself needing to present a concept, design, library, framewo
 - At meetups or conferences
 - Or to student classes
 
-Then GitPitch is for you. Simply capture your ideas in Markdown and let GitPitch automatically turn those ideas into compelling, responsive, online slideshow presentations.
+Then GitPitch is for you. Simply capture your ideas in Markdown and let GitPitch automatically turn those ideas into compelling, responsive, online and offline slideshow presentations.
 
 ## How does GitPitch work?
 
