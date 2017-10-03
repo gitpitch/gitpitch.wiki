@@ -52,7 +52,7 @@ Or further [customize the look and feel](Slideshow-Settings) of your slideshow p
 
 ![SLIDESHOW](images/gp-slideshow-room.png)
 
-## GitPitch slideshow presentations are speak code fluently
+## GitPitch slideshow presentations speak code fluently
 
 [[images/gp-code-presenting-series.gif]]
 
