@@ -15,6 +15,7 @@ But sometimes we want to focus-on, emphasize and discuss specific sections of co
 To give a quick idea what GitPitch code-presenting is all about, take a look at the following screen-capture of code-presenting in-action on a single slide within a GitPitch presentation:
 
 [[images/gp-code-presenting-preview.gif]]
+[[images/gp-code-presenting-series.gif]]
 
 Activated using standard slideshow navigations, code-presenting reveals a sequence of code-fragments. When revealed, a code-fragment is given sharp-focus while the surrounding code is automatically blurred. This means you and your audience can now enjoy distraction-free code-presenting within GitPitch.
 
