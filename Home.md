@@ -52,10 +52,6 @@ Or further [customize the look and feel](Slideshow-Settings) of your slideshow p
 
 ![SLIDESHOW](images/gp-slideshow-room.png)
 
-## GitPitch slideshow presentations are modular
-
-Create and deliver content and course materials as a series of slideshow presentations using [modular markdown](Modular-Markdown) and [shared assets](Asset-Sharing) (css, images, etc.) in a single git repo.
-
 ## GitPitch slideshow presentations are code-aware
 
 [[images/gp-code-presenting-preview.gif]]
@@ -67,6 +63,10 @@ Step-through static-code blocks or the complete source-code from any file in the
 GitPitch supports a [speaker notes window](Speaker-Notes-Window) that can be opened for any GitPitch online or [offline presentation](Slideshow-Offline). The speaker notes window shows the current slide, provides a preview of the upcoming slide, and also includes a timer that helps keep track of time once you launch the presentation.
 
 [[images/speaker-notes-screenshot.png]]
+
+## GitPitch slideshow presentations are modular
+
+Create and deliver content and course materials as a series of slideshow presentations using [modular markdown](Modular-Markdown) and [shared assets](Asset-Sharing) (css, images, etc.) in a single git repo.
 
 ## GitPitch slideshow presentations are social
 
