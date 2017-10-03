@@ -2,7 +2,7 @@
 
 ### Markdown Presentations For Everyone on GitHub, GitLab, Bitbucket, BitBucket, Gitea, and Gogs.
 
-GitPitch is a service that turns **[PITCHME.md](https://gitpitch.com/#gitpitch-pitchme-markdown)** markdown into online and offline, interactive slideshows. You can use it to promote, pitch or present anything from designs and best practices, to code snippets and complete frameworks.
+GitPitch is a service that turns **[PITCHME.md](https://gitpitch.com/#gitpitch-pitchme-markdown)** markdown into online and offline, interactive slideshows. You can use it to promote, pitch or present absolutely anything.
 
 Each slideshow presentation is made instantly available online just as soon as you git-commit and push **PITCHME.md** on any branch within a public [GitHub, GitLab, Bitbucket, GitBucket, Gitea, or Gogs](https://github.com/gitpitch/gitpitch/wiki/Git-Repo-Services) repo.
 
@@ -10,17 +10,17 @@ Each slideshow presentation is made instantly available online just as soon as y
 
 ## Is GitPitch for you?
 
-If you ever find yourself needing to present a concept, design, library, integration, framework, or even course work:
+If you ever find yourself needing to present a concept, design, library, framework, product, service, or even course work:
 
 - To colleagues, clients or customers
-- To students
-- Or at meetups or conferences
+- At meetups or conferences
+- Or to student classes
 
 Then GitPitch is for you. Simply capture your ideas in Markdown and let GitPitch automatically turn those ideas into compelling, responsive, online slideshow presentations.
 
 ## How does GitPitch work?
 
-GitPitch presentations are powered by the amazing [reveal.js](https://github.com/hakimel/reveal.js) presentation framework. But with GitPitch there is nothing to download. All you need is your favorite text editor. And an account with GitHub, GitLab, Bitbucket, GitBucket, Gitea, or Gogs.
+GitPitch presentations are powered by the amazing [reveal.js](https://github.com/hakimel/reveal.js) presentation framework. But with GitPitch there is nothing to download. Nothing to install. All you need is your favorite text editor. And an account with GitHub, GitLab, Bitbucket, GitBucket, Gitea, or Gogs.
 
 [[images/gp-terminal.png]]
 
@@ -52,7 +52,7 @@ Or further [customize the look and feel](Slideshow-Settings) of your slideshow p
 
 ![SLIDESHOW](images/gp-slideshow-room.png)
 
-## GitPitch slideshow presentations are code-aware
+## GitPitch slideshow presentations are speak code fluently
 
 [[images/gp-code-presenting-preview.gif]]
 
