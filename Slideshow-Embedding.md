@@ -1,7 +1,5 @@
 [[images/gp-extras.jpg]]
 
-Click the `Embed` icon found below the slideshow presentation to display the following popup window:
+GitPitch presentation embedding is now provided by [Embed.ly](https://embed.ly/providers/gitpitch). You can embed your presentations on any blog or website. All of the major blogging platforms provide seamless support for Embedly-provider content, including WordPress, Blogger, Tumblr, and Medium.
 
-[[images/gp-embed.jpg]]
-
-The HMTL snippet provided in this window can be used to embed the GitPitch slideshow presentation in any webpage or blog post.
+See the following [post on the GitPitch blog](https://medium.com/@gitpitch/embedly-adds-support-for-gitpitch-presentations-383179f9a519) for further details.
