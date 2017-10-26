@@ -6,7 +6,7 @@ When activated the GitPitch menus are automatically simplified:
 
 [[images/gp-dev-v-pub.jpg]]
 
-Shown from left-to-right, the screenshots show the `development` menus and the simplified `published` menus respectively.
+Viewed from left-to-right, the screenshots show the `development` menus and the simplified `published` menus respectively.
 
 Within the `published` menus, the `Git Service` and `Theme` panels which are typically only used during development are hidden. The `Home` panel and the `Table-of-Contents` panel are still shown so the author and the audience still has access to the features within these panels. 
 
