@@ -4,7 +4,7 @@ The `Published Setting` gives a presentation author the ability to flag a presen
 
 When activated the GitPitch menus are automatically simplified:
 
-[[images/gp-dev-v-pub.jpg]]
+[[images/gp-menu-dev-pub.jpg]]
 
 Viewed from left-to-right, the screenshots show the `development` menus and the simplified `published` menus respectively.
 
