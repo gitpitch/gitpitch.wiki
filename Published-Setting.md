@@ -2,7 +2,7 @@
 
 The `Published Setting` gives a presentation author the ability to flag a presentation as `published`. This tells GitPitch that the development phase of the presentation is over and the author is ready to present or share the presentation with their audience.
 
-When activated the GitPitch menus are automatically simplified:
+When the `published` setting is activated, the GitPitch menus are automatically simplified:
 
 [[images/gp-menu-dev-pub.jpg]]
 
