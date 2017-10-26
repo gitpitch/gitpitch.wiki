@@ -6,7 +6,9 @@ When activated the GitPitch menus are automatically simplified:
 
 [[images/gp-dev-v-pub.jpg]]
 
-The image on the left shows the full set of `development` menus. The image on the right show the simplified `published` menus. The `Git Service` and `Theme` panels which are typically only used during development are hidden. The `Home` panel and the `Table-of-Contents` panel are still shown so the author and the audience still has access to the features within these panels. 
+The image on the left shows the full set of `development` menus. The image on the right show the simplified `published` menus. 
+
+Within the `published` menus, the `Git Service` and `Theme` panels which are typically only used during development are hidden. The `Home` panel and the `Table-of-Contents` panel are still shown so the author and the audience still has access to the features within these panels. 
 
 To activate the `Published Setting` for your slideshow presentation, just add the following entry to your **PITCHME.yaml** file:
 
