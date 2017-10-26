@@ -49,6 +49,7 @@
 #### Slideshow Look and Feel
 
 * [PITCHME.yaml Settings](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Settings)
+* [Published Setting](https://github.com/gitpitch/gitpitch/wiki/Published-Setting)
 * [Theme Setting](https://github.com/gitpitch/gitpitch/wiki/Theme-Setting)
 * [Background Setting](https://github.com/gitpitch/gitpitch/wiki/Background-Setting)
 * [Logo Setting](https://github.com/gitpitch/gitpitch/wiki/Logo-Setting)
