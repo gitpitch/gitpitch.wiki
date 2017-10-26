@@ -16,5 +16,5 @@ To activate the `Published Setting` for your slideshow presentation, just add th
 published : true
 ```
 
-As soon as the **PITCHME.yaml** is pushed to your Git repo your slideshow will be rendered as a `published` presentation.
+Activation of the `published` setting is optional. However, as soon as the **PITCHME.yaml** is pushed to your Git repo your slideshow will be rendered as a `published` presentation.
 
