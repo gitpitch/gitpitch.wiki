@@ -5,7 +5,7 @@ The `Slide Number Setting` allows you to enable a slide number counter in the bo
 Just add the following entry to your **PITCHME.yaml** file:
 
 ```
-slide-number: true
+slide-number : true
 ```
 
 By default, this option is disabled.
