@@ -12,9 +12,9 @@ Activation of the `published` setting is optional. However, as soon as the **PIT
 
 When the `published` setting is activated two things happen:
 
-**1.** The GitPitch menus are hidden (closed) by default.
+**1.** The GitPitch menus for the corresponding presentation are hidden (closed) by default.
 
-**2.** The GitPitch menus are automatically simplified:
+**2.** The GitPitch menus for the corresponding presentation are automatically simplified:
 
 [[images/gp-menu-dev-pub.jpg]]
 
