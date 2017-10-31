@@ -26,6 +26,6 @@ After starting your HTTP server you can then open your GitPitch slideshow presen
 http://localhost:8000
 ```
 
-Note: As [GIST Slides](GIST-Slides) and [Video Slides](Video-Slides) are dependent on Internet access, both are automatically disabled in `offline` slideshow presentations.
+Note: As [Video Slides](Video-Slides) are dependent on Internet access, these are automatically disabled in `offline` slideshow presentations.
 
 >> Depending on the size and complexity of your slideshow presentation generating an offline zip archive can take anywhere between 10 seconds and one minute, so it may require a little patience. Also see the note in the [GitPitch Caching](GitPitch-Caching#offline) page regarding offline caching.
