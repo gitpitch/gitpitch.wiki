@@ -1,6 +1,6 @@
 [[images/gp-extras.jpg]]
 
-Click the `Print` icon found below the slideshow presentation to have the presentation turned into a `PDF` document which you can then save-and-download or print directly from your browser.
+Click the `Print Version (.pdf)` link in the slideshow presentation menu to have the presentation turned into a `PDF` document which you can then save-and-download or print directly from your browser.
 
 There are two printing options as shown in the print menu:
 
