@@ -5,7 +5,7 @@ The code slide-delimiter allows you to automatically load code from any file wit
 The new code delimiter syntax is simple, it just takes a relative path to any source file within your repo:
 
 ```
----?code=path/to/source.file&lang=language-alias
+---?code=path/to/source.file&lang=language-hint
 ```
 
 Any slide on which this new code slide-delimiter has been set will automatically render a Markdown code-block. The contents of this code-block will be the contents of the file specified on the delimiter.
@@ -47,7 +47,7 @@ The use of a _language hint_ ensures that the correct escaping is applied (if an
 To specify a _language hint_ for your source file use the `lang` option on any code-delimiter as follows:
 
 ```
----?code=path/to/source.file&lang=language-alias
+---?code=path/to/source.file&lang=language-hint
 ```
 
 For example, use the `lang` option to ensure a `header.py` file is rendered with appropriate syntax-highlighting:
@@ -56,6 +56,6 @@ For example, use the `lang` option to ensure a `header.py` file is rendered with
 ---?code=src/header.py&lang=python
 ```
 
-The `language-alias` is a [highlight.js library alias](http://highlightjs.readthedocs.io/en/latest/css-classes-reference.html?highlight=language%20class#language-names-and-aliases) that identifies a specific language.
+The `language-hint` is a [highlight.js library alias](http://highlightjs.readthedocs.io/en/latest/css-classes-reference.html?highlight=language%20class#language-names-and-aliases) that identifies a specific language.
 
 **The following [sample presentation](https://gitpitch.com/gitpitch/code-presenting) is provided so you can see these features in action.**
