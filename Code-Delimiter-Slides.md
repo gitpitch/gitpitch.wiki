@@ -5,7 +5,7 @@ The code slide-delimiter allows you to automatically load code from any file wit
 The new code delimiter syntax is simple, it just takes a relative path to any source file within your repo:
 
 ```
----?code=path/to/source.file
+---?code=path/to/source.file&lang=language-alias
 ```
 
 Any slide on which this new code slide-delimiter has been set will automatically render a Markdown code-block. The contents of this code-block will be the contents of the file specified on the delimiter.
