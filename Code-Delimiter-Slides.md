@@ -40,6 +40,9 @@ The code slide-delimiter makes it simple to load any file, regardless of program
 
 This also means that you no longer need to copy-and-paste code into your PITCHME.md if it already exists within your repo. As an added bonus, when you change source files in your repo, the source code shown in your presentation is automatically updated too.
 
+#### See [here](Displaying-Markdown-Within-Markdown) if you want to render raw markdown code within a slide.
+
+
 ### Code Highlighting Language-Hint
 
 GitPitch depends on the [highlight.js](https://highlightjs.org/) library in order to apply _syntax-highlighting_ to code rendered within presentations. And this library does an excellent (but not always perfect) job taking any arbitrary block of code, identifying the language for that code block, and then rendering it appropriately.
