@@ -8,4 +8,4 @@ The [Mastering Markdown Guide](https://guides.github.com/features/mastering-mark
 
 > Remember, use [slide delimiters](Slide-Delimiters) in your **PITCHME.md** markdown to separate your presentation content into distinct slides.
 
-#### See [here](Displaying-Markdown-Within-Markdown) if you want to render raw markdown code within a slide.
+#### See [here](Displaying-Markdown-Within-Markdown) if you want to render raw markdown within a markdown slide.
