@@ -22,7 +22,7 @@
 * [Code Delimiter Slides](https://github.com/gitpitch/gitpitch/wiki/Code-Delimiter-Slides)
 * [GIST Delimiter Slides](https://github.com/gitpitch/gitpitch/wiki/GIST-Slides)
 * [Code Presenting](https://github.com/gitpitch/gitpitch/wiki/Code-Presenting)
-* [Displaying Markdown](https://github.com/gitpitch/gitpitch/wiki/Displaying-Markdown-Within-Markdown)
+* [Markdown Code](https://github.com/gitpitch/gitpitch/wiki/Displaying-Markdown-Within-Markdown)
 
 ---
 
