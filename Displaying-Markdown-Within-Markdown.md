@@ -4,7 +4,7 @@ GitPitch is a presentation tool powered by markdown. When you add markdown to yo
 
 #### But what if you want to render raw markdown within a markdown slide?
 
-The **only supported way to render raw markdown code** within a slide is to use a [code delimiter](Code-Delimiter-Slides) that points to a markdown file within your repo. This file must have a `.md` extension. For example, your code-dilimiter could point at `src/md_snippet.md`.
+The **only supported way to render raw markdown code** within a slide is to **use a [code delimiter](Code-Delimiter-Slides)** that points to a markdown file within your repo. This file must have a `.md` extension. For example, your code-dilimiter could point at `src/md_snippet.md`.
 
 > Important! Do not use static code blocks to render raw markdown on your slides. Doing so will very likely result in serious rendering problems.
 
