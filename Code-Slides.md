@@ -14,6 +14,5 @@ Code syntax highlighting is enabled by default for all Markdown code blocks with
 
 The default highlighting style used by GitPitch for dark-themed presentations is `github-gist`, and for light-themed presentations it's `hybrid`. However, a GitPitch developer can override this default and customize the syntax highlighting style for any presentation. See the [Highlight Setting](Highlight-Setting) page for further details. 
 
-
- 
+#### What if you want to render raw markdown code within a slide? See [here](Displaying-Markdown-Within-Markdown).
 
