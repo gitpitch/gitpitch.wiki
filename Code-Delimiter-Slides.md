@@ -40,7 +40,7 @@ The code slide-delimiter makes it simple to load any file, regardless of program
 
 This also means that you no longer need to copy-and-paste code into your PITCHME.md if it already exists within your repo. As an added bonus, when you change source files in your repo, the source code shown in your presentation is automatically updated too.
 
-#### See [here](Displaying-Markdown-Within-Markdown) if you want to render raw markdown code within a slide.
+#### See [here](Displaying-Markdown-Within-Markdown) if you want to render raw markdown within a markdown slide.
 
 
 ### Code Highlighting Language-Hint
