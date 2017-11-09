@@ -7,3 +7,5 @@ GitPitch presentation slides can display Markdown formatted text, headers, code,
 The [Mastering Markdown Guide](https://guides.github.com/features/mastering-markdown) is a good resource to learn or refresh the basic usage of Markdown and the GitHub Flavored Markdown extensions. The remaining sections of this Wiki detail use cases specific to GitPitch.
 
 > Remember, use [slide delimiters](Slide-Delimiters) in your **PITCHME.md** markdown to separate your presentation content into distinct slides.
+
+#### See [here](Displaying-Markdown-Within-Markdown) if you want to render raw markdown code within a slide.
