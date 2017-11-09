@@ -11,7 +11,9 @@ The **only supported way to render raw markdown code** within a slide is to **us
 Any markdown code within your code-delimiter markdown file will be rendered simply, as plain text within a standard code-block on your slide. If your code-delimiter markdown file itself contains code-blocks, those blocks will be rendered with the following restrictions:
 
 1. Your markdown code-block will not be rendered with syntax-highlighting.
-2. The triple back-ticks notation to indicate a code-block will be displayed as double back-ticks.
+2. If you use triple back-ticks notation to indicate a code-block, the ticks will be displayed as double back-ticks. You can use Markdown indentation notation to display a code block which helps to avoid this triple-tick issue.
 
-You can add a note to your slides if you think it is important enough to point out that triple back-ticks are required. These restrictions exist to ensure your injected raw markdown does not break the rendering of your overall slideshow presentation.  
+If you do use triple back-ticks notation you can add a note to your slides if you think it is important enough to point out that triple back-ticks are required.
+
+These restrictions exist to ensure your injected raw markdown does not break the rendering of your overall slideshow presentation.  
  
