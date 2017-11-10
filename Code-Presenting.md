@@ -32,6 +32,8 @@ Each highlighted fragment is identified using the following syntax:
 @[fragment-range]
 ```
 
+> Note: ensure there is no space before the opening `@` in your CF markers. 
+
 Where `fragment-range` identifies a range of one or more line numbers within the code-block that we want highlighted on the slide. For example, to identify a range for highlighting just the first line appearing in a code-block use the following syntax:
 
 ```
