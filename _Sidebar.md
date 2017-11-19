@@ -30,6 +30,8 @@
 
 * [Image Slides](https://github.com/gitpitch/gitpitch/wiki/Image-Slides)
 * [Video Slides](https://github.com/gitpitch/gitpitch/wiki/Video-Slides)
+* [Font Awesome Icons](https://github.com/gitpitch/gitpitch/wiki/Font-Awesome-Icons)
+
 
 ---
 
