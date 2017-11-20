@@ -38,4 +38,20 @@ Here `fa-size` can take any of the following values for progressively larger ico
 
 ### Further Customizations
 
-Beyond the use of icon labels and resizing controls you can create your own custom CSS styling rules and associate them with any icon. For example, you can control the color of any icon, or create custom sizing for your icons. See the [Font Awesome Icons](https://gitpitch.com/gitpitch/feature-demo/fontawesome-shortcut-syntax) feature demo presentation for details.
+Beyond the use of icon labels and resizing controls you can create your own custom CSS styling rules and associate them with any icon. For example, you can control the color of any icon, or create custom sizing for your icons. 
+
+For example, activate [Custom CSS](xxx) for your presentations using the following CSS snippet:
+
+```
+.fa-pink { color : #eba3ff; }
+```
+
+Now to apply this color to a Font Awesome icon on your slide simply use the new CSS class as follows:
+
+```
+@fa[puzzle-piece fa-pink]
+```
+
+The resultant icon will be rendered using the color identified by the `.fa-pink` class.
+
+See the [Font Awesome Icons](https://gitpitch.com/gitpitch/feature-demo/fontawesome-shortcut-syntax) feature demo presentation for details.
