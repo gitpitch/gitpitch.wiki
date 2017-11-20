@@ -38,7 +38,7 @@ Here `fa-size` can take any of the following values for progressively larger ico
 
 ### Further Customizations
 
-Beyond the use of icon labels and resizing controls you can create your own custom CSS styling rules and associate them with any icon. For example, you can control the color of any icon, or create custom sizing for your icons. 
+Beyond the use of icon labels and resizing controls you can create your own custom CSS styling rules and associate them with any icon. You can control the color of any icon, or create custom sizing for your icons. 
 
 For example, activate [Custom CSS](xxx) for your presentations using the following CSS snippet:
 
