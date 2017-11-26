@@ -164,19 +164,18 @@ Once you have created your custom `production.conf` you will need to make the fo
    Note, by default the `decktape` configuration property looks as follows:
 
    ```
+   #
+   # Absolute path to decktape executable.
+   #
    gitpitch {
        decktape {
-           home = "../decktape"
+           home = "/usr/local/bin/decktape"
        }
+   }
    ```
 
-   Update the value of this property to match the location where you have installed `decktape` on your server. 
+   Update the value of this property to match the location where you have installed `decktape` on your server. You **must specify** an absolute path for this property value. 
 
-   As a final step to ensure your `decktape` installation is compatible with the GitPitch server, you must move the `phantomjs` binary (that you downloaded during decktape install) into a `bin` directory inside your `decktape` installation directory. The final file layout for this binary executable file should look as follows:
-
-   ```
-   /path/to/decktape/bin/phantomjs
-   ```
 
 ### Step 3. Launch Production Server
 
