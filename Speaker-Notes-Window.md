@@ -26,7 +26,7 @@ https://gitpitch.com/onetapbeyond/gen_metrics
 
 Simply open this sample presentation and then press the `s` key to open the speaker notes window directly in your browser.
 
-## Speaker Notes PRO Tip #1!
+## Speaker Notes PRO Tip
 
 If you are developing a presentation and are adding speaker notes to your slides you can quickly review the content of your notes by appending a `?n=true` to the GitPitch URL for your presentation. For example:
 
