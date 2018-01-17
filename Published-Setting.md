@@ -10,11 +10,7 @@ published : true
 
 Activation of the `published` setting is optional. However, as soon as the **PITCHME.yaml** is pushed to your Git repo your slideshow will be rendered as a `published` presentation.
 
-When the `published` setting is activated two things happen:
-
-**1.** The GitPitch menus for the corresponding presentation are hidden (closed) by default.
-
-**2.** The GitPitch menus for the corresponding presentation are automatically simplified:
+When the `published` setting is activated the GitPitch menus for the corresponding presentation are automatically simplified:
 
 [[images/gp-menu-dev-pub.jpg]]
 
