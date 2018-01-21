@@ -178,7 +178,7 @@ Once you have created your custom `production.conf` you will need to make the fo
 
 6. Install **Zip Utility Runtime Dependency**
 
-   The GitPitch server depends on the available of the `zip` command line utility at runtime. Please ensure this utility is installed on your local server and ensure that the `zip` executable is on the env path. 
+   The GitPitch server depends on the available of the `zip` command line utility at runtime. Please ensure this utility is installed on your local server and ensure that the `zip` executable is on the path in your environment. 
 
 ### Step 3. Launch Production Server
 
