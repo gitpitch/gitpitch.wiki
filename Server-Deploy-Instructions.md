@@ -174,8 +174,11 @@ Once you have created your custom `production.conf` you will need to make the fo
    }
    ```
 
-   Update the value of this property to match the location where you have installed `decktape` on your server. You **must specify** an absolute path for this property value. 
+   Update the value of this property to match the location where you have installed `decktape` on your server. You **must specify** an absolute path for this property value.
 
+6. Install **Zip Utility Runtime Dependency**
+
+   The GitPitch server depends on the available of the `zip` command line utility at runtime. Please ensure this utility is installed on your local server and ensure that the `zip` executable is on the env path. 
 
 ### Step 3. Launch Production Server
 
