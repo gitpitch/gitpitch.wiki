@@ -2,7 +2,11 @@
 
 As developers we are accustomed to writing our code in a modular fashion, making use of files and directories to partition our code in meaningful ways. GitPitch supports this same modular approach for presentation markdown.
 
-By specifying an `?include=path/to/external.md` value when declaring a slide delimiter in your `PITCHME.md` markdown file you can now include markdown from external files. For example, a complete `PITCHME.md` may look as follows:
+By specifying an `?include=path/to/external.md` value when declaring a slide delimiter in your `PITCHME.md` markdown file you can now include markdown from external files. 
+
+> Important! The **?include=** delimiter can only be used in the **top-level PITCHME.md**. Never within the external files being included.
+
+For example, a complete `PITCHME.md` may look as follows:
 
 ```
 ## Modular Markdown Demo
