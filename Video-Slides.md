@@ -1,5 +1,7 @@
 [[images/gp-banner.jpg]]
 
+> NOTE: GitHub, GitLab and Bitbucket are not intended to be used as CDNs so embedding background videos found at a relative URL within a Git repo are not supported. See the [Asset Management](Asset-Management) page for some alternatives.
+
 There are two ways to embed videos within a GitPitch presentation:
 
 1. [Slide Inline Videos](#inline)
@@ -47,7 +49,7 @@ Here is an example that demonstrates how to embed an MP$ video as a slide backgr
 ```
 A video embedded in this way will appear to fill the entire slide. Typically such usage does not encourage additional markdown content on the slide.
 
-> NOTE: GitHub, GitLab and Bitbucket are not intended to be used as CDNs so embedding background videos found at a relative URL within a Git repo is strongly discouraged. See the [Asset Management](Asset-Management) page for some alternatives.
+> NOTE: GitHub, GitLab and Bitbucket are not intended to be used as CDNs so embedding background videos found at a relative URL within a Git repo are not supported. See the [Asset Management](Asset-Management) page for some alternatives.
 
 
 
