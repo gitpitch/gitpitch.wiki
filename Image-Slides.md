@@ -86,4 +86,19 @@ The default value for all background images if left unspecified is `100% 100%`.
 
 ## 4. Slide Image Background Color
 
-xxx
+GitPitch lets you take control of image sizing and scaling on a **per-slide** basis. This can be very useful when you are using image assets that do not share a common aspect-ratio with each other, or do not share a common aspect-ratio with the presentation itself.
+
+To support custom sizing and scaling a new `size` option can be specified on the background-image delimiter as follows:
+
+```
+---?image=path/to/image.file&size=auto 80&color=custom-color-config
+```
+
+Where `custom-color-config` can take any value that is valid on the [background-color css property](https://developer.mozilla.org/en-US/docs/Web/CSS/background-color).
+
+For example, the following snippet shows how you can ensure a `tall` image fits comfortably within your slide (with a 10% margin top and bottom) while maintaining its aspect-ratio which ensures it is clearly legible when rendered. Any area on the slide not covered by the image will automatically be filled with a `black` background:
+
+```
+---?image=path/to/image.file&size=auto 80%&color=black
+```
+
