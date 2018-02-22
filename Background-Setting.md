@@ -1,8 +1,16 @@
 [[images/gp-banner.jpg]]
 
-The `Background Setting` gives you the ability to specify a custom background image to be used by *all* slides within a presentation.
+GitPitch supports the following `background` settings that are automatically applied to all slides when activated in a presentation's `PITCHME.yaml`:
 
-For example, to assign `bg.jpg` as the `Background Setting` for your slideshow presentation, just add the following entry to your **PITCHME.yaml** file:
+1. [background](#1-background-setting)
+2. [background-size](#2-background-size-setting)
+3. [background-color](#3-background-color-setting)
+
+## 1. Background Setting
+
+The `background` setting gives you the ability to specify a default background image to be used by *all* slides within a presentation.
+
+For example, to assign `bg.jpg` as the default background image for your slideshow presentation, just add the following entry to your **PITCHME.yaml** file:
 
 ```
 background : assets/bg.jpg
@@ -12,34 +20,29 @@ Both relative and absolute paths to the image file can be specified for this pro
 
 As soon as the **PITCHME.yaml** is pushed to your Git repo your slideshow will be rendered using `bg.jpg` as the background image on each slide.
 
-This feature provides an opportunity to create highly-customized, visually unique slideshow presentations. For best results, use high-resolution background images, ideally size optimized for use on the Web.
+This feature provides an opportunity to create highly-customized, visually unique slideshow presentations. For best results, use high-resolution background images. **Please size-optimize images for use on the Web**.
 
 > Note: The `Background Setting` can be overridden on individual slides using [Slide Background Images](Image-Slides#background).
 
-### Background Image Scaling
+## 2. Background-Size Setting
 
-By default, background images are stretched to fill 100% width and 100% height of the slideshow window. Using a `Background Size Setting` you can change how background images are scaled or stretched to fill slide backgrounds. For example:
+By default, background images are stretched to fill 100% width and 100% height of the slideshow window. Using a `background-size` setting you can change how background images are scaled or stretched to fill slide backgrounds. For example:
 
 ```
-background-size : cover
+background-size : auto 90%
 ```
 
-The following values are supported on the `background-size` configuration property:
+The `background-size` property maps to the corresponding CSS property of the same name. This property can be used to specify the size of a slide's background image. A background image can be left to its natural size, stretched to a new size, or constrained to fit the available space while preserving its intrinsic proportions.
 
-- auto
-- contain
-- cover
+For details and numerous examples, see the following [background-size CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/background-size) article on Mozilla.
 
-These configuration options are described as follows:
+## 3. Background-Color Setting
 
-#### auto
+By default, the background color for any slide is determined by the active [presentation theme](https://github.com/gitpitch/gitpitch/wiki/Theme-Setting). Using the `background-color` setting you can change the background color to a custom value. This can be very useful when you are using the `background-size` setting and background images do not fill the entire slide. The exposed background area on the slide can be filled with a suitable color. For example:
 
-A keyword that scales the background image in the corresponding direction such that its intrinsic proportion is maintained.
+```
+background-size : auto 80%
+background-color : black
+```
 
-#### contain
-
-A keyword that scales the image as large as possible and maintains image aspect ratio (image doesn't get squished). Image is letterboxed within the container. When the image and container have different dimensions, the empty areas (either top/bottom of left/right) are filled with the background-color.  The image is automatically centered unless over-ridden by another property such as background-position.
-
-#### cover
-
-A keyword that is the inverse of contain. Scales the image as large as possible and maintains image aspect ratio (image doesn't get squished). The image "covers" the entire width or height of the container. When the image and container have different dimensions, the image is clipped either left/right or top/bottom.
+The `background-color` property maps to the corresponding CSS property of the same name. For details and numerous examples, see the following [background-size CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/background-color) article on Mozilla.
