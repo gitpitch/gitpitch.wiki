@@ -1,6 +1,6 @@
 [[images/gp-banner.jpg]]
 
-> **Be a good GitPitch citizen and please [size-optimize](https://tinypng.com) all images for use on the Web**.
+> **Be a good GitPitch citizen and please [size-optimize](https://tinypng.com) your presentation images**.
 
 GitPitch supports the following `background` settings that are automatically applied to all slides when activated in a presentation's `PITCHME.yaml`:
 
