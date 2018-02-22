@@ -1,5 +1,7 @@
 [[images/gp-banner.jpg]]
 
+> **Be a good GitPitch citizen and please [size-optimize](https://tinypng.com) all images for use on the Web**.
+
 GitPitch supports the following `background` settings that are automatically applied to all slides when activated in a presentation's `PITCHME.yaml`:
 
 1. [background](#1-background-setting)
@@ -20,7 +22,7 @@ Both relative and absolute paths to the image file can be specified for this pro
 
 As soon as the **PITCHME.yaml** is pushed to your Git repo your slideshow will be rendered using `bg.jpg` as the background image on each slide.
 
-This feature provides an opportunity to create highly-customized, visually unique slideshow presentations. For best results, use high-resolution background images. **Please size-optimize images for use on the Web**.
+This feature provides an opportunity to create highly-customized, visually unique slideshow presentations. For best results, use high-resolution background images.
 
 > Note: The `Background Setting` can be overridden on individual slides using [Slide Background Images](Image-Slides#background).
 
