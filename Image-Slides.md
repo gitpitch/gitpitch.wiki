@@ -12,7 +12,7 @@ There are numerous ways to embed images within a GitPitch presentation:
 
 <a name="inline" />
 
-### Slide Inline Images
+## 1. Slide Inline Images
 
 Using standard Markdown image syntax an image can be embedded within any slide. For a quick reference on image syntax see the [Mastering Markdown Guide](https://guides.github.com/features/mastering-markdown/). Here is an example that demonstrates how to embed an inline image found at a relative URL within a Git repo: 
 
@@ -32,7 +32,7 @@ An image embedded in this way will appear inline, optionally surrounded by addit
 
 <a name="background" />
 
-### Slide Background Images
+## 2. Slide Background Images
 
 Slide background images are another feature powered by standard Markdown but unique to GitPitch. Background images scale to fill the entire background of any slide on which they are defined. This can provide an optimal viewing experience.
 
@@ -59,7 +59,7 @@ When used as a styling tool, GitPitch developers can add additional Markdown con
 
 <a name="background" />
 
-### Slide Image Sizing + Scaling
+## 3. Slide Image Sizing + Scaling
 
 GitPitch lets you take control of image sizing and scaling on a **per-slide** basis. This can be very useful when you are using image assets that do not share a common aspect-ratio with each other, or do not share a common aspect-ratio with the presentation itself.
 
@@ -80,3 +80,7 @@ For example, the following snippet shows how you can ensure a `tall` image fits 
 The default value for all background images if left unspecified is `100% 100%`. 
 
 **The following [sample presentation](https://gitpitch.com/gitpitch/feature-demo/customize-image-size) is provided so you can see this feature in action.**
+
+## 4. Slide Image Background Color
+
+xxx
