@@ -42,7 +42,7 @@ By default, the background color for any slide is determined by the active [pres
 
 ```
 background-size : auto 80%
-background-color : black
+background-color : #74992e;
 ```
 
 The `background-color` property maps to the corresponding CSS property of the same name. For details and numerous examples, see the following [background-size CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/background-color) article on Mozilla.
