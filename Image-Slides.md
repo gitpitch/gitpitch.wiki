@@ -1,6 +1,8 @@
 [[images/gp-banner.jpg]]
 
-There are three ways to embed images within a GitPitch presentation:
+> **Be a good GitPitch citizen and please [size-optimize](https://tinypng.com) your presentation images**.
+
+There are numerous ways to embed images within a GitPitch presentation:
 
 1. [Slide Inline Images](#inline)
 1. [Slide Background Images](#background)
