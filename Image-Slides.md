@@ -1,6 +1,6 @@
 [[images/gp-banner.jpg]]
 
-> **Be a good GitPitch citizen and please [size-optimize](https://tinypng.com) your presentation images**.
+> **Please be a good GitPitch citizen and [size-optimize](https://tinypng.com) your presentation images**.
 
 There are numerous ways to embed images within a GitPitch presentation:
 
