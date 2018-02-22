@@ -86,9 +86,9 @@ The default value for all background images if left unspecified is `100% 100%`.
 
 ## 4. Slide Image Background Color
 
-By default, the background color for any slide is determined by the active [presentation theme](https://github.com/gitpitch/gitpitch/wiki/Theme-Setting). Using the `color` setting you can change the background color to a custom value. This can be very useful when you are using the `background-size` setting and background images do not fill the entire slide. The exposed background area on the slide can be filled with a suitable color. 
+By default, the background color for any slide is determined by the active [presentation theme](https://github.com/gitpitch/gitpitch/wiki/Theme-Setting). Using the `color` option you can change the background color to a custom value for an individual slide. This can be very useful when you are using the `size` option on an image delimiter where your image does not fill the entire slide. The exposed background area on the slide can be filled with a custom color of your choosing. 
 
-To support custom background color a new `color` option can be specified on the `image` delimiter as follows:
+To support custom background colors for individual slides a new `color` option can be specified on the `image` delimiter as follows:
 
 ```
 ---?image=path/to/image.file&size=auto 80&color=custom-color-config
