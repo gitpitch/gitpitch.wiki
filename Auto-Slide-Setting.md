@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 The `Auto Slide Setting` gives you the ability to configure your slideshow to progress through slides automatically, without requiring any user interaction.
 
 For example, to configure your slideshow presentation to automatically progress between slides every 5 seconds (5000ms), just add the following entry to your PITCHME.yaml file:
