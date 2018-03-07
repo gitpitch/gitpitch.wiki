@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 When creating the content for your slideshow presentation within a **PITCHME.md** markdown file you need to be able to distinguish between one slide and the next. This is achieved very simply using a GitPitch convention within Markdown that indicates the start of each new slide.
 
 As both `horizontal` and `vertical` slides are supported by GitPitch each has it's own unique delimiter.
