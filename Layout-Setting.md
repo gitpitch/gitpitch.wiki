@@ -4,7 +4,7 @@ GitPitch supports six distinct layouts. The supported layouts are named `center`
 
 By default, GitPitch slide content is rendered using the `center` layout.
 
-Using the `Layout Setting` you can specify the use of a fixed alignment for your slideshow using the `layout` property in the corresponding **PITCHME.yaml**.
+Using the `layout` property in your **PITCHME.yaml** you can specify a fixed alignment for your slide content.
 
 For example, to assign the `top-right` layout as the fixed `Layout Setting` for your slideshow presentation, just add the following entry to your **PITCHME.yaml** file:
 
