@@ -12,4 +12,4 @@ For example, to assign the `top-right` layout as the fixed `Layout Setting` for 
 layout : top-right
 ```
 
-As soon as the **PITCHME.yaml** is pushed to your Git repo your slideshow will be rendered using the `top-right` alignment.
+As soon as the **PITCHME.yaml** is pushed to your Git repo your slideshow will be rendered using `top-right` alignment.
