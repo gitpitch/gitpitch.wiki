@@ -75,7 +75,7 @@
 
 ---
 
-#### Slideshow Keyboard Controls
+#### Slideshow Controls
 
 * [Fullscreen Mode](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Fullscreen-Mode)
 * [Overview Mode](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Overview-Mode)
