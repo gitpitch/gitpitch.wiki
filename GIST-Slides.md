@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 The GIST slide-delimiter allows you to automatically load code from any [GitHub GIST](https://gist.github.com/) into a [code-block](Code-Slides) on any slide within your presentation.
 
 The GIST delimiter syntax is simple, it takes the following arguments:
