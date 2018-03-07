@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 Math Notation Sides support the display of mathematics notation in GitPitch slideshow presentations. This feature is powered by [MathJax](https://www.mathjax.org/), a JavaScript display engine for mathematics with support for LaTeX, MathML and other equation markup.
 
 Simply use LaTeX or MathML notation within your slide markdown and see your equations rendered beautifully. For example, add the following LaTeX notation to a slide in your **PITCHME.md** file:
