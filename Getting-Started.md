@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 GitPitch is designed to help GitHub, GitLab, and BitBucket developers get the word out using online, interactive slideshow presentations powered by **PITCHME.md** markdown files.
 
 Here are some sample GitPitch about the GitPitch service itself to help get you started:
