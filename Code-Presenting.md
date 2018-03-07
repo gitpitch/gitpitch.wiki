@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 The following Wiki pages introduce the main techniques for rendering source code within GitPitch presentations:
 
 1. [Code Block Slides](Code-Slides)
