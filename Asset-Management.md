@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 GitPitch slideshow presentations often rely on visual assets such as architecture diagrams, charts, background images, logos and in some cases even video. With the exception of video, these are the same types of assets often found within traditional Git **README** and **Wikis**.
 
 However it is important to understand that GitHub, GitLab and Bitbucket are not designed or intended to be used as CDNs for binary assets, especially large assets such as video.
