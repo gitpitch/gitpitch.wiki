@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 GitPitch supports the inclusion of HTML snippets alongside Markdown on any slide within your slideshow presentations. 
 
 Using HTML snippets you can achieve certain effects that are simply not available in pure Markdown, for example, custom styling on text:
