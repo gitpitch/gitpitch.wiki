@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 Sometimes when sharing a link to a GitPitch slideshow presentation it can be useful to provide a direct link to a specific slide within your overall presentation. These direct links can be used to emphasize or highlight specific or relevant content within a broader discussion.
 
 You can create `direct` links for any slide within your presentation by following these simple steps:
