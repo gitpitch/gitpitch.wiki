@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 GitPitch provides a simple syntax that can be used to render [Font Awesome Icons](http://fontawesome.io/icons/) within a slide. See the following [feature presentation](https://gitpitch.com/gitpitch/feature-demo/fontawesome-shortcut-syntax) for a live demonstration.
 
 ### Basic Syntax
