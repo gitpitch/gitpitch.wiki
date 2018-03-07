@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 ### Online Workflow
 
 The basic online workflow when working with GitPitch is as follows:
