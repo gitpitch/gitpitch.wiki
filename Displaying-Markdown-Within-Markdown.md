@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 GitPitch is a presentation tool powered by markdown. When you add markdown to your `PITCHME.md` file, that markdown is pre-processed and then rendered as a slideshow presentation.   
 
 #### But what if you want to render raw markdown within a markdown slide?
