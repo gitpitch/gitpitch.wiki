@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 <a name="slideshow" />
 
 ## Slideshow Caching
