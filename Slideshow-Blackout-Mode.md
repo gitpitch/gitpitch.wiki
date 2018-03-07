@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 GitPitch slideshow presentations support viewing in `blackout mode`. To activate `blackout mode`, do the following:
 
 1. Ensure the slideshow has focus in your browser (click or tap on the slideshow if needed)
