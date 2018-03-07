@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 The `Vertical Center Setting` gives you the ability to change the vertical alignment of your slide content.
 
 By default, this vertical alignment setting is enabled, so content is centered on your slides. To disable the `Vertical Center Setting` for your slideshow, just add the following entry to your PITCHME.yaml file:
