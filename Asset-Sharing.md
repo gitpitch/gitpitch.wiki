@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 By default, the GitPitch server will look for your `PITCHME.md` and optionally a `PITCHME.yaml` file in the root directory of your repository. Using the standard GitPitch URL these `PITCHME` files can be accessed by the server on any `branch` within your repo and turned into a slideshow presentation as follows:
 
 ```
