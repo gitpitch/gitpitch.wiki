@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 GitHub Flavored Markdown is the principal creation tool for slide content within **PITCHME.md**. This is the same tool you use as a developer to create project **READMEs** or **Wikis** for your Git repos.
 
 GitPitch presentation slides can display Markdown formatted text, headers, code, quotes, links, lists, tables, images, plus GISTs, videos, math notation and more.
