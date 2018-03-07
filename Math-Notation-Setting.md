@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 The `Math Notation Setting` gives you the ability to enable and customize the [MathJax Configuration](http://docs.mathjax.org/en/latest/configuration.html#configuring-mathjax) for your slideshow presentations.
 
 MathJax comes with a number of pre-defined and pre-compiled configurations that are supported by GitPitch. The list of configurations can be found [here](http://docs.mathjax.org/en/latest/config-files.html).
