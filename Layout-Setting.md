@@ -1,4 +1,4 @@
-The `Layout Setting` gives you the ability to set the alignment for your slide content.
+The `Layout Setting` gives you the ability to set an alignment policy for your slide content.
 
 GitPitch supports six distinct layouts. The supported layouts are named `center`, `center-left`, `center-right`, `top`, `top-left`, and `top-right` respectively.
 
