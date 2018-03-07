@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 The `Transition Setting` gives you the ability to specify the slide transition effect for your slideshow presentation.
 
 GitPitch supports seven distinct transition effects between slides. The supported transitions are named `convex`, `concave`, `default`, `fade`, `none`, `slide` and `zoom` respectively.
