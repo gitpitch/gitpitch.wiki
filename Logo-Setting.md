@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 The `Logo Setting` gives you the ability to brand your slideshow presentations by placing a logo graphic in the top-left corner of every slide in the presentation.
 
 For example, to assign `logo.png` as the `Logo Setting` for your slideshow presentation, just add the following entry to your **PITCHME.yaml** file:
