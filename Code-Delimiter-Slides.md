@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 The code slide-delimiter allows you to automatically load code from any file within your git repo directly into a [code-block](Code-Slides) on any slide within your presentation.
 
 The code delimiter syntax is simple, it takes the following arguments:
