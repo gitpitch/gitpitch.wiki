@@ -29,6 +29,8 @@ By default, [slide inline images](https://github.com/gitpitch/gitpitch/wiki/Imag
 
 ### Example 2: Left-Align Slide Content
 
+> Note, support for the [layout setting](https://github.com/gitpitch/gitpitch/wiki/Layout-Setting) now offers the simplest approach to managing the rendering alignment of your slide content.
+
 By default, slide content is center-aligned both horizontally and vertically. Use the following custom CSS stylesheet to override the default behavior in order to left-align content for your slideshows:
 
 ```
