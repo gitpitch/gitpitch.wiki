@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 GitPitch supports the creation of `Fragments` within slides. Fragments are used to reveal individual elements on a slide in a sequential order rather than revealing all elements on the slide at once. The slideshow presentation will only move to the next slide when all fragments on the current slide have been revealed.
 
 ### List Fragments where Item Content uses Simple Markdown
