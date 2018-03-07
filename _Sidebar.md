@@ -60,7 +60,6 @@
 * [Slide Number Setting](https://github.com/gitpitch/gitpitch/wiki/Slide-Number-Setting)
 * [Footnote Setting](https://github.com/gitpitch/gitpitch/wiki/Footnote-Setting)
 * [Math Notation Setting](https://github.com/gitpitch/gitpitch/wiki/Math-Notation-Setting)
-* [Vertical Center Setting](https://github.com/gitpitch/gitpitch/wiki/Vertical-Center-Setting)
 * [Slideshow Custom CSS](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Custom-CSS)
 * [Published Setting](https://github.com/gitpitch/gitpitch/wiki/Published-Setting)
 
@@ -76,12 +75,12 @@
 
 ---
 
-#### Slideshow Controls
+#### Slideshow Keyboard Controls
 
-* [Slideshow Fullscreen Mode](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Fullscreen-Mode)
-* [Slideshow Overview Mode](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Overview-Mode)
-* [Slideshow Blackout Mode](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Blackout-Mode)
-* [Slideshow Help Mode](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Help-Mode)
+* [Fullscreen Mode](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Fullscreen-Mode)
+* [Overview Mode](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Overview-Mode)
+* [Blackout Mode](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Blackout-Mode)
+* [Help Mode](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Help-Mode)
 
 ---
 
