@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 The `Published Setting` gives a presentation author the ability to flag a presentation as `published`. This tells GitPitch that the development phase of the presentation is over and the author is ready to present or share the presentation with their audience.
 
 To activate the `Published Setting` for your slideshow presentation, just add the following entry to your **PITCHME.yaml** file:
