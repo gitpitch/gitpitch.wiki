@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 GitPitch supports Google Analytics tracking for your GitPitch presentations. To enabled this feature, do as follows:
 
 1. Log into [Google Analytics](https://analytics.google.com)
