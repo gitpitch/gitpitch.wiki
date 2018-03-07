@@ -1,5 +1,3 @@
-[[images/gp-banner.jpg]]
-
 The GitPitch server is a [Play Framework 2.5.x](https://playframework.com/) Web application. For a detailed description of the steps required to deploy the GitPitch server into production see the [Using Play in Production](https://playframework.com/documentation/2.5.x/Production) documentation.
 
 For a brief overview of what's involved when deploying your own GitPitch server see the following:
