@@ -53,6 +53,7 @@
 
 * [PITCHME.yaml Settings](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Settings)
 * [Theme Setting](https://github.com/gitpitch/gitpitch/wiki/Theme-Setting)
+* [Layout Setting](https://github.com/gitpitch/gitpitch/wiki/Layout-Setting)
 * [Background Settings](https://github.com/gitpitch/gitpitch/wiki/Background-Setting)
 * [Logo Setting](https://github.com/gitpitch/gitpitch/wiki/Logo-Setting)
 * [Code Highlight Setting](https://github.com/gitpitch/gitpitch/wiki/Highlight-Setting)
