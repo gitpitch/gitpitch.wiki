@@ -13,3 +13,5 @@ layout : top-right
 ```
 
 As soon as the **PITCHME.yaml** is pushed to your Git repo your slideshow will be rendered using `top-right` alignment.
+
+![Layouts](images/layouts.gif)
