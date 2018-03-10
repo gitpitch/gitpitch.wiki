@@ -6,6 +6,7 @@ The GIST delimiter syntax is simple, it takes the following arguments:
 1. A source code [lang](Code-Delimiter-Slides#code-highlighting-language-hint) hint
 1. An optional `file` argument identifying a specific file on the GIST
 1. An optional `title` argument to inject a text title above the GIST code block
+1. An optional `color` argument to fill the non-code sections of the slide background 
 
 ```
 ---?gist=onetapbeyond/494e0fecaf0d6a2aa2acadfb8eb9d6e8&lang=Scala
