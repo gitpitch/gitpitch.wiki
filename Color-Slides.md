@@ -8,6 +8,6 @@ For example:
 ---?color=#74992e
 ```
 
-Further examples of valid color values for this delimiter include `brown`, `rgb(255, 255, 128)`, `rgba(255, 255, 128, .5)`, ` hsl(50, 33%, 25%)`, and ` hsla(50, 33%, 25%, .75)` respectively.
+Further examples of valid color formats for this delimiter include `brown`, `rgb(255, 255, 128)`, `rgba(255, 255, 128, .5)`, ` hsl(50, 33%, 25%)`, and ` hsla(50, 33%, 25%, .75)` respectively.
 
 
