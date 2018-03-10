@@ -1,4 +1,4 @@
-The `color` slide-delimiter allows you to automatically fill a slide background with a custom color. This gives you the ability to override the custom theme background color or any default background image for individual slides.
+The `color` slide-delimiter allows you to automatically fill a slide background with a custom color. This gives you the ability to override the custom theme background color for individual slides.
 
 The `color` delimiter syntax is simple, it takes any valid value permitted by the [background-color css property](https://developer.mozilla.org/en-US/docs/Web/CSS/background-color).
 
