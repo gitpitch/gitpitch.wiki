@@ -4,8 +4,8 @@
 
 In order to provide responsive service GitPitch utilizes two distinct levels of caching when generating and serving up slideshow presentations:
 
-1. Slideshow presentations on the `master` branch are cached for up to 180 seconds
-1. Slideshow presentations on any `feature` branch are cached for up to 20 seconds
+1. Slideshow presentations on the `master` branch are cached for up to 15 seconds
+1. Slideshow presentations on any `feature` branch are cached for up to 15 seconds
 
 If your slideshow presentation does not appear to be reflecting your latest changes it is most likely a consequence of this GitPitch caching policy.
 
