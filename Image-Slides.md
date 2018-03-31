@@ -87,7 +87,7 @@ The default value for all background images if left unspecified is `100% 100%`.
 
 GitPitch lets you customize the position of background images on a **per-slide** basis. This can be very useful when you want to control image positioning, for example, in order to work alongside text within a slide.
 
-To support positioning a new `position` option can be specified on the background-image delimiter as follows:
+To support custom positioning a `position` option can be specified on the background-image delimiter as follows:
 
 ```
 ---?image=path/to/image.file&position=custom-image-position
