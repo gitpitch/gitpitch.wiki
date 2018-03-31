@@ -5,6 +5,7 @@ There are numerous ways to embed images within a GitPitch presentation:
 1. [Slide Inline Images](#inline)
 1. [Slide Background Images](#background)
 1. [Slide Image Sizing + Scaling](#scaling)
+1. [Slide Image Positioning](#positioning)
 1. [Slide Image Background Color](#color)
 1. [Slideshow Background Images](Background-Setting)
 1. [Image Animations / Workflows](Image-Animations-Workflows)
@@ -80,9 +81,33 @@ The default value for all background images if left unspecified is `100% 100%`.
 
 **The following [sample presentation](https://gitpitch.com/gitpitch/feature-demo/customize-image-size) is provided so you can see this feature in action.**
 
+<a name="positioning" />
+
+## 4. Slide Image Positioning
+
+GitPitch lets you customize the position of background images on a **per-slide** basis. This can be very useful when you want to control image positioning, for example, in order to work alongside text within a slide.
+
+To support positioning a new `position` option can be specified on the background-image delimiter as follows:
+
+```
+---?image=path/to/image.file&position=custom-image-position
+```
+
+Where `custom-image-position` can take any value that is valid on the [background-position css property](https://developer.mozilla.org/en-US/docs/Web/CSS/background-position). These values include `center`, `left`, `right`, `25% 75%`, ` bottom 50px right 100px`, etc. 
+
+For example, the following snippet shows how you can position a background image on the left side of a slide:
+
+```
+---?image=path/to/image.file&position=left
+```
+
+The default value for this position option is `center`.
+
+Typically the `position` option is used in conjunction with the `size` and `color` options, which when combined give you complete control over the look of any slide.
+
 <a name="color" />
 
-## 4. Slide Image Background Color
+## 5. Slide Image Background Color
 
 By default, the background color for any slide is determined by the active [presentation theme](https://github.com/gitpitch/gitpitch/wiki/Theme-Setting). Using the `color` option you can change the background color to a custom value for an individual slide. This can be very useful when you are using the `size` option on an image delimiter where your image does not fill the entire slide. The exposed background area on the slide can be filled with a custom color of your choosing. 
 
