@@ -4,8 +4,8 @@ GitPitch supports the following `background` settings that are automatically app
 
 1. [background](#1-background-setting)
 1. [background-size](#2-background-size-setting)
-1. [background-position](#2-background-position-setting)
-1. [background-color](#3-background-color-setting)
+1. [background-position](#3-background-position-setting)
+1. [background-color](#4-background-color-setting)
 
 ## 1. Background Setting
 
