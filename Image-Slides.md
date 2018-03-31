@@ -95,10 +95,10 @@ To support custom positioning a `position` option can be specified on the slide 
 
 Where `custom-image-position` can take any value that is valid on the [background-position css property](https://developer.mozilla.org/en-US/docs/Web/CSS/background-position). These values include `center`, `left`, `right`, `25% 75%`, ` bottom 50px right 100px`, etc. 
 
-For example, the following snippet shows how you can position a background image on the left side of a slide:
+For example, the following snippet shows how you can position a background image on the left side of a slide that uses `60%` of the slide width while filling the full height of the slide:
 
 ```
----?image=path/to/image.file&position=left
+---?image=path/to/image.file&position=left&size=60% 100%
 ```
 
 The default value for this position option is `center`.
