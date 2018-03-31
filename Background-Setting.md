@@ -3,8 +3,9 @@
 GitPitch supports the following `background` settings that are automatically applied to all slides when activated in a presentation's `PITCHME.yaml`:
 
 1. [background](#1-background-setting)
-2. [background-size](#2-background-size-setting)
-3. [background-color](#3-background-color-setting)
+1. [background-size](#2-background-size-setting)
+1. [background-position](#2-background-position-setting)
+1. [background-color](#3-background-color-setting)
 
 ## 1. Background Setting
 
@@ -36,7 +37,25 @@ The `background-size` property maps to the corresponding CSS property of the sam
 
 For details and numerous examples, see the following [background-size CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/background-size) article on Mozilla.
 
-## 3. Background-Color Setting
+## 3. Background-Position Setting
+
+By default, background images within GitPitch slides are centered. Using a `background-position` setting you can change the positioning of your background images relative to the edges of your slides. For example, each of the following samples demonstrate valid values for this setting:
+
+```
+background-position : right 
+
+background-position : 25% 75%; 
+
+background-position : bottom 10px right 20px; 
+```
+
+Note, multiple sample values for this setting are shown above. Only a single value should ever be used for this setting within your own `PITCHME.yaml`.
+
+Typically this property is used in conjunction with the `background-size` and `background-color` properties.
+
+The `background-position` property maps to the corresponding CSS property of the same name. For details and numerous examples, see the following [background-position CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/background-position) article on Mozilla.
+
+## 4. Background-Color Setting
 
 By default, the background color for any slide is determined by the active [presentation theme](https://github.com/gitpitch/gitpitch/wiki/Theme-Setting). Using the `background-color` setting you can change the background color to a custom value. This can be very useful when you are using the `background-size` setting and background images do not fill the entire slide. The exposed background area on the slide can be filled with a suitable color. For example:
 
