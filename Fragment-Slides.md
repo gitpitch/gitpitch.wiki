@@ -90,8 +90,12 @@ Sample GitPitch shortcut syntax:
 ```
 
 ###
-### NOTE: EVERYTHING APPEARING BELOW THIS LINE IS DEPRECATED FOR GITPITCH.COM
+### NOTE: EVERYTHING APPEARING BELOW THIS LINE IS DEPRECATED FOR GITPITCH.COM USERS
 ###
+
+The new fragment syntax documented above is recommended for all users of [gitpitch.com](https://gitpitch.com). These syntax changes are backward compatible, so any existing presentation using the old syntax will continue to function as before. 
+
+If you are hosting your own open source GitPitch server you **must** continue to use the old syntax. These syntax shortcuts are available exclusively on gitpitch.com.
 
 ### List Fragments where Item Content uses Simple Markdown
 
