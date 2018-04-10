@@ -1,5 +1,7 @@
 GitPitch supports the creation of `Fragments` within slides. Fragments are used to reveal individual elements on a slide in a sequential order rather than revealing all elements on the slide at once. The slideshow presentation will only move to the next slide when all fragments on the current slide have been revealed.
 
+For a live demonstration of fragments on slides see the following [live slideshow presentation](https://gitpitch.com/gitpitch/feature-demo/frag-shortcut-syntax). Remember to view the `PITCHME.md` for this slideshow for examples of the syntax used on each slide.
+
 ### 1. Unordered Lists with Fragment Items
 
 Sample GitPitch shortcut syntax:
