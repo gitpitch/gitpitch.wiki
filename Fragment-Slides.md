@@ -19,7 +19,7 @@ Sample GitPitch shortcut syntax:
 Sample GitPitch shortcut syntax:
 
 ```
-@ul
+@ul[squares]
 
 - Plain text list item
 - Rich **markdown** list *item*
