@@ -1,5 +1,98 @@
 GitPitch supports the creation of `Fragments` within slides. Fragments are used to reveal individual elements on a slide in a sequential order rather than revealing all elements on the slide at once. The slideshow presentation will only move to the next slide when all fragments on the current slide have been revealed.
 
+### 1. Unordered Lists with Fragment Items
+
+Sample GitPitch shortcut syntax:
+
+```
+@ul
+
+- Plain text list item
+- Rich **markdown** list *item*
+- Link [within](https://gitpitch.com) list item
+
+@ulend
+```
+
+### 2. Unordered Lists with Custom CSS Class and Fragment Items
+
+Sample GitPitch shortcut syntax:
+
+```
+@ul
+
+- Plain text list item
+- Rich **markdown** list *item*
+- Link [within](https://gitpitch.com) list item
+
+@ulend
+```
+
+Where `squares` corresponds to a sample custom CSS class you have defined in the [custom css](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Custom-CSS) for your slideshow presentation. You can use this syntax to apply any CSS customization to the layout and rendering of lists on your slides.
+
+### 3. Unordered Lists with Fragment-Specific Speaker Notes
+
+Sample GitPitch shortcut syntax:
+
+```
+@ul
+
+- Plain text list item @note[Cool! Fragment specific speaker notes :)]
+- Rich **markdown** list *item*
+- Link [within](https://gitpitch.com) list item @note[Fragment specific speaker notes are optional.]
+
+@ulend
+```
+
+### 4. Ordered Lists with Fragment Items
+
+Sample GitPitch shortcut syntax:
+
+```
+@ol
+
+- Plain text list item
+- Rich **markdown** list *item*
+- Link [within](https://gitpitch.com) list item
+
+@olend
+```
+
+### 5. Ordered Lists with Custom CSS Class and Fragment Items
+
+Sample GitPitch shortcut syntax:
+
+```
+@ol[roman]
+
+- Plain text list item
+- Rich **markdown** list *item*
+- Link [within](https://gitpitch.com) list item
+
+@olend
+```
+
+Where `roman` corresponds to a sample custom CSS class you have defined in the [custom css](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Custom-CSS) for your slideshow presentation. You can use this syntax to apply any CSS customization to the layout and rendering of lists on your slides.
+
+
+### 6. Ordered Lists with Fragment-Specific Speaker Notes
+
+Sample GitPitch shortcut syntax:
+
+```
+@ol
+
+- Plain text list item @note[Cool! Fragment specific speaker notes :)]
+- Rich **markdown** list *item*
+- Link [within](https://gitpitch.com) list item @note[Fragment specific speaker notes are optional.]
+
+@olend
+```
+
+###
+### NOTE: EVERYTHING APPEARING BELOW THIS LINE IS DEPRECATED FOR GITPITCH.COM
+###
+
 ### List Fragments where Item Content uses Simple Markdown
 
 In the following example, when the slide first appears it will display only the simple-text `Java` item in the list. Each time the user tries to move ahead in the slideshow another item in the list will be revealed. Finally when the `Scala` item is revealed, any further attempts by the user to move ahead in the slideshow will result in the slideshow moving on to the next slide:
