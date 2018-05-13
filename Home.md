@@ -1,6 +1,6 @@
 ## What is GitPitch?
 
-### Markdown Presentations For Everyone on GitHub, GitLab, Bitbucket, BitBucket, Gitea, and Gogs.
+### Markdown Presentations For Everyone on GitHub, GitLab, Bitbucket, GitBucket, Gitea, and Gogs.
 
 GitPitch is a service that turns **[PITCHME.md](https://gitpitch.com/#gitpitch-pitchme-markdown)** markdown into online and offline, interactive slideshows. You can use it to promote, pitch or present absolutely anything.
 
@@ -24,7 +24,7 @@ GitPitch presentations are powered by the amazing [reveal.js](https://github.com
 
 [[images/gp-terminal.png]]
 
-No more Keynote. No more PowerPoint. Just Markdown. Then git-commit on any branch within a public GitHub, GitLab Bitbucket, BitBucket, Gitea, or Gogs repo.
+No more Keynote. No more PowerPoint. Just Markdown. Then git-commit on any branch within a public GitHub, GitLab, Bitbucket, GitBucket, Gitea, or Gogs repo.
 
 See the [Sharing Assets](Asset-Sharing) Wiki page if you are interested in learning how you can create and share multiple presentations from within a single repo branch.
 
