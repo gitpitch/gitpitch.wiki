@@ -3,15 +3,17 @@ By default, the GitPitch server hosted on [GitPitch.com](https://gitpitch.com) i
 - [GitHub.com](https://github.com)
 - [GitLab.com](https://gitlab.com)
 - [Bitbucket.org](https://bitbucket.org)
+- [GitBucket](https://github.com/gitbucket/gitbucket)
 - [Gitea.io](https://try.gitea.io)
 - [Gogs.io](https://try.gogs.io)
-- [GitBucket](https://github.com/gitbucket/gitbucket)
 
-To switch between these **GRS** services on GitPitch simply use the built-in switching menu found in the bottom-left corner of every slideshow presentation page:
+To switch between these **GRS** services on GitPitch use a `?grs=` query parameter on your slideshow URL. For example:
 
-[[images/gp-grs-switching.png]]
+```
+https://gitpitch.com/gitpitch/gitpitch?grs=gitlab
+```
 
-As soon as you make a **GRS** selection in this menu your GitPitch slideshow presentation page will automatically start communicating with the chosen **GRS**.
+By specifying a `grs` query parameter on a slideshow URL GitPitch will automatically start communicating with the specified **GRS**.
 
 #### Git Repository Service Configuration 
 
