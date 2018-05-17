@@ -1,4 +1,4 @@
-The `Highlight Setting` gives you the ability to customize the syntax highlighting style for [code blocks](Code-Presenting) in your slideshow presentations.
+The `Highlight Setting` gives you the ability to customize the syntax highlighting style for [code blocks](Code-Presenting) within your slideshow presentations.
 
 GitPitch syntax highlighting is powered by [highlight.js](https://highlightjs.org/) which offers support for 162 languages and 74 distinct visual styles. See [here](https://highlightjs.org/static/demo/) for an interactive demo of available styles. The default highlighting style used by GitPitch presentations is `GitHub GIST`.
 
