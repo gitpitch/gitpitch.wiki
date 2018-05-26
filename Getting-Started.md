@@ -1,6 +1,6 @@
 GitPitch gives everyone on GitHub, GitLab, and BitBucket the ability to create beautiful, interactive slideshow presentations using the tools you already know and love - Markdown + Git.
 
-Here are some sample presentations from GitPitch and the community to give you a sense of what you can :
+Here is a list of sample presentations from the GitPitch community. I recommend viewing some of these presentations to quickly get a sense of what you can achieve using Markdown and Git to create and share your own slideshow presentations:
 
 - [GitPitch Hello World Slideshow](https://gitpitch.com/gitpitch/gitpitch)
 - [GitPitch Kitchen Sink Slideshow](https://gitpitch.com/gitpitch/kitchen-sink)
