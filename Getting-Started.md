@@ -1,6 +1,6 @@
 GitPitch gives everyone on GitHub, GitLab, and BitBucket the ability to create beautiful, interactive slideshow presentations using the tools you already know and love - Markdown + Git.
 
-Here is a list of sample presentations from the GitPitch community. I recommend viewing some of these presentations to quickly get a sense of what you can achieve using Markdown and Git to create and share your own slideshow presentations:
+Here is a list of some sample presentations from the GitPitch community. I recommend viewing some of these presentations to quickly get a sense of what you can achieve using Markdown and Git to deliver your own slideshow presentations:
 
 - [GitPitch Hello World Slideshow](https://gitpitch.com/gitpitch/gitpitch)
 - [GitPitch Kitchen Sink Slideshow](https://gitpitch.com/gitpitch/kitchen-sink)
@@ -12,6 +12,7 @@ Here is a list of sample presentations from the GitPitch community. I recommend 
 - [ROSE OpenCPU Apache Spark Executor](https://gitpitch.com/onetapbeyond/opencpu-spark-executor)
 - [The Process of UX Design](https://gitpitch.com/gitpitch/feature-demo/real-world-content)
 - [GitPitch Surveys Start Conversations](https://gitpitch.com/gitpitch/feature-demo/surveys)
+- [Vue.js A Hands-On Introduction](https://gitpitch.com/fruitriin/slideshows/vueJsHandsOn)
 
 If you enjoy *learning by example* then I recommend viewing the **PITCHME.md** markdown for any of the presentation above. Just open a presentation by clicking on one of the links above. Then click on the *burger-menu* in the bottom-left corner of the slideshow window. And then click on the `Slides` link.
 
