@@ -14,7 +14,7 @@ Here is a list of some sample presentations from the GitPitch community. I recom
 - [GitPitch Surveys Start Conversations](https://gitpitch.com/gitpitch/feature-demo/surveys)
 - [Vue.js A Hands-On Introduction](https://gitpitch.com/fruitriin/slideshows/vueJsHandsOn)
 
-If you enjoy *learning by example* then I recommend viewing the **PITCHME.md** markdown for any of the presentation above. Just open a presentation by clicking on one of the links above. Then click on the *burger-menu* in the bottom-left corner of the slideshow window. And then click on the `Slides` link.
+If you enjoy *learning by example* then I recommend viewing the **PITCHME.md** markdown for any of the presentation above. Just open a presentation by clicking on one of the links above. Then click on the *burger-menu* in the bottom-left corner of the slideshow window. Within the menu panel, click on the `Slides` link.
 
 That `Slides` link will open a new window that will display the **PITCHME.md** markdown used to build the presentation.
 
