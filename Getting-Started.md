@@ -12,7 +12,7 @@ Here is a list of some sample presentations from the GitPitch community. I recom
 - [ROSE OpenCPU Apache Spark Executor](https://gitpitch.com/onetapbeyond/opencpu-spark-executor)
 - [The Process of UX Design](https://gitpitch.com/gitpitch/feature-demo/real-world-content)
 - [GitPitch Surveys Start Conversations](https://gitpitch.com/gitpitch/feature-demo/surveys)
-- [Lightening Talk on Gem Dependencies](https://gitpitch.com/mediafinger/gem_dependencies)
+- [Lightening Talk on Ruby Gem Dependencies](https://gitpitch.com/mediafinger/gem_dependencies)
 - [Vue.js A Hands-On Introduction](https://gitpitch.com/fruitriin/slideshows/vueJsHandsOn)
 
 If you enjoy *learning by example* then I recommend viewing the **PITCHME.md** markdown for any of the presentation above.
