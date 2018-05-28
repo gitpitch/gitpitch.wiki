@@ -14,6 +14,7 @@ Here is a list of some sample presentations from the GitPitch community. I recom
 - [GitPitch Surveys Start Conversations](https://gitpitch.com/gitpitch/feature-demo/surveys)
 - [Lightening Talk on Ruby Gem Dependencies](https://gitpitch.com/mediafinger/gem_dependencies)
 - [Vue.js A Hands-On Introduction](https://gitpitch.com/fruitriin/slideshows/vueJsHandsOn)
+- [Software Improvement Group Startup Pack](https://gitpitch.com/Software-Improvement-Group/Startup-Pack)
 
 If you enjoy *learning by example* then I recommend viewing the **PITCHME.md** markdown for any of the presentation above.
 
