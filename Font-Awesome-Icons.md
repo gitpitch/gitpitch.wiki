@@ -41,15 +41,15 @@ Beyond the use of icon labels and resizing controls you can create your own cust
 For example, activate [Custom CSS](Slideshow-Custom-CSS) for your presentations using the following CSS snippet:
 
 ```
-.fa-pink { color : #eba3ff; }
+.pink { color : #eba3ff; }
 ```
 
 Now to apply this color to a Font Awesome icon on your slide simply use the new CSS class as follows:
 
 ```
-@fa[puzzle-piece fa-pink]
+@fa[puzzle-piece pink]
 ```
 
-The resultant icon will be rendered using the color identified by the `.fa-pink` class.
+The resultant icon will be rendered using the color identified by the `.pink` class.
 
 See the [Font Awesome Icons](https://gitpitch.com/gitpitch/feature-demo/fontawesome-shortcut-syntax) feature demo presentation for details.
