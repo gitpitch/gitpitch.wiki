@@ -10,7 +10,7 @@ The syntax is as follows:
 
 Where `icon-name` identifies any of the over 600 Font Awesome icons listed in the following [icon gallery](http://fontawesome.io/icons/).
 
-For example, to render the `code-fork` icon within a slide use the following syntax:
+For example, to render the `fa-code-fork` icon within a slide use the following syntax:
 
 ```
 @fa[code-fork]
