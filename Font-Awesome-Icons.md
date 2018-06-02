@@ -50,6 +50,6 @@ Now to apply this color to a Font Awesome icon on your slide simply use the new 
 @fa[puzzle-piece fa-spin pink]
 ```
 
-The resultant icon will be rendered using the color identified by the `.pink` class.
+The resultant icon will be rendered using the color identified by the `.pink` class. The icon when rendered will also automatically rotate thanks to the use of the `fa-spin` class, an animation class provided by Font Awesome library.
 
 See the [Font Awesome Icons](https://gitpitch.com/gitpitch/feature-demo/fontawesome-shortcut-syntax) feature demo presentation for details.
