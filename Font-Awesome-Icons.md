@@ -47,7 +47,7 @@ For example, activate [Custom CSS](Slideshow-Custom-CSS) for your presentations 
 Now to apply this color to a Font Awesome icon on your slide simply use the new CSS class as follows:
 
 ```
-@fa[puzzle-piece pink]
+@fa[puzzle-piece fa-spin pink]
 ```
 
 The resultant icon will be rendered using the color identified by the `.pink` class.
