@@ -1,3 +1,5 @@
+> Learn about [GitPitch Enterprise](https://gitpitch.com/docs/about/enterprise) - The Markdown Presentation Service Delivered using Docker for Self-Hosted Git Servers.
+
 The GitPitch server is a [Play Framework 2.5.x](https://playframework.com/) Web application open-sourced under an MIT License. This means you can clone, fork, and modify the source or simply build and test the server on your local machine.
 
 ### Build Prerequisites
