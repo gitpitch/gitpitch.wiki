@@ -1,3 +1,3 @@
-**GitPitch - Markdown Presentations For Everyone on Git.***   
-[Website](https://gitpitch.com) | [GitHub](https://github.com/gitpitch/gitpitch)
+**GitPitch - The Markdown Presentation Service For Everyone on Git.***   
+[Website](https://gitpitch.com) | [Docs](https://gitpitch.com/docs) | [GitHub](https://github.com/gitpitch/gitpitch)
 
